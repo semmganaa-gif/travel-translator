@@ -127,7 +127,7 @@ textarea{width:100%;min-height:120px;font:16px/1.5 Onest,"Noto Sans SC","Noto Sa
       </div>
     </div>
     <div class="acts"><button class="btn" id="flip">Дээд талыг эргүүлэх</button><label class="btn"><input type="checkbox" id="autoSpk" checked> Автоматаар унших</label></div>
-    <p class="note" id="cvNote">Утсаа ширээн дээр тавихад дээд хагас нь нөгөө хүн рүү харна. 🎤 дараад ярь — дуусахад автоматаар орчуулна. Микрофон таньж чадахгүй бол бичих талбарт дараад Gboard гарын 🎤 товчоор ярьж болно.</p>
+    <p class="note" id="cvNote">Утсаа ширээн дээр тавихад дээд хагас нь нөгөө хүн рүү харна. 🎤 дараад ярь, дуусаад 🎤-ыг дахин дарахад орчуулна. Микрофон таньж чадахгүй бол бичих талбарт дараад Gboard гарын 🎤 товчоор ярьж болно.</p>
   </section>
 
   <section id="p-phr">
@@ -292,29 +292,26 @@ let rec=null;
 let stopCur=null;
 const RERR={'not-allowed':'Микрофоны зөвшөөрөл алга. Аппын дүрсийг удаан дарж → App info → Permissions → Microphone → Allow.','service-not-allowed':'Утасны дуу таних үйлчилгээ хаалттай байна. Google апп идэвхтэй, шинэчлэгдсэн эсэхийг шалгана уу.','language-not-supported':'Энэ утас энэ хэлний яриаг таньж чадахгүй байна.','network':'Дуу таних интернэт шаарддаг.','audio-capture':'Микрофон олдсонгүй, эсвэл өөр апп ашиглаж байна.'};
 /* Keeps listening across pauses: Chrome ends a session at the first pause, so we restart it
-   and join the pieces. Finishes when the user taps the mic again, or after a pause with no speech. */
+   and join the pieces. Finishes only when the user taps the mic again (or after 3 minutes). */
 function listen(code,{ready,partial,end}){
   if(stopCur)stopCur(true);
-  let acc='',cur='',done=false,err='',r=null,userStop=false,first=true,empty=0,cap=0;
+  let acc='',cur='',done=false,err='',r=null,userStop=false,first=true,cap=0;
   const text=()=>(acc+' '+cur).replace(/\s+/g,' ').trim();
   const finish=silent=>{if(done)return;done=true;clearTimeout(cap);if(stopCur===stop)stopCur=null;rec=null;const x=r;r=null;try{x&&x.abort()}catch(e){}end(silent?'':text(),err)};
   const stop=silent=>{if(silent||!r){finish(silent);return}userStop=true;try{r.stop()}catch(e){}setTimeout(()=>finish(false),1200)};
   function one(){
     if(done)return;
     const x=new SR();x.lang=code;x.interimResults=true;x.continuous=false;x.maxAlternatives=1;
-    let got=false,ended=false,fin=0;
+    let ended=false,fin=0;
     const next=()=>{
       if(ended)return;ended=true;clearTimeout(fin);
       if(done)return;
       if(cur){acc=text();cur=''}
       if(userStop){finish(false);return}
-      if(got)empty=0;else empty++;
-      if(text()&&empty>=1){finish(false);return}          // spoke, then stayed quiet: done
-      if(!text()&&empty>=2){flash('Дуу сонсогдсонгүй. 🎤 дараад чичрэхийг хүлээгээд яриарай.');finish(false);return}
-      one();
+      one();                                               // keep listening until the user taps the mic again
     };
     x.onstart=()=>{if(first){first=false;try{navigator.vibrate&&navigator.vibrate(60)}catch(e){}ready&&ready()}};
-    x.onresult=e=>{got=true;let t='',isF=false;for(const res of e.results){t+=res[0].transcript;if(res.isFinal)isF=true}
+    x.onresult=e=>{let t='',isF=false;for(const res of e.results){t+=res[0].transcript;if(res.isFinal)isF=true}
       if(isF){acc=(acc+' '+t).trim();cur='';clearTimeout(fin);fin=setTimeout(()=>{try{x.abort()}catch(e){}next()},500)}else cur=t;
       partial(text())};
     x.onerror=e=>{if(e.error==='no-speech'||e.error==='aborted')return;err=e.error;const m=RERR[e.error]||('Дуу таних алдаа: '+e.error);flash(m+' Гарын 🎤 (Gboard)-аар ярьж болно.');finish(false)};
@@ -323,7 +320,7 @@ function listen(code,{ready,partial,end}){
     try{x.start()}catch(e){err='start';flash('Микрофон асахгүй байна ('+(e.name||e.message||e)+'). Гарын 🎤 (Gboard)-аар ярьж болно.');finish(true)}
   }
   stopCur=stop;
-  cap=setTimeout(()=>finish(false),90000);
+  cap=setTimeout(()=>finish(false),180000);
   one();
 }
 function stopListen(){if(stopCur)stopCur(false)}
@@ -462,7 +459,7 @@ document.querySelectorAll('.mic2').forEach(b=>{
     b.dataset.on='1';inp.value='';inp.placeholder='…';
     try{speechSynthesis.cancel()}catch(e){}
     listen(side==='me'?'mn-MN':L[lang].v,{
-      ready:()=>{inp.placeholder=side==='me'?'🎙 Ярина уу… дуусаад 🎤 дар':'🎙 '+HINT[lang];if(!store.get('tipMic',false)){store.set('tipMic',true);flash('Завсарлага авч ярьж болно. Ярьж дуусаад 🎤-ыг дахин дар, эсвэл хэдэн секунд чимээгүй бай — тэгэхэд орчуулна.',9000)}},
+      ready:()=>{inp.placeholder=side==='me'?'🎙 Ярина уу… дуусаад 🎤 дар':'🎙 '+HINT[lang];if(!store.get('tipMic2',false)){store.set('tipMic2',true);flash('Завсарлага авч ярьж болно. Ярьж дуусаад 🎤-ыг дахин дарахад орчуулна.',8000)}},
       partial:t=>{inp.value=t},
       end:(t,err)=>{b.dataset.on='';inp.placeholder=ph;if(t.trim()){inp.value=t;cvSend(side)}else if(err&&err!=='no-speech'&&err!=='aborted'){inp.focus()}}
     });
