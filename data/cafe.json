@@ -1,0 +1,326 @@
+{
+ "id": "cafe",
+ "name": "Кафе, ундаа",
+ "items": [
+  [
+   "Нэг кофе өгнө үү",
+   "A coffee, please",
+   "一杯咖啡",
+   "yì bēi kāfēi",
+   "ขอกาแฟหนึ่งแก้วครับ",
+   "khǎw kaa-fae nʉ̀ng kâeo khráp"
+  ],
+  [
+   "Мөстэй кофе өгнө үү",
+   "Iced coffee, please",
+   "一杯冰咖啡",
+   "yì bēi bīng kāfēi",
+   "ขอกาแฟเย็นครับ",
+   "khǎw kaa-fae yen khráp"
+  ],
+  [
+   "Нэг халуун американо",
+   "A hot Americano, please",
+   "一杯热美式",
+   "yì bēi rè měishì",
+   "ขออเมริกาโน่ร้อนครับ",
+   "khǎw à-mee-rí-kaa-nôo ráwn khráp"
+  ],
+  [
+   "Нэг латте өгнө үү",
+   "A latte, please",
+   "一杯拿铁",
+   "yì bēi nátiě",
+   "ขอลาเต้ครับ",
+   "khǎw laa-tê khráp"
+  ],
+  [
+   "Халуун цай өгнө үү",
+   "Hot tea, please",
+   "一杯热茶",
+   "yì bēi rè chá",
+   "ขอชาร้อนครับ",
+   "khǎw chaa ráwn khráp"
+  ],
+  [
+   "Ногоон цай өгнө үү",
+   "Green tea, please",
+   "我要绿茶",
+   "wǒ yào lǜchá",
+   "ขอชาเขียวครับ",
+   "khǎw chaa-khǐao khráp"
+  ],
+  [
+   "Тайланд сүүтэй цай авъя",
+   "Thai iced tea, please",
+   "一杯泰式奶茶",
+   "yì bēi Tàishì nǎichá",
+   "ขอชาเย็นครับ",
+   "khǎw chaa-yen khráp"
+  ],
+  [
+   "Сүүтэй цай авъя",
+   "Milk tea, please",
+   "一杯奶茶",
+   "yì bēi nǎichá",
+   "ขอชานมครับ",
+   "khǎw chaa-nom khráp"
+  ],
+  [
+   "Сувдтай сүүтэй цай авъя",
+   "Bubble tea, please",
+   "一杯珍珠奶茶",
+   "yì bēi zhēnzhū nǎichá",
+   "ขอชานมไข่มุกครับ",
+   "khǎw chaa-nom khài-múk khráp"
+  ],
+  [
+   "Чихэр багатай",
+   "Less sugar, please",
+   "少糖",
+   "shǎo táng",
+   "หวานน้อยครับ",
+   "wǎan náwy khráp"
+  ],
+  [
+   "Чихэргүй",
+   "No sugar, please",
+   "无糖",
+   "wú táng",
+   "ไม่ใส่น้ำตาลครับ",
+   "mâi sài náam-taan khráp"
+  ],
+  [
+   "Мөсгүй",
+   "No ice, please",
+   "不要冰",
+   "bú yào bīng",
+   "ไม่ใส่น้ำแข็งครับ",
+   "mâi sài náam-khǎeng khráp"
+  ],
+  [
+   "Мөс багатай",
+   "Less ice, please",
+   "少冰",
+   "shǎo bīng",
+   "น้ำแข็งน้อยครับ",
+   "náam-khǎeng náwy khráp"
+  ],
+  [
+   "Халуун уу, хүйтэн үү?",
+   "Hot or iced?",
+   "热的还是冰的？",
+   "rè de háishì bīng de?",
+   "ร้อนหรือเย็นครับ",
+   "ráwn rʉ̌ʉ yen khráp"
+  ],
+  [
+   "Халууныг нь авъя",
+   "Hot, please",
+   "要热的",
+   "yào rè de",
+   "ร้อนครับ",
+   "ráwn khráp"
+  ],
+  [
+   "Мөстэйг нь авъя",
+   "Iced, please",
+   "要冰的",
+   "yào bīng de",
+   "เย็นครับ",
+   "yen khráp"
+  ],
+  [
+   "Бүлээн ус өгнө үү",
+   "Warm water, please",
+   "请给我温水",
+   "qǐng gěi wǒ wēnshuǐ",
+   "ขอน้ำอุ่นครับ",
+   "khǎw náam-ùn khráp"
+  ],
+  [
+   "Нэг шил ус өгнө үү",
+   "A bottle of water, please",
+   "一瓶矿泉水",
+   "yì píng kuàngquánshuǐ",
+   "ขอน้ำเปล่าหนึ่งขวดครับ",
+   "khǎw náam-plàao nʉ̀ng khùat khráp"
+  ],
+  [
+   "Хүйтэн ус байна уу?",
+   "Do you have cold water?",
+   "有冰水吗？",
+   "yǒu bīngshuǐ ma?",
+   "มีน้ำเย็นไหมครับ",
+   "mii náam-yen mǎi khráp"
+  ],
+  [
+   "Нэг шинэ кокос өгнө үү",
+   "A fresh coconut, please",
+   "要一个新鲜椰子",
+   "yào yí gè xīnxiān yēzi",
+   "ขอมะพร้าวสดหนึ่งลูกครับ",
+   "khǎw má-phráao sòt nʉ̀ng lûuk khráp"
+  ],
+  [
+   "Жимсний шейк авъя",
+   "A fruit shake, please",
+   "一杯水果冰沙",
+   "yì bēi shuǐguǒ bīngshā",
+   "ขอน้ำผลไม้ปั่นครับ",
+   "khǎw náam phǒn-lá-mái pàn khráp"
+  ],
+  [
+   "Манго шейк авъя",
+   "A mango smoothie, please",
+   "一杯芒果冰沙",
+   "yì bēi mángguǒ bīngshā",
+   "ขอมะม่วงปั่นครับ",
+   "khǎw má-mûang pàn khráp"
+  ],
+  [
+   "Шинэ шахсан жүржийн шүүс авъя",
+   "Fresh orange juice, please",
+   "一杯鲜榨橙汁",
+   "yì bēi xiānzhà chéngzhī",
+   "ขอน้ำส้มคั้นครับ",
+   "khǎw náam-sôm khán khráp"
+  ],
+  [
+   "Нэг шил шар айраг өгнө үү",
+   "A bottle of beer, please",
+   "一瓶啤酒",
+   "yì píng píjiǔ",
+   "ขอเบียร์หนึ่งขวดครับ",
+   "khǎw bia nʉ̀ng khùat khráp"
+  ],
+  [
+   "Хүйтэн шар айраг байна уу?",
+   "Do you have cold beer?",
+   "有冰啤酒吗？",
+   "yǒu bīng píjiǔ ma?",
+   "มีเบียร์เย็นไหมครับ",
+   "mii bia yen mǎi khráp"
+  ],
+  [
+   "Нэг кока кола өгнө үү",
+   "A Coke, please",
+   "一瓶可乐",
+   "yì píng kělè",
+   "ขอโค้กหนึ่งขวดครับ",
+   "khǎw khóok nʉ̀ng khùat khráp"
+  ],
+  [
+   "Ямар ундаа байна вэ?",
+   "What drinks do you have?",
+   "有什么饮料？",
+   "yǒu shénme yǐnliào?",
+   "มีเครื่องดื่มอะไรบ้างครับ",
+   "mii khrʉ̂ang-dʉ̀ʉm à-rai bâang khráp"
+  ],
+  [
+   "Жижиг аягаар",
+   "Small, please",
+   "小杯",
+   "xiǎo bēi",
+   "แก้วเล็กครับ",
+   "kâeo lék khráp"
+  ],
+  [
+   "Том аягаар",
+   "Large, please",
+   "大杯",
+   "dà bēi",
+   "แก้วใหญ่ครับ",
+   "kâeo yài khráp"
+  ],
+  [
+   "Том хэмжээ байна уу?",
+   "Do you have a large size?",
+   "有大杯吗？",
+   "yǒu dà bēi ma?",
+   "มีแก้วใหญ่ไหมครับ",
+   "mii kâeo yài mǎi khráp"
+  ],
+  [
+   "Авч явах аяганд хийж өгнө үү",
+   "To take away, please",
+   "外带，谢谢",
+   "wàidài, xièxie",
+   "ใส่แก้วกลับบ้านครับ",
+   "sài kâeo klàp bâan khráp"
+  ],
+  [
+   "Соруул өгнө үү",
+   "A straw, please",
+   "请给我一根吸管",
+   "qǐng gěi wǒ yì gēn xīguǎn",
+   "ขอหลอดครับ",
+   "khǎw làwt khráp"
+  ],
+  [
+   "Соруул хэрэггүй",
+   "No straw, thanks",
+   "不要吸管",
+   "bú yào xīguǎn",
+   "ไม่เอาหลอดครับ",
+   "mâi ao làwt khráp"
+  ],
+  [
+   "Таг хийж өгнө үү",
+   "With a lid, please",
+   "请加个盖子",
+   "qǐng jiā gè gàizi",
+   "ขอฝาปิดด้วยครับ",
+   "khǎw fǎa-pìt dûai khráp"
+  ],
+  [
+   "Сүү хийхгүй",
+   "No milk, please",
+   "不要加奶",
+   "bú yào jiā nǎi",
+   "ไม่ใส่นมครับ",
+   "mâi sài nom khráp"
+  ],
+  [
+   "Шар буурцгийн сүү байна уу?",
+   "Do you have soy milk?",
+   "有豆奶吗？",
+   "yǒu dòunǎi ma?",
+   "มีนมถั่วเหลืองไหมครับ",
+   "mii nom thùa-lʉ̌ang mǎi khráp"
+  ],
+  [
+   "Охиндоо кофейнгүй ундаа авъя",
+   "Something caffeine-free for my daughter",
+   "给我女儿来一杯不含咖啡因的",
+   "gěi wǒ nǚ'ér lái yì bēi bù hán kāfēiyīn de",
+   "ขอเครื่องดื่มไม่มีคาเฟอีนให้ลูกสาวครับ",
+   "khǎw khrʉ̂ang-dʉ̀ʉm mâi mii khaa-fee-iin hâi lûuk-sǎao khráp"
+  ],
+  [
+   "Халуун шоколад авъя",
+   "Hot chocolate, please",
+   "一杯热巧克力",
+   "yì bēi rè qiǎokèlì",
+   "ขอโกโก้ร้อนครับ",
+   "khǎw koo-kôo ráwn khráp"
+  ],
+  [
+   "Дахиад нэгийг өгнө үү",
+   "Another one, please",
+   "再来一杯",
+   "zài lái yì bēi",
+   "ขออีกแก้วครับ",
+   "khǎw ìik kâeo khráp"
+  ],
+  [
+   "Лаймтай содтой ус авъя",
+   "Lime soda, please",
+   "一杯青柠苏打",
+   "yì bēi qīngníng sūdǎ",
+   "ขอโซดามะนาวครับ",
+   "khǎw soo-daa má-naao khráp"
+  ]
+ ]
+}

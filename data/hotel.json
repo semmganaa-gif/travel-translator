@@ -1,0 +1,486 @@
+{
+ "id": "hotel",
+ "name": "Зочид буудал",
+ "items": [
+  [
+   "Би өрөө захиалсан",
+   "I booked a room",
+   "我订了房间",
+   "wǒ dìng le fángjiān",
+   "ผมจองห้องไว้ครับ",
+   "phǒm jawng hâwng wái khráp"
+  ],
+  [
+   "Энэ миний захиалгын баталгаа",
+   "Here is my booking confirmation",
+   "这是我的预订确认",
+   "zhè shì wǒ de yùdìng quèrèn",
+   "นี่ใบยืนยันการจองครับ",
+   "nîi bai yʉʉn-yan kaan-jawng khráp"
+  ],
+  [
+   "Буудалд бүртгүүлье",
+   "I'd like to check in",
+   "我要办入住",
+   "wǒ yào bàn rùzhù",
+   "ผมขอเช็คอินครับ",
+   "phǒm khǎw chék-in khráp"
+  ],
+  [
+   "Өрөөгөө хүлээлгэн өгье",
+   "I'd like to check out",
+   "我要退房",
+   "wǒ yào tuìfáng",
+   "ผมขอเช็คเอาท์ครับ",
+   "phǒm khǎw chék-áo khráp"
+  ],
+  [
+   "Эрт орж болох уу?",
+   "Can we check in early?",
+   "可以提前入住吗？",
+   "kěyǐ tíqián rùzhù ma?",
+   "เช็คอินก่อนเวลาได้ไหมครับ",
+   "chék-in kàwn wee-laa dâai mǎi khráp"
+  ],
+  [
+   "Хэдэн цагаас өрөөнд орж болох вэ?",
+   "What time is check-in?",
+   "几点可以入住？",
+   "jǐ diǎn kěyǐ rùzhù?",
+   "เช็คอินได้กี่โมงครับ",
+   "chék-in dâai kìi moong khráp"
+  ],
+  [
+   "Хэдэн цагт өрөөгөө өгөх вэ?",
+   "What time is check-out?",
+   "几点退房？",
+   "jǐ diǎn tuìfáng?",
+   "เช็คเอาท์กี่โมงครับ",
+   "chék-áo kìi moong khráp"
+  ],
+  [
+   "Арай орой гарч болох уу?",
+   "Can we have a late check-out?",
+   "可以晚点退房吗？",
+   "kěyǐ wǎn diǎn tuìfáng ma?",
+   "ขอเช็คเอาท์ช้าหน่อยได้ไหมครับ",
+   "khǎw chék-áo cháa nàwy dâai mǎi khráp"
+  ],
+  [
+   "Нэмэлт төлбөртэй юу?",
+   "Is there an extra charge?",
+   "要加钱吗？",
+   "yào jiā qián ma?",
+   "ต้องจ่ายเพิ่มไหมครับ",
+   "tâwng jàai phə̂əm mǎi khráp"
+  ],
+  [
+   "Ачааг маань хадгалж өгөх үү?",
+   "Can you keep our luggage?",
+   "可以寄存行李吗？",
+   "kěyǐ jìcún xíngli ma?",
+   "ฝากกระเป๋าไว้ได้ไหมครับ",
+   "fàak krà-pǎo wái dâai mǎi khráp"
+  ],
+  [
+   "Бид оройн 5 цагт ирж авна",
+   "We'll pick it up at 5 p.m.",
+   "我们下午五点来取",
+   "wǒmen xiàwǔ wǔ diǎn lái qǔ",
+   "เราจะมารับตอนห้าโมงเย็นครับ",
+   "rao jà maa ráp tawn hâa moong yen khráp"
+  ],
+  [
+   "Өглөөний цай хэдэн цагт вэ?",
+   "What time is breakfast?",
+   "早餐几点？",
+   "zǎocān jǐ diǎn?",
+   "อาหารเช้ากี่โมงครับ",
+   "aa-hǎan cháao kìi moong khráp"
+  ],
+  [
+   "Өглөөний цай хаана уух вэ?",
+   "Where is breakfast served?",
+   "在哪里吃早餐？",
+   "zài nǎlǐ chī zǎocān?",
+   "ทานอาหารเช้าที่ไหนครับ",
+   "thaan aa-hǎan cháao thîi-nǎi khráp"
+  ],
+  [
+   "Өглөөний цай багтсан уу?",
+   "Is breakfast included?",
+   "含早餐吗？",
+   "hán zǎocān ma?",
+   "รวมอาหารเช้าไหมครับ",
+   "ruam aa-hǎan cháao mǎi khráp"
+  ],
+  [
+   "Нэмж алчуур өгөх үү?",
+   "Could we have more towels?",
+   "可以多给几条毛巾吗？",
+   "kěyǐ duō gěi jǐ tiáo máojīn ma?",
+   "ขอผ้าเช็ดตัวเพิ่มได้ไหมครับ",
+   "khǎw phâa-chét-tua phə̂əm dâai mǎi khráp"
+  ],
+  [
+   "Усан сангийн алчуур өгнө үү",
+   "Pool towels, please",
+   "请给我们泳池毛巾",
+   "qǐng gěi wǒmen yǒngchí máojīn",
+   "ขอผ้าเช็ดตัวสำหรับสระว่ายน้ำครับ",
+   "khǎw phâa-chét-tua sǎm-ràp sà-wâai-náam khráp"
+  ],
+  [
+   "Агааржуулагч ажиллахгүй байна",
+   "The air conditioner doesn't work",
+   "空调坏了",
+   "kōngtiáo huài le",
+   "แอร์เสียครับ",
+   "ɛɛ sǐa khráp"
+  ],
+  [
+   "Агааржуулагчийг яаж асаах вэ?",
+   "How do I turn on the air conditioner?",
+   "空调怎么开？",
+   "kōngtiáo zěnme kāi?",
+   "เปิดแอร์ยังไงครับ",
+   "pə̀ət ɛɛ yang-ngai khráp"
+  ],
+  [
+   "Халуун ус гарахгүй байна",
+   "There's no hot water",
+   "没有热水",
+   "méiyǒu rèshuǐ",
+   "ไม่มีน้ำร้อนครับ",
+   "mâi mii náam-ráwn khráp"
+  ],
+  [
+   "Шүршүүр ажиллахгүй байна",
+   "The shower doesn't work",
+   "淋浴坏了",
+   "línyù huài le",
+   "ฝักบัวเสียครับ",
+   "fàk-bua sǐa khráp"
+  ],
+  [
+   "Жорлон бөглөрчихсөн",
+   "The toilet is blocked",
+   "马桶堵了",
+   "mǎtǒng dǔ le",
+   "ชักโครกตันครับ",
+   "chák-khrôok tan khráp"
+  ],
+  [
+   "Wi-Fi ажиллахгүй байна",
+   "The Wi-Fi isn't working",
+   "Wi-Fi连不上",
+   "Wi-Fi lián bu shàng",
+   "ไวไฟใช้ไม่ได้ครับ",
+   "wai-fai chái mâi dâai khráp"
+  ],
+  [
+   "Сейфийг яаж ашиглах вэ?",
+   "How do I use the safe?",
+   "保险箱怎么用？",
+   "bǎoxiǎnxiāng zěnme yòng?",
+   "ตู้เซฟใช้ยังไงครับ",
+   "tûu-séep chái yang-ngai khráp"
+  ],
+  [
+   "Сейф онгойхгүй байна",
+   "The safe won't open",
+   "保险箱打不开",
+   "bǎoxiǎnxiāng dǎ bu kāi",
+   "ตู้เซฟเปิดไม่ได้ครับ",
+   "tûu-séep pə̀ət mâi dâai khráp"
+  ],
+  [
+   "Бидэнд такси дуудаж өгөх үү?",
+   "Could you call a taxi for us?",
+   "可以帮我们叫辆出租车吗？",
+   "kěyǐ bāng wǒmen jiào liàng chūzūchē ma?",
+   "ช่วยเรียกแท็กซี่ให้หน่อยได้ไหมครับ",
+   "chûai rîak thɛ́k-sîi hâi nàwy dâai mǎi khráp"
+  ],
+  [
+   "Угаалгын үйлчилгээ байна уу?",
+   "Do you have laundry service?",
+   "有洗衣服务吗？",
+   "yǒu xǐyī fúwù ma?",
+   "มีบริการซักผ้าไหมครับ",
+   "mii baw-rí-kaan sák-phâa mǎi khráp"
+  ],
+  [
+   "Хувцас хэзээ бэлэн болох вэ?",
+   "When will the laundry be ready?",
+   "衣服什么时候洗好？",
+   "yīfu shénme shíhou xǐ hǎo?",
+   "ผ้าจะเสร็จเมื่อไหร่ครับ",
+   "phâa jà sèt mʉ̂a-rài khráp"
+  ],
+  [
+   "Дээд давхарт өрөө өгөх үү?",
+   "Could we have a room on a higher floor?",
+   "可以给我们高一点的楼层吗？",
+   "kěyǐ gěi wǒmen gāo yìdiǎn de lóucéng ma?",
+   "ขอห้องชั้นสูงๆ ได้ไหมครับ",
+   "khǎw hâwng chán sǔung-sǔung dâai mǎi khráp"
+  ],
+  [
+   "Нэмэлт ор хэд вэ?",
+   "How much is an extra bed?",
+   "加床多少钱？",
+   "jiā chuáng duōshǎo qián?",
+   "เตียงเสริมเท่าไหร่ครับ",
+   "tiang-sə̌əm thâo-rài khráp"
+  ],
+  [
+   "Чимээгүй өрөө өгөх үү?",
+   "Could we have a quiet room?",
+   "可以给我们一间安静的房间吗？",
+   "kěyǐ gěi wǒmen yì jiān ānjìng de fángjiān ma?",
+   "ขอห้องที่เงียบหน่อยได้ไหมครับ",
+   "khǎw hâwng thîi ngîap nàwy dâai mǎi khráp"
+  ],
+  [
+   "Өрөө хэтэрхий чимээтэй байна",
+   "The room is too noisy",
+   "房间太吵了",
+   "fángjiān tài chǎo le",
+   "ห้องเสียงดังเกินไปครับ",
+   "hâwng sǐang dang kəən pai khráp"
+  ],
+  [
+   "Өрөө сольж болох уу?",
+   "Can we change rooms?",
+   "可以换房间吗？",
+   "kěyǐ huàn fángjiān ma?",
+   "ขอเปลี่ยนห้องได้ไหมครับ",
+   "khǎw plìan hâwng dâai mǎi khráp"
+  ],
+  [
+   "Нэхэмжлэх авч болох уу?",
+   "Can I have an invoice?",
+   "可以开发票吗？",
+   "kěyǐ kāi fāpiào ma?",
+   "ขอใบกำกับภาษีได้ไหมครับ",
+   "khǎw bai kam-kàp phaa-sǐi dâai mǎi khráp"
+  ],
+  [
+   "Барьцаа хэд вэ?",
+   "How much is the deposit?",
+   "押金多少？",
+   "yājīn duōshǎo?",
+   "เงินมัดจำเท่าไหร่ครับ",
+   "ngən mát-jam thâo-rài khráp"
+  ],
+  [
+   "Барьцааны мөнгөө буцааж авах уу?",
+   "Will I get the deposit back?",
+   "押金会退吗？",
+   "yājīn huì tuì ma?",
+   "จะได้เงินมัดจำคืนไหมครับ",
+   "jà dâai ngən mát-jam khʉʉn mǎi khráp"
+  ],
+  [
+   "Би өрөөний картаа гээчихлээ",
+   "I lost my room key card",
+   "我的房卡丢了",
+   "wǒ de fángkǎ diū le",
+   "คีย์การ์ดหายครับ",
+   "khii-káat hǎai khráp"
+  ],
+  [
+   "Картаа өрөөндөө мартчихлаа",
+   "I left my key card in the room",
+   "我把房卡忘在房间里了",
+   "wǒ bǎ fángkǎ wàng zài fángjiān lǐ le",
+   "ผมลืมคีย์การ์ดไว้ในห้องครับ",
+   "phǒm lʉʉm khii-káat wái nai hâwng khráp"
+  ],
+  [
+   "Өрөөний карт ажиллахгүй байна",
+   "The key card doesn't work",
+   "房卡打不开门",
+   "fángkǎ dǎ bu kāi mén",
+   "คีย์การ์ดเปิดประตูไม่ได้ครับ",
+   "khii-káat pə̀ət prà-tuu mâi dâai khráp"
+  ],
+  [
+   "Өрөөг маань цэвэрлэж өгнө үү",
+   "Please clean our room",
+   "请打扫一下房间",
+   "qǐng dǎsǎo yíxià fángjiān",
+   "ช่วยทำความสะอาดห้องด้วยครับ",
+   "chûai tham khwaam-sà-àat hâwng dûai khráp"
+  ],
+  [
+   "Өнөөдөр цэвэрлэх хэрэггүй",
+   "No need to clean today",
+   "今天不用打扫",
+   "jīntiān bú yòng dǎsǎo",
+   "วันนี้ไม่ต้องทำความสะอาดครับ",
+   "wan-níi mâi tâwng tham khwaam-sà-àat khráp"
+  ],
+  [
+   "Нэмж ариун цэврийн цаас өгөх үү?",
+   "Could we have more toilet paper?",
+   "可以再给一卷卫生纸吗？",
+   "kěyǐ zài gěi yì juǎn wèishēngzhǐ ma?",
+   "ขอกระดาษทิชชู่เพิ่มได้ไหมครับ",
+   "khǎw krà-dàat thít-chûu phə̂əm dâai mǎi khráp"
+  ],
+  [
+   "Дахиад нэг дэр авч болох уу?",
+   "Could I have another pillow?",
+   "可以再给一个枕头吗？",
+   "kěyǐ zài gěi yí gè zhěntou ma?",
+   "ขอหมอนเพิ่มอีกใบได้ไหมครับ",
+   "khǎw mǎwn phə̂əm ìik bai dâai mǎi khráp"
+  ],
+  [
+   "Энэ ус үнэгүй юу?",
+   "Is this water free?",
+   "这个水是免费的吗？",
+   "zhège shuǐ shì miǎnfèi de ma?",
+   "น้ำนี้ฟรีไหมครับ",
+   "náam níi frii mǎi khráp"
+  ],
+  [
+   "Усан сан хаана байна?",
+   "Where is the swimming pool?",
+   "游泳池在哪里？",
+   "yóuyǒngchí zài nǎlǐ?",
+   "สระว่ายน้ำอยู่ที่ไหนครับ",
+   "sà-wâai-náam yùu thîi-nǎi khráp"
+  ],
+  [
+   "Фитнес хаана байна?",
+   "Where is the gym?",
+   "健身房在哪里？",
+   "jiànshēnfáng zài nǎlǐ?",
+   "ฟิตเนสอยู่ที่ไหนครับ",
+   "fít-nét yùu thîi-nǎi khráp"
+  ],
+  [
+   "Манай өрөө хэдэн давхарт вэ?",
+   "Which floor is our room on?",
+   "我们的房间在几楼？",
+   "wǒmen de fángjiān zài jǐ lóu?",
+   "ห้องเราอยู่ชั้นไหนครับ",
+   "hâwng rao yùu chán nǎi khráp"
+  ],
+  [
+   "Өрөөнд данх байна уу?",
+   "Is there a kettle in the room?",
+   "房间里有烧水壶吗？",
+   "fángjiān lǐ yǒu shāoshuǐhú ma?",
+   "ในห้องมีกาต้มน้ำไหมครับ",
+   "nai hâwng mii kaa-tôm-náam mǎi khráp"
+  ],
+  [
+   "Өглөө 6 цагт сэрээж өгнө үү",
+   "Please give us a wake-up call at 6 a.m.",
+   "请早上六点叫醒我们",
+   "qǐng zǎoshang liù diǎn jiàoxǐng wǒmen",
+   "ช่วยโทรปลุกตอนหกโมงเช้าด้วยครับ",
+   "chûai thoo plùk tawn hòk moong cháao dûai khráp"
+  ],
+  [
+   "Бид дахиад нэг хоног баймаар байна",
+   "We'd like to stay one more night",
+   "我们想再住一晚",
+   "wǒmen xiǎng zài zhù yì wǎn",
+   "เราขออยู่ต่ออีกคืนครับ",
+   "rao khǎw yùu tàw ìik khʉʉn khráp"
+  ],
+  [
+   "Хоёр ортой өрөө байна уу?",
+   "Do you have a room with two beds?",
+   "有双床房吗？",
+   "yǒu shuāngchuángfáng ma?",
+   "มีห้องสองเตียงไหมครับ",
+   "mii hâwng sǎwng tiang mǎi khráp"
+  ],
+  [
+   "Гурван хүний өрөө байна уу?",
+   "Do you have a room for three?",
+   "有三人间吗？",
+   "yǒu sānrénjiān ma?",
+   "มีห้องสำหรับสามคนไหมครับ",
+   "mii hâwng sǎm-ràp sǎam khon mǎi khráp"
+  ],
+  [
+   "Нэг хоног нь хэд вэ?",
+   "How much per night?",
+   "一晚多少钱？",
+   "yì wǎn duōshǎo qián?",
+   "คืนละเท่าไหร่ครับ",
+   "khʉʉn lá thâo-rài khráp"
+  ],
+  [
+   "Өрөөг эхлээд харж болох уу?",
+   "Can I see the room first?",
+   "可以先看看房间吗？",
+   "kěyǐ xiān kànkan fángjiān ma?",
+   "ขอดูห้องก่อนได้ไหมครับ",
+   "khǎw duu hâwng kàwn dâai mǎi khráp"
+  ],
+  [
+   "Өрөөнд тамхины үнэр байна",
+   "The room smells of smoke",
+   "房间有烟味",
+   "fángjiān yǒu yānwèi",
+   "ห้องมีกลิ่นบุหรี่ครับ",
+   "hâwng mii klìn bù-rìi khráp"
+  ],
+  [
+   "Өрөөнд шумуул байна",
+   "There are mosquitoes in the room",
+   "房间里有蚊子",
+   "fángjiān lǐ yǒu wénzi",
+   "ในห้องมียุงครับ",
+   "nai hâwng mii yung khráp"
+  ],
+  [
+   "Гэрэл асахгүй байна",
+   "The light doesn't work",
+   "灯不亮",
+   "dēng bú liàng",
+   "ไฟไม่ติดครับ",
+   "fai mâi tìt khráp"
+  ],
+  [
+   "Индүү байна уу?",
+   "Do you have an iron?",
+   "有熨斗吗？",
+   "yǒu yùndǒu ma?",
+   "มีเตารีดไหมครับ",
+   "mii tao-rîit mǎi khráp"
+  ],
+  [
+   "Зочид буудлын нэрийн хуудас авч болох уу?",
+   "Can I have the hotel's card?",
+   "可以给我一张酒店名片吗？",
+   "kěyǐ gěi wǒ yì zhāng jiǔdiàn míngpiàn ma?",
+   "ขอนามบัตรโรงแรมได้ไหมครับ",
+   "khǎw naam-bàt roong-rɛɛm dâai mǎi khráp"
+  ],
+  [
+   "Засах хүн явуулж өгнө үү",
+   "Please send someone to fix it",
+   "请派人来修一下",
+   "qǐng pài rén lái xiū yíxià",
+   "ช่วยส่งคนมาซ่อมหน่อยครับ",
+   "chûai sòng khon maa sâwm nàwy khráp"
+  ],
+  [
+   "Баярлалаа, бидэнд их таалагдлаа",
+   "Thank you, we enjoyed our stay",
+   "谢谢，我们住得很开心",
+   "xièxie, wǒmen zhù de hěn kāixīn",
+   "ขอบคุณครับ เราพักสบายมากครับ",
+   "khàwp-khun khráp, rao phák sà-baai mâak khráp"
+  ]
+ ]
+}

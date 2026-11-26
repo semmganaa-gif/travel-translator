@@ -1,0 +1,406 @@
+{
+ "id": "sights",
+ "name": "Үзвэр, тасалбар",
+ "items": [
+  [
+   "Хоёр том хүний тасалбар өгнө үү",
+   "Two adult tickets, please",
+   "两张成人票",
+   "liǎng zhāng chéngrén piào",
+   "ขอตั๋วผู้ใหญ่สองใบครับ",
+   "khǎw tǔa phûu-yài sǎwng bai khráp"
+  ],
+  [
+   "Нэг хүүхдийн тасалбар өгнө үү",
+   "One child ticket, please",
+   "一张儿童票",
+   "yì zhāng értóng piào",
+   "ขอตั๋วเด็กหนึ่งใบครับ",
+   "khǎw tǔa dèk nʉ̀ng bai khráp"
+  ],
+  [
+   "Орох үнэ хэд вэ?",
+   "How much is the entrance fee?",
+   "门票多少钱？",
+   "ménpiào duōshao qián?",
+   "ค่าเข้าเท่าไหร่ครับ",
+   "khâa khâo thâo-rài khráp"
+  ],
+  [
+   "Хүүхдийн үнэ байгаа юу?",
+   "Is there a child price?",
+   "有儿童票吗？",
+   "yǒu értóng piào ma?",
+   "มีราคาเด็กไหมครับ",
+   "mii raa-khaa dèk mǎi khráp"
+  ],
+  [
+   "Хэдэн нас хүртэл хүүхдийн үнэ вэ?",
+   "Up to what age is the child price?",
+   "几岁以下买儿童票？",
+   "jǐ suì yǐxià mǎi értóng piào?",
+   "ราคาเด็กถึงอายุเท่าไหร่ครับ",
+   "raa-khaa dèk thʉ̌ng aa-yú thâo-rài khráp"
+  ],
+  [
+   "Хоол оруулж болох уу?",
+   "Can we bring food inside?",
+   "可以带吃的进去吗？",
+   "kěyǐ dài chī de jìnqù ma?",
+   "เอาอาหารเข้าไปได้ไหมครับ",
+   "ao aa-hǎan khâo pai dâai mǎi khráp"
+  ],
+  [
+   "Гэр бүлийн тасалбар байгаа юу?",
+   "Is there a family ticket?",
+   "有家庭票吗？",
+   "yǒu jiātíng piào ma?",
+   "มีตั๋วครอบครัวไหมครับ",
+   "mii tǔa khrâwp-khrua mǎi khráp"
+  ],
+  [
+   "Үнэгүй юу?",
+   "Is it free?",
+   "免费吗？",
+   "miǎnfèi ma?",
+   "ฟรีไหมครับ",
+   "frii mǎi khráp"
+  ],
+  [
+   "Энд хэдэн цагт нээдэг вэ?",
+   "What time does it open?",
+   "这里几点开门？",
+   "zhèlǐ jǐ diǎn kāimén?",
+   "ที่นี่เปิดกี่โมงครับ",
+   "thîi-nîi pə̀ət kìi moong khráp"
+  ],
+  [
+   "Энд хэдэн цагт хаадаг вэ?",
+   "What time does it close?",
+   "这里几点关门？",
+   "zhèlǐ jǐ diǎn guānmén?",
+   "ที่นี่ปิดกี่โมงครับ",
+   "thîi-nîi pìt kìi moong khráp"
+  ],
+  [
+   "Өнөөдөр энд ажиллаж байгаа юу?",
+   "Is it open today?",
+   "今天开门吗？",
+   "jīntiān kāimén ma?",
+   "วันนี้ที่นี่เปิดไหมครับ",
+   "wan-níi thîi-nîi pə̀ət mǎi khráp"
+  ],
+  [
+   "Хөтөчтэй аялал байгаа юу?",
+   "Is there a guided tour?",
+   "有导游讲解吗？",
+   "yǒu dǎoyóu jiǎngjiě ma?",
+   "มีไกด์นำเที่ยวไหมครับ",
+   "mii kai nam thîao mǎi khráp"
+  ],
+  [
+   "Англи хэлтэй хөтөч байгаа юу?",
+   "Is there an English-speaking guide?",
+   "有英语导游吗？",
+   "yǒu Yīngyǔ dǎoyóu ma?",
+   "มีไกด์ภาษาอังกฤษไหมครับ",
+   "mii kai phaa-sǎa ang-krìt mǎi khráp"
+  ],
+  [
+   "Зураг авч болох уу?",
+   "Can I take photos?",
+   "可以拍照吗？",
+   "kěyǐ pāizhào ma?",
+   "ถ่ายรูปได้ไหมครับ",
+   "thàai rûup dâai mǎi khráp"
+  ],
+  [
+   "Бидний зургийг авч өгөх үү?",
+   "Could you take a photo of us?",
+   "可以帮我们拍张照吗？",
+   "kěyǐ bāng wǒmen pāi zhāng zhào ma?",
+   "ช่วยถ่ายรูปพวกเราหน่อยได้ไหมครับ",
+   "chûai thàai rûup phûak-rao nàwy dâai mǎi khráp"
+  ],
+  [
+   "Дахиад нэгийг авч өгөөч",
+   "One more, please",
+   "再拍一张",
+   "zài pāi yì zhāng",
+   "ขออีกรูปครับ",
+   "khǎw ìik rûup khráp"
+  ],
+  [
+   "Гутлаа тайлах хэрэгтэй юу?",
+   "Do I need to take off my shoes?",
+   "要脱鞋吗？",
+   "yào tuō xié ma?",
+   "ต้องถอดรองเท้าไหมครับ",
+   "tâwng thàwt rawng-tháao mǎi khráp"
+  ],
+  [
+   "Гутлаа хаана тавих вэ?",
+   "Where do I leave my shoes?",
+   "鞋子放在哪里？",
+   "xiézi fàng zài nǎlǐ?",
+   "วางรองเท้าไว้ที่ไหนครับ",
+   "waang rawng-tháao wái thîi-nǎi khráp"
+  ],
+  [
+   "Ийм хувцастай сүмд орж болох уу?",
+   "Can I enter the temple dressed like this?",
+   "穿这样可以进寺庙吗？",
+   "chuān zhèyàng kěyǐ jìn sìmiào ma?",
+   "แต่งตัวแบบนี้เข้าวัดได้ไหมครับ",
+   "tɛ̀ng-tua bɛ̀ɛp níi khâo wát dâai mǎi khráp"
+  ],
+  [
+   "Нөмрөх даавуу зээлдүүлдэг үү?",
+   "Do you lend cover-up cloths?",
+   "有遮盖用的布可以借吗？",
+   "yǒu zhēgài yòng de bù kěyǐ jiè ma?",
+   "มีผ้าคลุมให้ยืมไหมครับ",
+   "mii phâa-khlum hâi yʉʉm mǎi khráp"
+  ],
+  [
+   "Тасалбарыг онлайнаар авч болох уу?",
+   "Can I buy tickets online?",
+   "可以网上买票吗？",
+   "kěyǐ wǎngshàng mǎi piào ma?",
+   "ซื้อตั๋วออนไลน์ได้ไหมครับ",
+   "sʉ́ʉ tǔa awn-laai dâai mǎi khráp"
+  ],
+  [
+   "Би онлайнаар захиалсан",
+   "I booked online",
+   "我在网上预订了",
+   "wǒ zài wǎngshàng yùdìng le",
+   "ผมจองออนไลน์ไว้แล้วครับ",
+   "phǒm jawng awn-laai wái lɛ́ɛo khráp"
+  ],
+  [
+   "Энэ миний QR код",
+   "Here is my QR code",
+   "这是我的二维码",
+   "zhè shì wǒ de èrwéimǎ",
+   "นี่คิวอาร์โค้ดของผมครับ",
+   "nîi khiu-aa-khóot khǎwng phǒm khráp"
+  ],
+  [
+   "Хэр удаан дугаарлах вэ?",
+   "How long is the queue?",
+   "要排多久？",
+   "yào pái duō jiǔ?",
+   "ต้องต่อคิวนานไหมครับ",
+   "tâwng tàw khiu naan mǎi khráp"
+  ],
+  [
+   "Дараалал хаана байна?",
+   "Where is the queue?",
+   "在哪里排队？",
+   "zài nǎlǐ páiduì?",
+   "ต่อแถวตรงไหนครับ",
+   "tàw thɛ̌ɛo trong-nǎi khráp"
+  ],
+  [
+   "Энэ тасалбарын дараалал мөн үү?",
+   "Is this the line for tickets?",
+   "这是买票的队吗？",
+   "zhè shì mǎi piào de duì ma?",
+   "ต่อแถวตรงนี้เพื่อซื้อตั๋วใช่ไหมครับ",
+   "tàw thɛ̌ɛo trong-níi phʉ̂a sʉ́ʉ tǔa châi mǎi khráp"
+  ],
+  [
+   "Тоглолт хэдэн цагт эхлэх вэ?",
+   "What time does the show start?",
+   "表演几点开始？",
+   "biǎoyǎn jǐ diǎn kāishǐ?",
+   "การแสดงเริ่มกี่โมงครับ",
+   "kaan-sà-dɛɛng rə̂əm kìi moong khráp"
+  ],
+  [
+   "Суудал үлдсэн үү?",
+   "Are there seats left?",
+   "还有座位吗？",
+   "hái yǒu zuòwèi ma?",
+   "ยังมีที่นั่งเหลือไหมครับ",
+   "yang mii thîi-nâng lʉ̌a mǎi khráp"
+  ],
+  [
+   "Арлын аялал хэд вэ?",
+   "How much is the island tour?",
+   "跳岛游多少钱？",
+   "tiàodǎo yóu duōshao qián?",
+   "ทัวร์เกาะราคาเท่าไหร่ครับ",
+   "thua kàw raa-khaa thâo-rài khráp"
+  ],
+  [
+   "Юу багтсан бэ?",
+   "What's included?",
+   "包括什么？",
+   "bāokuò shénme?",
+   "รวมอะไรบ้างครับ",
+   "ruam à-rai bâang khráp"
+  ],
+  [
+   "Аудио хөтөч байгаа юу?",
+   "Is there an audio guide?",
+   "有语音导览吗？",
+   "yǒu yǔyīn dǎolǎn ma?",
+   "มีออดิโอไกด์ไหมครับ",
+   "mii aw-dii-oo kai mǎi khráp"
+  ],
+  [
+   "Зочид буудлаас тосч авах уу?",
+   "Do you pick up from the hotel?",
+   "可以到酒店接吗？",
+   "kěyǐ dào jiǔdiàn jiē ma?",
+   "มีรถรับที่โรงแรมไหมครับ",
+   "mii rót ráp thîi roong-rɛɛm mǎi khráp"
+  ],
+  [
+   "Хэдэн цагт ирж авах вэ?",
+   "What time is pickup?",
+   "几点来接？",
+   "jǐ diǎn lái jiē?",
+   "มารับกี่โมงครับ",
+   "maa ráp kìi moong khráp"
+  ],
+  [
+   "Гараад дахин орж болох уу?",
+   "Can I re-enter later?",
+   "出去以后还能再进来吗？",
+   "chūqù yǐhòu hái néng zài jìnlai ma?",
+   "ออกแล้วกลับเข้ามาได้ไหมครับ",
+   "àwk lɛ́ɛo klàp khâo maa dâai mǎi khráp"
+  ],
+  [
+   "Завиар аялах нь хэр удаан вэ?",
+   "How long is the boat trip?",
+   "坐船游览多长时间？",
+   "zuò chuán yóulǎn duō cháng shíjiān?",
+   "ล่องเรือนานเท่าไหร่ครับ",
+   "lâwng rʉa naan thâo-rài khráp"
+  ],
+  [
+   "Голын аялалын хоёр тасалбар өгнө үү",
+   "Two river cruise tickets, please",
+   "两张游船票",
+   "liǎng zhāng yóuchuán piào",
+   "ขอตั๋วล่องเรือสองใบครับ",
+   "khǎw tǔa lâwng rʉa sǎwng bai khráp"
+  ],
+  [
+   "Гэрэл хэдэн цагт асах вэ?",
+   "What time do the lights come on?",
+   "几点亮灯？",
+   "jǐ diǎn liàng dēng?",
+   "เปิดไฟกี่โมงครับ",
+   "pə̀ət fai kìi moong khráp"
+  ],
+  [
+   "Салют хэдэн цагт эхлэх вэ?",
+   "What time are the fireworks?",
+   "烟花几点开始？",
+   "yānhuā jǐ diǎn kāishǐ?",
+   "ดอกไม้ไฟเริ่มกี่โมงครับ",
+   "dàwk-máai-fai rə̂əm kìi moong khráp"
+  ],
+  [
+   "Парад хэдэн цагт эхлэх вэ?",
+   "What time is the parade?",
+   "巡游几点开始？",
+   "xúnyóu jǐ diǎn kāishǐ?",
+   "ขบวนพาเหรดเริ่มกี่โมงครับ",
+   "khà-buan phaa-rèet rə̂əm kìi moong khráp"
+  ],
+  [
+   "Энэ тоглоомд өндрийн хязгаар байгаа юу?",
+   "Is there a height limit for this ride?",
+   "这个项目有身高限制吗？",
+   "zhège xiàngmù yǒu shēngāo xiànzhì ma?",
+   "เครื่องเล่นนี้จำกัดส่วนสูงไหมครับ",
+   "khrʉ̂ang-lên níi jam-kàt sùan-sǔung mǎi khráp"
+  ],
+  [
+   "Би массаж захиалмаар байна",
+   "I'd like to book a massage",
+   "我想预约按摩",
+   "wǒ xiǎng yùyuē ànmó",
+   "ผมอยากจองนวดครับ",
+   "phǒm yàak jawng nûat khráp"
+  ],
+  [
+   "Тай массаж нэг цаг",
+   "Thai massage for one hour",
+   "泰式按摩一个小时",
+   "tàishì ànmó yí gè xiǎoshí",
+   "นวดไทยหนึ่งชั่วโมงครับ",
+   "nûat thai nʉ̀ng chûa-moong khráp"
+  ],
+  [
+   "Хоёр хүнд хөлийн массаж",
+   "Foot massage for two people",
+   "两个人足底按摩",
+   "liǎng gè rén zúdǐ ànmó",
+   "นวดเท้าสองคนครับ",
+   "nûat tháao sǎwng khon khráp"
+  ],
+  [
+   "Нэг цаг нь хэд вэ?",
+   "How much for one hour?",
+   "一个小时多少钱？",
+   "yí gè xiǎoshí duōshao qián?",
+   "ชั่วโมงละเท่าไหร่ครับ",
+   "chûa-moong lá thâo-rài khráp"
+  ],
+  [
+   "Арай зөөлөн",
+   "Softer, please",
+   "轻一点",
+   "qīng yìdiǎn",
+   "เบาๆ หน่อยครับ",
+   "bao-bao nàwy khráp"
+  ],
+  [
+   "Арай хүчтэй",
+   "Harder, please",
+   "重一点",
+   "zhòng yìdiǎn",
+   "แรงอีกนิดครับ",
+   "rɛɛng ìik nít khráp"
+  ],
+  [
+   "Өвдөж байна",
+   "That hurts",
+   "有点疼",
+   "yǒudiǎn téng",
+   "เจ็บครับ",
+   "jèp khráp"
+  ],
+  [
+   "Цугларах газар хаана вэ?",
+   "Where is the meeting point?",
+   "集合地点在哪里？",
+   "jíhé dìdiǎn zài nǎlǐ?",
+   "จุดนัดพบอยู่ที่ไหนครับ",
+   "jùt nát-phóp yùu thîi-nǎi khráp"
+  ],
+  [
+   "Хэдэн цагт буцаж ирэх вэ?",
+   "What time do we come back?",
+   "几点回来？",
+   "jǐ diǎn huílai?",
+   "กลับกี่โมงครับ",
+   "klàp kìi moong khráp"
+  ],
+  [
+   "Энэ газрыг юу гэдэг вэ?",
+   "What is this place called?",
+   "这里叫什么？",
+   "zhèlǐ jiào shénme?",
+   "ที่นี่ชื่ออะไรครับ",
+   "thîi-nîi chʉ̂ʉ à-rai khráp"
+  ]
+ ]
+}

@@ -1,0 +1,406 @@
+{
+ "id": "directions",
+ "name": "Зам асуух",
+ "items": [
+  [
+   "Энэ газар хаана байдаг вэ?",
+   "Where is this place?",
+   "这个地方在哪里？",
+   "zhège dìfang zài nǎlǐ?",
+   "ที่นี่อยู่ที่ไหนครับ",
+   "thîi-nîi yùu thîi-nǎi khráp"
+  ],
+  [
+   "Энд яаж очих вэ?",
+   "How do I get here?",
+   "这里怎么走？",
+   "zhèlǐ zěnme zǒu?",
+   "ไปที่นี่ยังไงครับ",
+   "pai thîi-nîi yang-ngai khráp"
+  ],
+  [
+   "Хол уу?",
+   "Is it far?",
+   "远吗？",
+   "yuǎn ma?",
+   "ไกลไหมครับ",
+   "klai mǎi khráp"
+  ],
+  [
+   "Алхаад очиж болох уу?",
+   "Can I walk there?",
+   "走路可以到吗？",
+   "zǒulù kěyǐ dào ma?",
+   "เดินไปได้ไหมครับ",
+   "dəən pai dâai mǎi khráp"
+  ],
+  [
+   "Алхаад хэдэн минут вэ?",
+   "How many minutes on foot?",
+   "走路要几分钟？",
+   "zǒulù yào jǐ fēnzhōng?",
+   "เดินไปกี่นาทีครับ",
+   "dəən pai kìi naa-thii khráp"
+  ],
+  [
+   "Газрын зураг дээр зааж өгнө үү",
+   "Please show me on the map",
+   "请在地图上指给我看",
+   "qǐng zài dìtú shàng zhǐ gěi wǒ kàn",
+   "ช่วยชี้ในแผนที่ให้ดูหน่อยครับ",
+   "chûai chíi nai phɛ̌ɛn-thîi hâi duu nàwy khráp"
+  ],
+  [
+   "Бид одоо хаана байна?",
+   "Where are we now?",
+   "我们现在在哪儿？",
+   "wǒmen xiànzài zài nǎr?",
+   "ตอนนี้เราอยู่ตรงไหนครับ",
+   "tawn-níi rao yùu trong-nǎi khráp"
+  ],
+  [
+   "Хамгийн ойрын ATM хаана байна?",
+   "Where is the nearest ATM?",
+   "最近的ATM在哪里？",
+   "zuì jìn de ATM zài nǎlǐ?",
+   "ตู้เอทีเอ็มที่ใกล้ที่สุดอยู่ที่ไหนครับ",
+   "tûu ee-thii-em thîi klâi thîi-sùt yùu thîi-nǎi khráp"
+  ],
+  [
+   "Ойролцоо 7-Eleven байна уу?",
+   "Is there a 7-Eleven nearby?",
+   "附近有便利店吗？",
+   "fùjìn yǒu biànlìdiàn ma?",
+   "แถวนี้มีเซเว่นไหมครับ",
+   "thɛ̌ɛo-níi mii see-wên mǎi khráp"
+  ],
+  [
+   "Хамгийн ойрын эмийн сан хаана байна?",
+   "Where is the nearest pharmacy?",
+   "最近的药店在哪里？",
+   "zuì jìn de yàodiàn zài nǎlǐ?",
+   "ร้านขายยาที่ใกล้ที่สุดอยู่ที่ไหนครับ",
+   "ráan khǎai yaa thîi klâi thîi-sùt yùu thîi-nǎi khráp"
+  ],
+  [
+   "Бие засах газар хаана байна?",
+   "Where is the restroom?",
+   "洗手间在哪里？",
+   "xǐshǒujiān zài nǎlǐ?",
+   "ห้องน้ำอยู่ที่ไหนครับ",
+   "hâwng-náam yùu thîi-nǎi khráp"
+  ],
+  [
+   "Хамгийн ойрын метроны буудал хаана байна?",
+   "Where is the nearest metro station?",
+   "最近的地铁站在哪里？",
+   "zuì jìn de dìtiě zhàn zài nǎlǐ?",
+   "สถานีรถไฟฟ้าที่ใกล้ที่สุดอยู่ที่ไหนครับ",
+   "sà-thǎa-nii rót-fai-fáa thîi klâi thîi-sùt yùu thîi-nǎi khráp"
+  ],
+  [
+   "Би төөрчихлөө",
+   "I'm lost",
+   "我迷路了",
+   "wǒ mílù le",
+   "ผมหลงทางครับ",
+   "phǒm lǒng thaang khráp"
+  ],
+  [
+   "Энэ тийшээ юу?",
+   "This way?",
+   "是这边吗？",
+   "shì zhèbiān ma?",
+   "ทางนี้ใช่ไหมครับ",
+   "thaang níi châi mǎi khráp"
+  ],
+  [
+   "Аль тийшээ явах вэ?",
+   "Which way?",
+   "往哪边走？",
+   "wǎng nǎbiān zǒu?",
+   "ไปทางไหนครับ",
+   "pai thaang nǎi khráp"
+  ],
+  [
+   "Зүүн үү, баруун уу?",
+   "Left or right?",
+   "左边还是右边？",
+   "zuǒbiān háishì yòubiān?",
+   "ซ้ายหรือขวาครับ",
+   "sáai rʉ̌ʉ khwǎa khráp"
+  ],
+  [
+   "Зүүн талд байна",
+   "It's on the left",
+   "在左边",
+   "zài zuǒbiān",
+   "อยู่ทางซ้ายครับ",
+   "yùu thaang sáai khráp"
+  ],
+  [
+   "Баруун талд байна",
+   "It's on the right",
+   "在右边",
+   "zài yòubiān",
+   "อยู่ทางขวาครับ",
+   "yùu thaang khwǎa khráp"
+  ],
+  [
+   "Чигээрээ алхаарай",
+   "Keep going straight",
+   "一直往前走",
+   "yìzhí wǎng qián zǒu",
+   "เดินตรงไปเรื่อยๆ ครับ",
+   "dəən trong pai rʉ̂ai-rʉ̂ai khráp"
+  ],
+  [
+   "Буланд зүүн тийш эргэнэ",
+   "Turn left at the corner",
+   "在路口左转",
+   "zài lùkǒu zuǒ zhuǎn",
+   "เลี้ยวซ้ายที่หัวมุมครับ",
+   "líao sáai thîi hǔa-mum khráp"
+  ],
+  [
+   "Гэрлэн дохион дээр баруун тийш эргэнэ",
+   "Turn right at the traffic lights",
+   "到红绿灯右转",
+   "dào hónglǜdēng yòu zhuǎn",
+   "ถึงไฟแดงเลี้ยวขวาครับ",
+   "thʉ̌ng fai-dɛɛng líao khwǎa khráp"
+  ],
+  [
+   "Замын эсрэг талд байна",
+   "It's across the street",
+   "在马路对面",
+   "zài mǎlù duìmiàn",
+   "อยู่ฝั่งตรงข้ามครับ",
+   "yùu fàng trong-khâam khráp"
+  ],
+  [
+   "Замыг хаагуур гарах вэ?",
+   "Where can I cross the street?",
+   "在哪里过马路？",
+   "zài nǎlǐ guò mǎlù?",
+   "ข้ามถนนตรงไหนครับ",
+   "khâam thà-nǒn trong-nǎi khráp"
+  ],
+  [
+   "Орох хаалга хаана байна?",
+   "Where is the entrance?",
+   "入口在哪里？",
+   "rùkǒu zài nǎlǐ?",
+   "ทางเข้าอยู่ที่ไหนครับ",
+   "thaang-khâo yùu thîi-nǎi khráp"
+  ],
+  [
+   "Гарц хаана байна?",
+   "Where is the exit?",
+   "出口在哪里？",
+   "chūkǒu zài nǎlǐ?",
+   "ทางออกอยู่ที่ไหนครับ",
+   "thaang-àwk yùu thîi-nǎi khráp"
+  ],
+  [
+   "Зочид буудлын хажууд байна",
+   "It's next to the hotel",
+   "在酒店旁边",
+   "zài jiǔdiàn pángbiān",
+   "อยู่ข้างโรงแรมครับ",
+   "yùu khâang roong-rɛɛm khráp"
+  ],
+  [
+   "Дээд давхарт уу?",
+   "Is it upstairs?",
+   "在楼上吗？",
+   "zài lóushàng ma?",
+   "อยู่ชั้นบนไหมครับ",
+   "yùu chán bon mǎi khráp"
+  ],
+  [
+   "Хэддүгээр давхарт вэ?",
+   "Which floor?",
+   "在几楼？",
+   "zài jǐ lóu?",
+   "อยู่ชั้นไหนครับ",
+   "yùu chán nǎi khráp"
+  ],
+  [
+   "Ойрхон зам байгаа юу?",
+   "Is there a shortcut?",
+   "有近路吗？",
+   "yǒu jìnlù ma?",
+   "มีทางลัดไหมครับ",
+   "mii thaang-lát mǎi khráp"
+  ],
+  [
+   "Далайн эрэг аль зүгт вэ?",
+   "Which way is the beach?",
+   "海滩在哪边？",
+   "hǎitān zài nǎbiān?",
+   "ชายหาดอยู่ทางไหนครับ",
+   "chaai-hàat yùu thaang nǎi khráp"
+  ],
+  [
+   "Буцаад алхаарай",
+   "Go back that way",
+   "往回走",
+   "wǎng huí zǒu",
+   "เดินย้อนกลับไปครับ",
+   "dəən yáwn klàp pai khráp"
+  ],
+  [
+   "Худалдааны төв дотор байгаа юу?",
+   "Is it inside the mall?",
+   "在商场里面吗？",
+   "zài shāngchǎng lǐmiàn ma?",
+   "อยู่ในห้างไหมครับ",
+   "yùu nai hâang mǎi khráp"
+  ],
+  [
+   "Зочид буудал руугаа яаж буцах вэ?",
+   "How do I get back to my hotel?",
+   "回酒店怎么走？",
+   "huí jiǔdiàn zěnme zǒu?",
+   "กลับโรงแรมไปทางไหนครับ",
+   "klàp roong-rɛɛm pai thaang nǎi khráp"
+  ],
+  [
+   "Бичиж өгч болох уу?",
+   "Can you write it down?",
+   "能帮我写下来吗？",
+   "néng bāng wǒ xiě xiàlai ma?",
+   "ช่วยเขียนให้หน่อยได้ไหมครับ",
+   "chûai khǐan hâi nàwy dâai mǎi khráp"
+  ],
+  [
+   "Зүг заагаад өгөөч",
+   "Please point the way",
+   "请指一下方向",
+   "qǐng zhǐ yíxià fāngxiàng",
+   "ช่วยชี้ทางให้หน่อยครับ",
+   "chûai chíi thaang hâi nàwy khráp"
+  ],
+  [
+   "Намайг дагуулж очиж болох уу?",
+   "Can you take me there?",
+   "能带我去吗？",
+   "néng dài wǒ qù ma?",
+   "พาผมไปหน่อยได้ไหมครับ",
+   "phaa phǒm pai nàwy dâai mǎi khráp"
+  ],
+  [
+   "Уучлаарай, зам асууж болох уу?",
+   "Excuse me, can I ask the way?",
+   "不好意思，问一下路",
+   "bù hǎoyìsi, wèn yíxià lù",
+   "ขอถามทางหน่อยได้ไหมครับ",
+   "khǎw thǎam thaang nàwy dâai mǎi khráp"
+  ],
+  [
+   "Энэ гудамжинд байгаа юу?",
+   "Is it on this street?",
+   "在这条街上吗？",
+   "zài zhè tiáo jiē shàng ma?",
+   "อยู่ถนนนี้ไหมครับ",
+   "yùu thà-nǒn níi mǎi khráp"
+  ],
+  [
+   "Шөнө алхахад аюулгүй юу?",
+   "Is it safe to walk at night?",
+   "晚上走路安全吗？",
+   "wǎnshang zǒulù ānquán ma?",
+   "เดินกลางคืนปลอดภัยไหมครับ",
+   "dəən klaang-khʉʉn plàwt-phai mǎi khráp"
+  ],
+  [
+   "Такси барьсан нь дээр үү?",
+   "Is it better to take a taxi?",
+   "打车比较好吗？",
+   "dǎchē bǐjiào hǎo ma?",
+   "นั่งแท็กซี่ดีกว่าไหมครับ",
+   "nâng thɛ́k-sîi dii kwàa mǎi khráp"
+  ],
+  [
+   "Ойролцоогоор таван минут",
+   "About five minutes",
+   "大概五分钟",
+   "dàgài wǔ fēnzhōng",
+   "ประมาณห้านาทีครับ",
+   "prà-maan hâa naa-thii khráp"
+  ],
+  [
+   "Маш ойрхон",
+   "It's very close",
+   "很近",
+   "hěn jìn",
+   "ใกล้มากครับ",
+   "klâi mâak khráp"
+  ],
+  [
+   "Алхахад хэтэрхий хол",
+   "It's too far to walk",
+   "走路太远了",
+   "zǒulù tài yuǎn le",
+   "เดินไปไกลเกินไปครับ",
+   "dəən pai klai kəən pai khráp"
+  ],
+  [
+   "Тэнд байна",
+   "It's over there",
+   "在那边",
+   "zài nàbiān",
+   "อยู่ตรงนั้นครับ",
+   "yùu trong-nán khráp"
+  ],
+  [
+   "SIM карт хаанаас авах вэ?",
+   "Where can I buy a SIM card?",
+   "哪里可以买电话卡？",
+   "nǎlǐ kěyǐ mǎi diànhuàkǎ?",
+   "ซื้อซิมการ์ดได้ที่ไหนครับ",
+   "sʉ́ʉ sim-káat dâai thîi-nǎi khráp"
+  ],
+  [
+   "Гол хаалга хаана байна?",
+   "Where is the main gate?",
+   "正门在哪里？",
+   "zhèngmén zài nǎlǐ?",
+   "ประตูใหญ่อยู่ที่ไหนครับ",
+   "prà-tuu yài yùu thîi-nǎi khráp"
+  ],
+  [
+   "Мэдээллийн төв хаана байна?",
+   "Where is the information desk?",
+   "服务台在哪里？",
+   "fúwùtái zài nǎlǐ?",
+   "เคาน์เตอร์ประชาสัมพันธ์อยู่ที่ไหนครับ",
+   "khao-tə̂ə prà-chaa-sǎm-phan yùu thîi-nǎi khráp"
+  ],
+  [
+   "Би энэ газрыг хайж байна",
+   "I'm looking for this place",
+   "我在找这个地方",
+   "wǒ zài zhǎo zhège dìfang",
+   "ผมกำลังหาที่นี่อยู่ครับ",
+   "phǒm kam-lang hǎa thîi-nîi yùu khráp"
+  ],
+  [
+   "Энэ байр мөн үү?",
+   "Is it this building?",
+   "是这栋楼吗？",
+   "shì zhè dòng lóu ma?",
+   "ตึกนี้ใช่ไหมครับ",
+   "tʉ̀k níi châi mǎi khráp"
+  ],
+  [
+   "Эндээс хэр хол вэ?",
+   "How far is it from here?",
+   "离这儿多远？",
+   "lí zhèr duō yuǎn?",
+   "จากที่นี่ไกลแค่ไหนครับ",
+   "jàak thîi-nîi klai khɛ̂ɛ-nǎi khráp"
+  ]
+ ]
+}

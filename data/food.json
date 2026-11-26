@@ -1,0 +1,406 @@
+{
+ "id": "food",
+ "name": "Хоол, амт, харшил",
+ "items": [
+  [
+   "Бага зэрэг халуун ногоотой",
+   "A little spicy, please",
+   "微辣",
+   "wēi là",
+   "เผ็ดนิดหน่อยครับ",
+   "phèt nít-nàwy khráp"
+  ],
+  [
+   "Дунд зэргийн халуун ногоотой",
+   "Medium spicy, please",
+   "中辣",
+   "zhōng là",
+   "เผ็ดกลางๆ ครับ",
+   "phèt klaang-klaang khráp"
+  ],
+  [
+   "Их халуун ногоотой",
+   "Very spicy, please",
+   "特辣",
+   "tè là",
+   "เผ็ดมากครับ",
+   "phèt mâak khráp"
+  ],
+  [
+   "Энэ халуун ногоотой юу?",
+   "Is this spicy?",
+   "这个辣吗？",
+   "zhège là ma?",
+   "อันนี้เผ็ดไหมครับ",
+   "an-níi phèt mǎi khráp"
+  ],
+  [
+   "Хэтэрхий халуун байна",
+   "It's too spicy",
+   "太辣了",
+   "tài là le",
+   "เผ็ดเกินไปครับ",
+   "phèt kəən-pai khráp"
+  ],
+  [
+   "Чинжүүг тусад нь өгнө үү",
+   "Chili on the side, please",
+   "辣椒放旁边",
+   "làjiāo fàng pángbiān",
+   "ขอพริกแยกครับ",
+   "khǎw phrík yâek khráp"
+  ],
+  [
+   "Охины минь хоолонд халуун ногоо хийхгүй",
+   "No spice in my daughter's dish, please",
+   "给我女儿的不要辣",
+   "gěi wǒ nǚ'ér de bú yào là",
+   "ของลูกสาวไม่เผ็ดนะครับ",
+   "khǎwng lûuk-sǎao mâi phèt ná khráp"
+  ],
+  [
+   "Глутамат (MSG) хийхгүй",
+   "No MSG, please",
+   "不要放味精",
+   "bú yào fàng wèijīng",
+   "ไม่ใส่ผงชูรสครับ",
+   "mâi sài phǒng-chuu-rót khráp"
+  ],
+  [
+   "Би самар, хушганд харшилтай",
+   "I'm allergic to nuts",
+   "我对坚果过敏",
+   "wǒ duì jiānguǒ guòmǐn",
+   "ผมแพ้ถั่วครับ",
+   "phǒm pháe thùa khráp"
+  ],
+  [
+   "Охин маань далайн хоолонд харшилтай",
+   "My daughter is allergic to seafood",
+   "我女儿对海鲜过敏",
+   "wǒ nǚ'ér duì hǎixiān guòmǐn",
+   "ลูกสาวผมแพ้อาหารทะเลครับ",
+   "lûuk-sǎao phǒm pháe aa-hǎan thá-lee khráp"
+  ],
+  [
+   "Би сам хорхой, хавч, хясаанд харшилтай",
+   "I'm allergic to shellfish",
+   "我对虾、蟹、贝类过敏",
+   "wǒ duì xiā, xiè, bèilèi guòmǐn",
+   "ผมแพ้กุ้ง ปู หอยครับ",
+   "phǒm pháe kûng puu hǎwy khráp"
+  ],
+  [
+   "Би улаан буудайн гурилд харшилтай",
+   "I'm allergic to wheat (gluten)",
+   "我对小麦过敏",
+   "wǒ duì xiǎomài guòmǐn",
+   "ผมแพ้แป้งสาลีครับ",
+   "phǒm pháe pâeng-sǎa-lii khráp"
+  ],
+  [
+   "Би сүүнд харшилтай",
+   "I'm allergic to milk",
+   "我对牛奶过敏",
+   "wǒ duì niúnǎi guòmǐn",
+   "ผมแพ้นมวัวครับ",
+   "phǒm pháe nom-wua khráp"
+  ],
+  [
+   "Үүнд газрын самар орсон уу?",
+   "Does this have peanuts?",
+   "这个有花生吗？",
+   "zhège yǒu huāshēng ma?",
+   "อันนี้มีถั่วลิสงไหมครับ",
+   "an-níi mii thùa-lí-sǒng mǎi khráp"
+  ],
+  [
+   "Газрын самар огт хийхгүй",
+   "No peanuts at all, please",
+   "一点花生都不要",
+   "yìdiǎn huāshēng dōu bú yào",
+   "ไม่ใส่ถั่วเลยนะครับ",
+   "mâi sài thùa ləəi ná khráp"
+  ],
+  [
+   "Би гахайн мах иддэггүй",
+   "I don't eat pork",
+   "我不吃猪肉",
+   "wǒ bù chī zhūròu",
+   "ผมไม่กินหมูครับ",
+   "phǒm mâi kin mǔu khráp"
+  ],
+  [
+   "Үүнд гахайн мах орсон уу?",
+   "Is there pork in this?",
+   "这里面有猪肉吗？",
+   "zhè lǐmiàn yǒu zhūròu ma?",
+   "อันนี้มีหมูไหมครับ",
+   "an-níi mii mǔu mǎi khráp"
+  ],
+  [
+   "Цагаан хоол байна уу?",
+   "Do you have vegetarian dishes?",
+   "有素菜吗？",
+   "yǒu sùcài ma?",
+   "มีอาหารมังสวิรัติไหมครับ",
+   "mii aa-hǎan mang-sà-wí-rát mǎi khráp"
+  ],
+  [
+   "Би цагаан хоолтон",
+   "I'm vegetarian",
+   "我吃素",
+   "wǒ chī sù",
+   "ผมกินมังสวิรัติครับ",
+   "phǒm kin mang-sà-wí-rát khráp"
+  ],
+  [
+   "Энэ халал уу?",
+   "Is this halal?",
+   "这是清真的吗？",
+   "zhè shì qīngzhēn de ma?",
+   "อันนี้ฮาลาลไหมครับ",
+   "an-níi haa-laan mǎi khráp"
+  ],
+  [
+   "Үүнд юу орсон бэ?",
+   "What's in this?",
+   "这里面有什么？",
+   "zhè lǐmiàn yǒu shénme?",
+   "ในนี้มีอะไรบ้างครับ",
+   "nai níi mii à-rai bâang khráp"
+  ],
+  [
+   "Энэ сайн болсон уу?",
+   "Is it fully cooked?",
+   "这个熟透了吗？",
+   "zhège shútòu le ma?",
+   "อันนี้สุกแล้วใช่ไหมครับ",
+   "an-níi sùk láeo châi mǎi khráp"
+  ],
+  [
+   "Сайн болгож өгнө үү",
+   "Please cook it well",
+   "请做熟一点",
+   "qǐng zuò shú yìdiǎn",
+   "ขอสุกๆ นะครับ",
+   "khǎw sùk-sùk ná khráp"
+  ],
+  [
+   "Түүхий юм битгий хийгээрэй",
+   "Nothing raw, please",
+   "不要生的",
+   "bú yào shēng de",
+   "ไม่เอาของดิบครับ",
+   "mâi ao khǎwng dìp khráp"
+  ],
+  [
+   "Хэтэрхий давстай байна",
+   "It's too salty",
+   "太咸了",
+   "tài xián le",
+   "เค็มเกินไปครับ",
+   "khem kəən-pai khráp"
+  ],
+  [
+   "Хэтэрхий чихэрлэг байна",
+   "It's too sweet",
+   "太甜了",
+   "tài tián le",
+   "หวานเกินไปครับ",
+   "wǎan kəən-pai khráp"
+  ],
+  [
+   "Наалдамхай будаа өгнө үү",
+   "Sticky rice, please",
+   "来一份糯米饭",
+   "lái yí fèn nuòmǐfàn",
+   "ขอข้าวเหนียวครับ",
+   "khǎw khâao-nǐao khráp"
+  ],
+  [
+   "Давс бага хийгээрэй",
+   "Less salt, please",
+   "少放盐",
+   "shǎo fàng yán",
+   "ใส่เกลือน้อยๆ ครับ",
+   "sài klʉa náwy-náwy khráp"
+  ],
+  [
+   "Тос бага хийгээрэй",
+   "Less oil, please",
+   "少放油",
+   "shǎo fàng yóu",
+   "น้ำมันน้อยๆ ครับ",
+   "náam-man náwy-náwy khráp"
+  ],
+  [
+   "Кинза хийхгүй",
+   "No coriander, please",
+   "不要香菜",
+   "bú yào xiāngcài",
+   "ไม่ใส่ผักชีครับ",
+   "mâi sài phàk-chii khráp"
+  ],
+  [
+   "Энэ ямар мах вэ?",
+   "What meat is this?",
+   "这是什么肉？",
+   "zhè shì shénme ròu?",
+   "นี่เนื้ออะไรครับ",
+   "nîi nʉ́a à-rai khráp"
+  ],
+  [
+   "Тахианы махаар хийж өгнө үү",
+   "With chicken, please",
+   "要鸡肉的",
+   "yào jīròu de",
+   "ใส่ไก่ครับ",
+   "sài kài khráp"
+  ],
+  [
+   "Үхрийн махтайг авъя",
+   "With beef, please",
+   "要牛肉的",
+   "yào niúròu de",
+   "ใส่เนื้อวัวครับ",
+   "sài nʉ́a-wua khráp"
+  ],
+  [
+   "Сам хорхойтойг авъя",
+   "With shrimp, please",
+   "要虾的",
+   "yào xiā de",
+   "ใส่กุ้งครับ",
+   "sài kûng khráp"
+  ],
+  [
+   "Шөлтэй гоймон авъя",
+   "Noodle soup, please",
+   "我要汤面",
+   "wǒ yào tāngmiàn",
+   "ขอก๋วยเตี๋ยวน้ำครับ",
+   "khǎw kǔai-tǐao náam khráp"
+  ],
+  [
+   "Шөлгүй гоймон авъя",
+   "Dry noodles, please",
+   "我要拌面",
+   "wǒ yào bànmiàn",
+   "ขอก๋วยเตี๋ยวแห้งครับ",
+   "khǎw kǔai-tǐao hâeng khráp"
+  ],
+  [
+   "Нэг жигнүүр сяолунбао авъя",
+   "One basket of xiaolongbao, please",
+   "来一笼小笼包",
+   "lái yì lóng xiǎolóngbāo",
+   "ขอเสี่ยวหลงเปาหนึ่งเข่งครับ",
+   "khǎw sìao-lǒng-pao nʉ̀ng khèng khráp"
+  ],
+  [
+   "Банш авъя",
+   "Dumplings, please",
+   "我要饺子",
+   "wǒ yào jiǎozi",
+   "ขอเกี๊ยวครับ",
+   "khǎw kíao khráp"
+  ],
+  [
+   "Сам хорхойтой пад тай авъя",
+   "Pad thai with shrimp, please",
+   "来一份鲜虾泰式炒河粉",
+   "lái yí fèn xiānxiā Tàishì chǎo héfěn",
+   "ขอผัดไทยกุ้งสดครับ",
+   "khǎw phàt-thai kûng-sòt khráp"
+  ],
+  [
+   "Том ям шөл авъя",
+   "Tom yum soup with shrimp, please",
+   "来一份冬阴功汤",
+   "lái yí fèn dōngyīngōng tāng",
+   "ขอต้มยำกุ้งครับ",
+   "khǎw tôm-yam-kûng khráp"
+  ],
+  [
+   "Манготой наалдамхай будаа авъя",
+   "Mango sticky rice, please",
+   "来一份芒果糯米饭",
+   "lái yí fèn mángguǒ nuòmǐfàn",
+   "ขอข้าวเหนียวมะม่วงครับ",
+   "khǎw khâao-nǐao má-mûang khráp"
+  ],
+  [
+   "Шарсан будаа авъя",
+   "Fried rice, please",
+   "来一份炒饭",
+   "lái yí fèn chǎofàn",
+   "ขอข้าวผัดครับ",
+   "khǎw khâao-phàt khráp"
+  ],
+  [
+   "Дээр нь шарсан өндөг тавиарай",
+   "With a fried egg on top, please",
+   "加一个煎蛋",
+   "jiā yí gè jiāndàn",
+   "ใส่ไข่ดาวด้วยครับ",
+   "sài khài-daao dûai khráp"
+  ],
+  [
+   "Энд ямар алдартай хоол байдаг вэ?",
+   "What's the local specialty?",
+   "这里有什么特色菜？",
+   "zhèlǐ yǒu shénme tèsècài?",
+   "อาหารขึ้นชื่อของที่นี่คืออะไรครับ",
+   "aa-hǎan khʉ̂n-chʉ̂ʉ khǎwng thîi-nîi khʉʉ à-rai khráp"
+  ],
+  [
+   "Хүүхэд идэж болох уу?",
+   "Is it OK for kids?",
+   "小孩能吃吗？",
+   "xiǎohái néng chī ma?",
+   "เด็กกินได้ไหมครับ",
+   "dèk kin dâai mǎi khráp"
+  ],
+  [
+   "Энэ ямар амттай вэ?",
+   "What does it taste like?",
+   "这是什么味道？",
+   "zhè shì shénme wèidào?",
+   "รสชาติเป็นยังไงครับ",
+   "rót-châat pen yang-ngai khráp"
+  ],
+  [
+   "Энэ чихэрлэг үү?",
+   "Is it sweet?",
+   "这个甜吗？",
+   "zhège tián ma?",
+   "อันนี้หวานไหมครับ",
+   "an-níi wǎan mǎi khráp"
+  ],
+  [
+   "Би үүнийг идэж чадахгүй",
+   "I can't eat this",
+   "我不能吃这个",
+   "wǒ bù néng chī zhège",
+   "ผมกินอันนี้ไม่ได้ครับ",
+   "phǒm kin an-níi mâi dâai khráp"
+  ],
+  [
+   "Загасны соус хийхгүй",
+   "No fish sauce, please",
+   "不要放鱼露",
+   "bú yào fàng yúlù",
+   "ไม่ใส่น้ำปลาครับ",
+   "mâi sài náam-plaa khráp"
+  ],
+  [
+   "Өндөг хийхгүй",
+   "No egg, please",
+   "不要放鸡蛋",
+   "bú yào fàng jīdàn",
+   "ไม่ใส่ไข่ครับ",
+   "mâi sài khài khráp"
+  ]
+ ]
+}

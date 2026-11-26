@@ -1,0 +1,326 @@
+{
+ "id": "phone",
+ "name": "Утас, интернэт",
+ "items": [
+  [
+   "Цэнэглэгч түр зээлж болох уу?",
+   "Can I borrow a charger?",
+   "可以借一下充电器吗？",
+   "kěyǐ jiè yíxià chōngdiànqì ma?",
+   "ขอยืมที่ชาร์จหน่อยได้ไหมครับ",
+   "khǎw yʉʉm thîi-cháat nàwy dâai mǎi khráp"
+  ],
+  [
+   "Утсаа энд цэнэглэж болох уу?",
+   "Can I charge my phone here?",
+   "我可以在这里充电吗？",
+   "wǒ kěyǐ zài zhèlǐ chōngdiàn ma?",
+   "ขอชาร์จโทรศัพท์ตรงนี้ได้ไหมครับ",
+   "khǎw cháat thoo-rá-sàp trong níi dâai mǎi khráp"
+  ],
+  [
+   "Надад USB-C кабель хэрэгтэй",
+   "I need a USB-C cable",
+   "我需要一根Type-C数据线",
+   "wǒ xūyào yì gēn Type-C shùjùxiàn",
+   "ผมต้องการสาย USB-C ครับ",
+   "phǒm tâwng-kaan sǎai yuu-ét-bii-sii khráp"
+  ],
+  [
+   "iPhone-ы цэнэглэгч утас байна уу?",
+   "Do you have an iPhone cable?",
+   "有苹果的充电线吗？",
+   "yǒu Píngguǒ de chōngdiànxiàn ma?",
+   "มีสายชาร์จไอโฟนไหมครับ",
+   "mii sǎai-cháat ai-foon mǎi khráp"
+  ],
+  [
+   "Пауэр банк түрээслэж болох уу?",
+   "Can I rent a power bank?",
+   "可以借充电宝吗？",
+   "kěyǐ jiè chōngdiànbǎo ma?",
+   "เช่าพาวเวอร์แบงก์ได้ไหมครับ",
+   "châo phaao-wə̂ə-bɛ́ng dâai mǎi khráp"
+  ],
+  [
+   "Пауэр банк хаанаас авах вэ?",
+   "Where can I buy a power bank?",
+   "哪里可以买充电宝？",
+   "nǎlǐ kěyǐ mǎi chōngdiànbǎo?",
+   "ซื้อพาวเวอร์แบงก์ได้ที่ไหนครับ",
+   "sʉ́ʉ phaao-wə̂ə-bɛ́ng dâai thîi-nǎi khráp"
+  ],
+  [
+   "Залгуурын адаптер байна уу?",
+   "Do you have a plug adapter?",
+   "有转换插头吗？",
+   "yǒu zhuǎnhuàn chātóu ma?",
+   "มีปลั๊กแปลงไหมครับ",
+   "mii plák-plɛɛng mǎi khráp"
+  ],
+  [
+   "Цахилгааны залгуур хаана байна?",
+   "Where is the power socket?",
+   "插座在哪里？",
+   "chāzuò zài nǎlǐ?",
+   "ปลั๊กไฟอยู่ตรงไหนครับ",
+   "plák-fai yùu trong-nǎi khráp"
+  ],
+  [
+   "Wi-Fi-н нууц үг юу вэ?",
+   "What's the Wi-Fi password?",
+   "Wi-Fi密码是多少？",
+   "Wi-Fi mìmǎ shì duōshǎo?",
+   "รหัสไวไฟคืออะไรครับ",
+   "rá-hàt wai-fai khʉʉ à-rai khráp"
+  ],
+  [
+   "Wi-Fi-н нэр юу вэ?",
+   "What's the Wi-Fi name?",
+   "Wi-Fi叫什么名字？",
+   "Wi-Fi jiào shénme míngzi?",
+   "ไวไฟชื่ออะไรครับ",
+   "wai-fai chʉ̂ʉ à-rai khráp"
+  ],
+  [
+   "Нууц үгийг бичиж өгөх үү?",
+   "Could you write down the password?",
+   "可以把密码写下来吗？",
+   "kěyǐ bǎ mìmǎ xiě xiàlái ma?",
+   "ช่วยเขียนรหัสให้หน่อยได้ไหมครับ",
+   "chûai khǐan rá-hàt hâi nàwy dâai mǎi khráp"
+  ],
+  [
+   "Wi-Fi байна уу?",
+   "Do you have Wi-Fi?",
+   "有Wi-Fi吗？",
+   "yǒu Wi-Fi ma?",
+   "มีไวไฟไหมครับ",
+   "mii wai-fai mǎi khráp"
+  ],
+  [
+   "Интернэт их удаан байна",
+   "The internet is very slow",
+   "网速很慢",
+   "wǎngsù hěn màn",
+   "เน็ตช้ามากครับ",
+   "nét cháa mâak khráp"
+  ],
+  [
+   "Би холбогдож чадахгүй байна",
+   "I can't connect",
+   "我连不上",
+   "wǒ lián bu shàng",
+   "ผมเชื่อมต่อไม่ได้ครับ",
+   "phǒm chʉ̂am-tàw mâi dâai khráp"
+  ],
+  [
+   "Би СИМ карт авмаар байна",
+   "I want to buy a SIM card",
+   "我想买一张电话卡",
+   "wǒ xiǎng mǎi yì zhāng diànhuàkǎ",
+   "ผมอยากซื้อซิมการ์ดครับ",
+   "phǒm yàak sʉ́ʉ sim-káat khráp"
+  ],
+  [
+   "Хязгааргүй интернэттэй багц байна уу?",
+   "Do you have an unlimited data plan?",
+   "有不限流量的套餐吗？",
+   "yǒu bú xiàn liúliàng de tàocān ma?",
+   "มีแพ็กเกจเน็ตไม่อั้นไหมครับ",
+   "mii phɛ́k-kèt nét mâi ân mǎi khráp"
+  ],
+  [
+   "Хэдэн GB интернэт багтсан бэ?",
+   "How much data is included?",
+   "有多少流量？",
+   "yǒu duōshǎo liúliàng?",
+   "ได้เน็ตกี่กิ๊กครับ",
+   "dâai nét kìi kík khráp"
+  ],
+  [
+   "СИМ картыг суулгаж өгнө үү",
+   "Please put the SIM in for me",
+   "请帮我装一下电话卡",
+   "qǐng bāng wǒ zhuāng yíxià diànhuàkǎ",
+   "ช่วยใส่ซิมให้หน่อยครับ",
+   "chûai sài sim hâi nàwy khráp"
+  ],
+  [
+   "eSIM-ээ тохируулж өгөх үү?",
+   "Could you set up the eSIM for me?",
+   "可以帮我设置eSIM吗？",
+   "kěyǐ bāng wǒ shèzhì eSIM ma?",
+   "ช่วยตั้งค่า eSIM ให้หน่อยได้ไหมครับ",
+   "chûai tâng-khâa ii-sim hâi nàwy dâai mǎi khráp"
+  ],
+  [
+   "СИМ карт ажиллахгүй байна",
+   "The SIM card doesn't work",
+   "电话卡用不了",
+   "diànhuàkǎ yòng bu liǎo",
+   "ซิมใช้ไม่ได้ครับ",
+   "sim chái mâi dâai khráp"
+  ],
+  [
+   "Утсандаа нэгж авмаар байна",
+   "I'd like to top up my phone",
+   "我想充话费",
+   "wǒ xiǎng chōng huàfèi",
+   "ผมอยากเติมเงินโทรศัพท์ครับ",
+   "phǒm yàak təəm ngən thoo-rá-sàp khráp"
+  ],
+  [
+   "Миний утас ажиллахгүй байна",
+   "My phone isn't working",
+   "我的手机坏了",
+   "wǒ de shǒujī huài le",
+   "โทรศัพท์ของผมเสียครับ",
+   "thoo-rá-sàp khǎwng phǒm sǐa khráp"
+  ],
+  [
+   "Утас сүлжээ барихгүй байна",
+   "My phone has no signal",
+   "我的手机没有信号",
+   "wǒ de shǒujī méiyǒu xìnhào",
+   "โทรศัพท์ผมไม่มีสัญญาณครับ",
+   "thoo-rá-sàp phǒm mâi mii sǎn-yaan khráp"
+  ],
+  [
+   "Утасны цэнэг дууссан",
+   "My phone battery is dead",
+   "我的手机没电了",
+   "wǒ de shǒujī méi diàn le",
+   "แบตโทรศัพท์ผมหมดครับ",
+   "bɛ̀ɛt thoo-rá-sàp phǒm mòt khráp"
+  ],
+  [
+   "Утасны дэлгэц хагарсан",
+   "My phone screen is cracked",
+   "我的手机屏幕碎了",
+   "wǒ de shǒujī píngmù suì le",
+   "จอโทรศัพท์ผมแตกครับ",
+   "jaw thoo-rá-sàp phǒm tɛ̀ɛk khráp"
+  ],
+  [
+   "Ойролцоо утас засварын газар байна уу?",
+   "Is there a phone repair shop nearby?",
+   "附近有修手机的地方吗？",
+   "fùjìn yǒu xiū shǒujī de dìfang ma?",
+   "แถวนี้มีร้านซ่อมโทรศัพท์ไหมครับ",
+   "thɛ̌ɛo níi mii ráan sâwm thoo-rá-sàp mǎi khráp"
+  ],
+  [
+   "Таны утсаар түр залгаж болох уу?",
+   "Can I make a quick call on your phone?",
+   "能借你手机打个电话吗？",
+   "néng jiè nǐ shǒujī dǎ gè diànhuà ma?",
+   "ขอยืมโทรศัพท์โทรหน่อยได้ไหมครับ",
+   "khǎw yʉʉm thoo-rá-sàp thoo nàwy dâai mǎi khráp"
+  ],
+  [
+   "Энэ дугаар луу залгаж өгнө үү",
+   "Please call this number",
+   "请帮我打这个电话",
+   "qǐng bāng wǒ dǎ zhège diànhuà",
+   "ช่วยโทรเบอร์นี้ให้หน่อยครับ",
+   "chûai thoo bəə níi hâi nàwy khráp"
+  ],
+  [
+   "Би зочид буудал руугаа залгах хэрэгтэй",
+   "I need to call my hotel",
+   "我要给酒店打电话",
+   "wǒ yào gěi jiǔdiàn dǎ diànhuà",
+   "ผมต้องโทรหาโรงแรมครับ",
+   "phǒm tâwng thoo hǎa roong-rɛɛm khráp"
+  ],
+  [
+   "Та миний өмнөөс ярьж өгөх үү?",
+   "Could you talk to them for me?",
+   "你能帮我跟他说一下吗？",
+   "nǐ néng bāng wǒ gēn tā shuō yíxià ma?",
+   "ช่วยคุยให้หน่อยได้ไหมครับ",
+   "chûai khui hâi nàwy dâai mǎi khráp"
+  ],
+  [
+   "Миний VPN ажиллахгүй байна",
+   "My VPN doesn't work",
+   "我的VPN用不了",
+   "wǒ de VPN yòng bu liǎo",
+   "VPN ของผมใช้ไม่ได้ครับ",
+   "wii-phii-en khǎwng phǒm chái mâi dâai khráp"
+  ],
+  [
+   "Энд Google ажилладаг уу?",
+   "Does Google work here?",
+   "这里能用谷歌吗？",
+   "zhèlǐ néng yòng Gǔgē ma?",
+   "ที่นี่ใช้กูเกิลได้ไหมครับ",
+   "thîi-nîi chái kuu-kə̂n dâai mǎi khráp"
+  ],
+  [
+   "QR код уншуулж болох уу?",
+   "Can I scan the QR code?",
+   "可以扫码吗？",
+   "kěyǐ sǎo mǎ ma?",
+   "สแกนคิวอาร์โค้ดได้ไหมครับ",
+   "sà-kɛɛn khiu-aa-khóot dâai mǎi khráp"
+  ],
+  [
+   "Миний QR кодыг уншуулна уу",
+   "Please scan my QR code",
+   "请扫我的二维码",
+   "qǐng sǎo wǒ de èrwéimǎ",
+   "ช่วยสแกนคิวอาร์โค้ดของผมหน่อยครับ",
+   "chûai sà-kɛɛn khiu-aa-khóot khǎwng phǒm nàwy khráp"
+  ],
+  [
+   "QR код уншихгүй байна",
+   "The QR code won't scan",
+   "二维码扫不了",
+   "èrwéimǎ sǎo bu liǎo",
+   "สแกนคิวอาร์โค้ดไม่ได้ครับ",
+   "sà-kɛɛn khiu-aa-khóot mâi dâai khráp"
+  ],
+  [
+   "Холбоо барих хаягаа солилцох уу?",
+   "Shall we exchange contacts?",
+   "加个微信吧？",
+   "jiā gè Wēixìn ba?",
+   "แอดไลน์กันไหมครับ",
+   "ɛ̀t lai kan mǎi khráp"
+  ],
+  [
+   "Таны утасны дугаар хэд вэ?",
+   "What's your phone number?",
+   "你的电话号码是多少？",
+   "nǐ de diànhuà hàomǎ shì duōshǎo?",
+   "เบอร์โทรเท่าไหร่ครับ",
+   "bəə thoo thâo-rài khráp"
+  ],
+  [
+   "Миний утас руу илгээж өгөх үү?",
+   "Can you send it to my phone?",
+   "可以发到我手机上吗？",
+   "kěyǐ fā dào wǒ shǒujī shàng ma?",
+   "ส่งมาที่โทรศัพท์ผมได้ไหมครับ",
+   "sòng maa thîi thoo-rá-sàp phǒm dâai mǎi khráp"
+  ],
+  [
+   "Утас маань ус руу унасан",
+   "My phone fell in the water",
+   "我的手机掉水里了",
+   "wǒ de shǒujī diào shuǐ lǐ le",
+   "โทรศัพท์ผมตกน้ำครับ",
+   "thoo-rá-sàp phǒm tòk náam khráp"
+  ],
+  [
+   "Утас маань гацчихлаа",
+   "My phone is frozen",
+   "我的手机死机了",
+   "wǒ de shǒujī sǐjī le",
+   "โทรศัพท์ผมค้างครับ",
+   "thoo-rá-sàp phǒm kháang khráp"
+  ]
+ ]
+}

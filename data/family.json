@@ -1,0 +1,326 @@
+{
+ "id": "family",
+ "name": "Хүүхэд, гэр бүл",
+ "items": [
+  [
+   "Тэр 12 настай",
+   "She is 12 years old",
+   "她十二岁",
+   "tā shí'èr suì",
+   "เธออายุสิบสองขวบครับ",
+   "thəə aa-yú sìp-sǎwng khùap khráp"
+  ],
+  [
+   "Хүүхдийн меню байна уу?",
+   "Do you have a kids' menu?",
+   "有儿童餐吗？",
+   "yǒu értóng cān ma?",
+   "มีเมนูเด็กไหมครับ",
+   "mii mee-nuu dèk mǎi khráp"
+  ],
+  [
+   "Хүүхдийн сандал байна уу?",
+   "Do you have a high chair?",
+   "有儿童椅吗？",
+   "yǒu értóng yǐ ma?",
+   "มีเก้าอี้เด็กไหมครับ",
+   "mii gâo-îi dèk mǎi khráp"
+  ],
+  [
+   "Хүүхдийн тэрэг түрээслэж болох уу?",
+   "Can we rent a stroller?",
+   "可以租婴儿车吗？",
+   "kěyǐ zū yīng'érchē ma?",
+   "เช่ารถเข็นเด็กได้ไหมครับ",
+   "châo rót-khěn dèk dâai mǎi khráp"
+  ],
+  [
+   "Хүүхдийн тасалбар хэд вэ?",
+   "How much is a child ticket?",
+   "儿童票多少钱？",
+   "értóng piào duōshao qián?",
+   "ตั๋วเด็กเท่าไหร่ครับ",
+   "tǔa dèk thâo-rài khráp"
+  ],
+  [
+   "Хүүхдэд хөнгөлөлт байна уу?",
+   "Is there a discount for children?",
+   "小孩有优惠吗？",
+   "xiǎohái yǒu yōuhuì ma?",
+   "เด็กมีส่วนลดไหมครับ",
+   "dèk mii sùan-lót mǎi khráp"
+  ],
+  [
+   "Хүүхэд үнэгүй юу?",
+   "Is it free for children?",
+   "小孩免费吗？",
+   "xiǎohái miǎnfèi ma?",
+   "เด็กฟรีไหมครับ",
+   "dèk frii mǎi khráp"
+  ],
+  [
+   "Хоёр том хүний, нэг хүүхдийн тасалбар",
+   "Two adult tickets and one child ticket",
+   "两张成人票，一张儿童票",
+   "liǎng zhāng chéngrén piào, yì zhāng értóng piào",
+   "ตั๋วผู้ใหญ่สองใบ เด็กหนึ่งใบครับ",
+   "tǔa phûu-yài sǎwng bai dèk nʉ̀ng bai khráp"
+  ],
+  [
+   "Хэдэн наснаас том хүний тасалбар авах вэ?",
+   "From what age do you need an adult ticket?",
+   "几岁要买成人票？",
+   "jǐ suì yào mǎi chéngrén piào?",
+   "กี่ขวบต้องซื้อตั๋วผู้ใหญ่ครับ",
+   "gìi khùap tâwng sʉ́ʉ tǔa phûu-yài khráp"
+  ],
+  [
+   "Өндрийн хязгаар хэд вэ?",
+   "What is the height requirement?",
+   "身高要求是多少？",
+   "shēngāo yāoqiú shì duōshao?",
+   "ต้องสูงเท่าไหร่ครับ",
+   "tâwng sǔung thâo-rài khráp"
+  ],
+  [
+   "Хүүхэд орж болох уу?",
+   "Can children go in?",
+   "小孩可以进去吗？",
+   "xiǎohái kěyǐ jìnqù ma?",
+   "เด็กเข้าได้ไหมครับ",
+   "dèk khâo dâai mǎi khráp"
+  ],
+  [
+   "Хүүхдийн хувцас хаана зардаг вэ?",
+   "Where can I buy kids' clothes?",
+   "哪里卖童装？",
+   "nǎlǐ mài tóngzhuāng?",
+   "ซื้อเสื้อผ้าเด็กได้ที่ไหนครับ",
+   "sʉ́ʉ sʉ̂a-phâa dèk dâai thîi-nǎi khráp"
+  ],
+  [
+   "Хүүхдэд аюулгүй юу?",
+   "Is it safe for children?",
+   "对小孩安全吗？",
+   "duì xiǎohái ānquán ma?",
+   "ปลอดภัยสำหรับเด็กไหมครับ",
+   "plàwt-phai sǎm-ràp dèk mǎi khráp"
+  ],
+  [
+   "Хүүхдэд зориулсан үйл ажиллагаа байна уу?",
+   "Are there activities for kids?",
+   "有适合孩子的活动吗？",
+   "yǒu shìhé háizi de huódòng ma?",
+   "มีกิจกรรมสำหรับเด็กไหมครับ",
+   "mii gìt-jà-gam sǎm-ràp dèk mǎi khráp"
+  ],
+  [
+   "Хүүхдийн тоглоомын талбай хаана байна?",
+   "Where is the kids' play area?",
+   "儿童游乐区在哪里？",
+   "értóng yóulèqū zài nǎlǐ?",
+   "สนามเด็กเล่นอยู่ที่ไหนครับ",
+   "sà-nǎam dèk lên yùu thîi-nǎi khráp"
+  ],
+  [
+   "Хүүхдийн шоу хэдэн цагт эхлэх вэ?",
+   "What time does the kids' show start?",
+   "儿童表演几点开始？",
+   "értóng biǎoyǎn jǐ diǎn kāishǐ?",
+   "โชว์สำหรับเด็กเริ่มกี่โมงครับ",
+   "choo sǎm-ràp dèk rə̂əm gìi moong khráp"
+  ],
+  [
+   "Тэр усанд сэлж чаддаггүй",
+   "She can't swim",
+   "她不会游泳",
+   "tā bú huì yóuyǒng",
+   "เธอว่ายน้ำไม่เป็นครับ",
+   "thəə wâai-náam mâi pen khráp"
+  ],
+  [
+   "Гэр бүлийн өрөө байна уу?",
+   "Do you have a family room?",
+   "有家庭房吗？",
+   "yǒu jiātíngfáng ma?",
+   "มีห้องแบบครอบครัวไหมครับ",
+   "mii hâwng bɛ̀ɛp khrâwp-khrua mǎi khráp"
+  ],
+  [
+   "Нэмэлт ор авч болох уу?",
+   "Can we get an extra bed?",
+   "可以加床吗？",
+   "kěyǐ jiā chuáng ma?",
+   "ขอเตียงเสริมได้ไหมครับ",
+   "khǎw tiang sə̌əm dâai mǎi khráp"
+  ],
+  [
+   "Хүүхдийн бие засах газар байна уу?",
+   "Is there a toilet for kids?",
+   "有儿童洗手间吗？",
+   "yǒu értóng xǐshǒujiān ma?",
+   "มีห้องน้ำเด็กไหมครับ",
+   "mii hâwng-náam dèk mǎi khráp"
+  ],
+  [
+   "Охин маань бие засах хэрэгтэй байна",
+   "My daughter needs the toilet",
+   "我女儿要上厕所",
+   "wǒ nǚ'ér yào shàng cèsuǒ",
+   "ลูกสาวผมอยากเข้าห้องน้ำครับ",
+   "lûuk-sǎao phǒm yàak khâo hâwng-náam khráp"
+  ],
+  [
+   "Хүүхдийнхийг халуун ногоогүй хийнэ үү",
+   "Please make the child's dish not spicy",
+   "孩子那份不要辣",
+   "háizi nà fèn bú yào là",
+   "ของเด็กไม่เผ็ดนะครับ",
+   "khǎwng dèk mâi phèt ná khráp"
+  ],
+  [
+   "Хүүхдэд жижиг таваг өгөх үү?",
+   "Can we have a small plate for the child?",
+   "能给孩子一个小盘子吗？",
+   "néng gěi háizi yí ge xiǎo pánzi ma?",
+   "ขอจานเล็กให้เด็กหนึ่งใบได้ไหมครับ",
+   "khǎw jaan lék hâi dèk nʉ̀ng bai dâai mǎi khráp"
+  ],
+  [
+   "Жижиг халбага байна уу?",
+   "Do you have a small spoon?",
+   "有小勺子吗？",
+   "yǒu xiǎo sháozi ma?",
+   "มีช้อนเล็กไหมครับ",
+   "mii cháwn lék mǎi khráp"
+  ],
+  [
+   "Охин маань самарт харшилтай",
+   "My daughter is allergic to nuts",
+   "我女儿对坚果过敏",
+   "wǒ nǚ'ér duì jiānguǒ guòmǐn",
+   "ลูกสาวผมแพ้ถั่วครับ",
+   "lûuk-sǎao phǒm phɛ́ɛ thùa khráp"
+  ],
+  [
+   "Хүүхэд айх болов уу?",
+   "Will it scare a child?",
+   "小孩会害怕吗？",
+   "xiǎohái huì hàipà ma?",
+   "เด็กจะกลัวไหมครับ",
+   "dèk jà glua mǎi khráp"
+  ],
+  [
+   "Бид хамт суумаар байна",
+   "We'd like to sit together",
+   "我们想坐在一起",
+   "wǒmen xiǎng zuò zài yìqǐ",
+   "เราอยากนั่งด้วยกันครับ",
+   "rao yàak nâng dûai gan khráp"
+  ],
+  [
+   "Хүүхдийн нарны тос байна уу?",
+   "Do you have sunscreen for kids?",
+   "有儿童防晒霜吗？",
+   "yǒu értóng fángshàishuāng ma?",
+   "มีครีมกันแดดสำหรับเด็กไหมครับ",
+   "mii khriim gan-dɛ̀ɛt sǎm-ràp dèk mǎi khráp"
+  ],
+  [
+   "Охин маань ядарчихлаа",
+   "My daughter is tired",
+   "我女儿累了",
+   "wǒ nǚ'ér lèi le",
+   "ลูกสาวผมเหนื่อยครับ",
+   "lûuk-sǎao phǒm nʉ̀ai khráp"
+  ],
+  [
+   "Охин маань айж байна",
+   "My daughter is scared",
+   "我女儿害怕了",
+   "wǒ nǚ'ér hàipà le",
+   "ลูกสาวผมกลัวครับ",
+   "lûuk-sǎao phǒm glua khráp"
+  ],
+  [
+   "Хүүхэд маань төөрчихлөө!",
+   "My child is lost!",
+   "我的孩子走丢了！",
+   "wǒ de háizi zǒudiū le!",
+   "ลูกผมหายไปครับ",
+   "lûuk phǒm hǎai pai khráp"
+  ],
+  [
+   "Би охиноо хайж байна",
+   "I'm looking for my daughter",
+   "我在找我女儿",
+   "wǒ zài zhǎo wǒ nǚ'ér",
+   "ผมกำลังหาลูกสาวครับ",
+   "phǒm gam-lang hǎa lûuk-sǎao khráp"
+  ],
+  [
+   "Энэ миний охины зураг",
+   "This is a photo of my daughter",
+   "这是我女儿的照片",
+   "zhè shì wǒ nǚ'ér de zhàopiàn",
+   "นี่รูปลูกสาวผมครับ",
+   "nîi rûup lûuk-sǎao phǒm khráp"
+  ],
+  [
+   "Тэр улаан хувцастай",
+   "She is wearing red clothes",
+   "她穿着红色的衣服",
+   "tā chuānzhe hóngsè de yīfu",
+   "เธอใส่เสื้อสีแดงครับ",
+   "thəə sài sʉ̂a sǐi dɛɛng khráp"
+  ],
+  [
+   "Тэр ийм өндөр",
+   "She is about this tall",
+   "她大概这么高",
+   "tā dàgài zhème gāo",
+   "เธอสูงประมาณนี้ครับ",
+   "thəə sǔung prà-maan níi khráp"
+  ],
+  [
+   "Зарлал хийж өгнө үү",
+   "Please make an announcement",
+   "请帮忙广播找人",
+   "qǐng bāngmáng guǎngbō zhǎo rén",
+   "ช่วยประกาศตามหาให้หน่อยครับ",
+   "chûai prà-gàat taam-hǎa hâi nòi khráp"
+  ],
+  [
+   "Тэр бидэнтэй хамт",
+   "She is with us",
+   "她是跟我们一起的",
+   "tā shì gēn wǒmen yìqǐ de",
+   "เธอมากับเราครับ",
+   "thəə maa gàp rao khráp"
+  ],
+  [
+   "Бид түүний эцэг эх",
+   "We are her parents",
+   "我们是她的父母",
+   "wǒmen shì tā de fùmǔ",
+   "เราเป็นพ่อแม่ของเธอครับ",
+   "rao pen phâw-mɛ̂ɛ khǎwng thəə khráp"
+  ],
+  [
+   "Өнөөдөр охины минь төрсөн өдөр",
+   "Today is my daughter's birthday",
+   "今天是我女儿的生日",
+   "jīntiān shì wǒ nǚ'ér de shēngrì",
+   "วันนี้วันเกิดลูกสาวผมครับ",
+   "wan-níi wan-gə̀ət lûuk-sǎao phǒm khráp"
+  ],
+  [
+   "Охиндоо бэлэг авмаар байна",
+   "I want to buy a gift for my daughter",
+   "我想给女儿买礼物",
+   "wǒ xiǎng gěi nǚ'ér mǎi lǐwù",
+   "ผมอยากซื้อของขวัญให้ลูกสาวครับ",
+   "phǒm yàak sʉ́ʉ khǎwng-khwǎn hâi lûuk-sǎao khráp"
+  ]
+ ]
+}

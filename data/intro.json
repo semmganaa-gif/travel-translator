@@ -1,0 +1,406 @@
+{
+ "id": "intro",
+ "name": "Танилцах",
+ "items": [
+  [
+   "Би Монголоос ирсэн",
+   "I'm from Mongolia",
+   "我是从蒙古国来的",
+   "wǒ shì cóng Měnggǔguó lái de",
+   "ผมมาจากมองโกเลียครับ",
+   "phǒm maa jàak mawng-goo-lia khráp"
+  ],
+  [
+   "Бид монголчууд",
+   "We are Mongolian",
+   "我们是蒙古国人",
+   "wǒmen shì Měnggǔguó rén",
+   "เราเป็นคนมองโกเลียครับ",
+   "rao pen khon mawng-goo-lia khráp"
+  ],
+  [
+   "Бид Улаанбаатараас ирсэн",
+   "We're from Ulaanbaatar",
+   "我们来自乌兰巴托",
+   "wǒmen láizì Wūlánbātuō",
+   "เรามาจากอูลานบาตอร์ครับ",
+   "rao maa jàak uu-laan-baa-taw khráp"
+  ],
+  [
+   "Таны нэр хэн бэ?",
+   "What's your name?",
+   "你叫什么名字？",
+   "nǐ jiào shénme míngzi?",
+   "คุณชื่ออะไรครับ",
+   "khun chʉ̂ʉ à-rai khráp"
+  ],
+  [
+   "Миний нэрийг Бат гэдэг",
+   "My name is Bat",
+   "我叫巴特",
+   "wǒ jiào Bātè",
+   "ผมชื่อบัตครับ",
+   "phǒm chʉ̂ʉ bàt khráp"
+  ],
+  [
+   "Танилцсандаа баяртай байна",
+   "Nice to meet you",
+   "很高兴认识你",
+   "hěn gāoxìng rènshi nǐ",
+   "ยินดีที่ได้รู้จักครับ",
+   "yin-dii thîi dâai rúu-jàk khráp"
+  ],
+  [
+   "Та хаанаас ирсэн бэ?",
+   "Where are you from?",
+   "你是哪里人？",
+   "nǐ shì nǎlǐ rén?",
+   "คุณมาจากไหนครับ",
+   "khun maa jàak nǎi khráp"
+  ],
+  [
+   "Энэ миний эхнэр",
+   "This is my wife",
+   "这是我太太",
+   "zhè shì wǒ tàitai",
+   "นี่ภรรยาผมครับ",
+   "nîi phan-rá-yaa phǒm khráp"
+  ],
+  [
+   "Энэ миний нөхөр",
+   "This is my husband",
+   "这是我老公",
+   "zhè shì wǒ lǎogōng",
+   "นี่สามีผมครับ",
+   "nîi sǎa-mii phǒm khráp"
+  ],
+  [
+   "Энэ миний охин",
+   "This is my daughter",
+   "这是我女儿",
+   "zhè shì wǒ nǚ'ér",
+   "นี่ลูกสาวผมครับ",
+   "nîi lûuk-sǎao phǒm khráp"
+  ],
+  [
+   "Бид гэр бүлээрээ аялж байна",
+   "We're traveling as a family",
+   "我们一家人来旅游",
+   "wǒmen yì jiā rén lái lǚyóu",
+   "เรามาเที่ยวกันทั้งครอบครัวครับ",
+   "rao maa thîao gan tháng khrâwp-khrua khráp"
+  ],
+  [
+   "Та англиар сайн ярьдаг юм",
+   "Your English is very good",
+   "你英语说得真好",
+   "nǐ Yīngyǔ shuō de zhēn hǎo",
+   "ภาษาอังกฤษคุณเก่งมากครับ",
+   "phaa-sǎa ang-grìt khun gèng mâak khráp"
+  ],
+  [
+   "Би энд анх удаа ирж байна",
+   "It's my first time here",
+   "我第一次来这里",
+   "wǒ dì yī cì lái zhèlǐ",
+   "ผมมาที่นี่ครั้งแรกครับ",
+   "phǒm maa thîi-nîi khráng-rɛ̂ɛk khráp"
+  ],
+  [
+   "Бид танай улсад анх удаа ирж байна",
+   "It's our first time in your country",
+   "我们第一次来中国",
+   "wǒmen dì yī cì lái Zhōngguó",
+   "เรามาเมืองไทยครั้งแรกครับ",
+   "rao maa mʉang thai khráng-rɛ̂ɛk khráp"
+  ],
+  [
+   "Бид энд таван хоног байна",
+   "We're staying here for five days",
+   "我们在这里待五天",
+   "wǒmen zài zhèlǐ dāi wǔ tiān",
+   "เราจะอยู่ที่นี่ห้าวันครับ",
+   "rao jà yùu thîi-nîi hâa wan khráp"
+  ],
+  [
+   "Бид нэг долоо хоног байна",
+   "We're staying for one week",
+   "我们待一个星期",
+   "wǒmen dāi yí ge xīngqī",
+   "เราจะอยู่หนึ่งอาทิตย์ครับ",
+   "rao jà yùu nʉ̀ng aa-thít khráp"
+  ],
+  [
+   "Хэд хоног байх вэ?",
+   "How many days are you staying?",
+   "你们待几天？",
+   "nǐmen dāi jǐ tiān?",
+   "อยู่กี่วันครับ",
+   "yùu gìi wan khráp"
+  ],
+  [
+   "Бид амралтаар ирсэн",
+   "We're here on vacation",
+   "我们来度假",
+   "wǒmen lái dùjià",
+   "เรามาเที่ยวพักผ่อนครับ",
+   "rao maa thîao phák-phàwn khráp"
+  ],
+  [
+   "Бид жуулчид",
+   "We're tourists",
+   "我们是游客",
+   "wǒmen shì yóukè",
+   "เราเป็นนักท่องเที่ยวครับ",
+   "rao pen nák-thâwng-thîao khráp"
+  ],
+  [
+   "Би инженер",
+   "I'm an engineer",
+   "我是工程师",
+   "wǒ shì gōngchéngshī",
+   "ผมเป็นวิศวกรครับ",
+   "phǒm pen wít-sà-wá-gawn khráp"
+  ],
+  [
+   "Би багш",
+   "I'm a teacher",
+   "我是老师",
+   "wǒ shì lǎoshī",
+   "ผมเป็นครูครับ",
+   "phǒm pen khruu khráp"
+  ],
+  [
+   "Би эмч",
+   "I'm a doctor",
+   "我是医生",
+   "wǒ shì yīshēng",
+   "ผมเป็นหมอครับ",
+   "phǒm pen mǎw khráp"
+  ],
+  [
+   "Би компанид ажилладаг",
+   "I work at a company",
+   "我在公司上班",
+   "wǒ zài gōngsī shàngbān",
+   "ผมทำงานบริษัทครับ",
+   "phǒm tham-ngaan baw-rí-sàt khráp"
+  ],
+  [
+   "Та ямар ажил хийдэг вэ?",
+   "What do you do?",
+   "你做什么工作？",
+   "nǐ zuò shénme gōngzuò?",
+   "คุณทำงานอะไรครับ",
+   "khun tham-ngaan à-rai khráp"
+  ],
+  [
+   "Би дөчин настай",
+   "I'm 40 years old",
+   "我四十岁",
+   "wǒ sìshí suì",
+   "ผมอายุสี่สิบปีครับ",
+   "phǒm aa-yú sìi-sìp pii khráp"
+  ],
+  [
+   "Танай улс үнэхээр сайхан",
+   "Your country is beautiful",
+   "中国真美",
+   "Zhōngguó zhēn měi",
+   "ประเทศไทยสวยมากครับ",
+   "prà-thêet thai sǔai mâak khráp"
+  ],
+  [
+   "Энэ хот их гоё",
+   "This city is beautiful",
+   "这个城市很漂亮",
+   "zhège chéngshì hěn piàoliang",
+   "เมืองนี้สวยมากครับ",
+   "mʉang níi sǔai mâak khráp"
+  ],
+  [
+   "Энд хүмүүс их найрсаг",
+   "People here are very friendly",
+   "这里的人很友好",
+   "zhèlǐ de rén hěn yǒuhǎo",
+   "คนที่นี่ใจดีมากครับ",
+   "khon thîi-nîi jai-dii mâak khráp"
+  ],
+  [
+   "Танай хоол их амттай",
+   "The food here is delicious",
+   "这里的菜很好吃",
+   "zhèlǐ de cài hěn hǎochī",
+   "อาหารไทยอร่อยมากครับ",
+   "aa-hǎan thai à-ròi mâak khráp"
+  ],
+  [
+   "Би танай улсад их дуртай",
+   "I really like your country",
+   "我很喜欢中国",
+   "wǒ hěn xǐhuan Zhōngguó",
+   "ผมชอบเมืองไทยมากครับ",
+   "phǒm châwp mʉang thai mâak khráp"
+  ],
+  [
+   "Тантай хамт зургаа авахуулж болох уу?",
+   "Can I take a photo with you?",
+   "可以和你拍张照吗？",
+   "kěyǐ hé nǐ pāi zhāng zhào ma?",
+   "ขอถ่ายรูปด้วยได้ไหมครับ",
+   "khǎw thàai rûup dûai dâai mǎi khráp"
+  ],
+  [
+   "Та хаана амьдардаг вэ?",
+   "Where do you live?",
+   "你住在哪里？",
+   "nǐ zhù zài nǎlǐ?",
+   "คุณอยู่ที่ไหนครับ",
+   "khun yùu thîi-nǎi khráp"
+  ],
+  [
+   "Энд дарахад л болно",
+   "Just press here",
+   "按这里就行",
+   "àn zhèlǐ jiù xíng",
+   "กดตรงนี้ครับ",
+   "gòt trong-níi khráp"
+  ],
+  [
+   "Дахиад нэг зураг",
+   "One more photo, please",
+   "再拍一张吧",
+   "zài pāi yì zhāng ba",
+   "ขออีกรูปนึงครับ",
+   "khǎw ìik rûup nʉng khráp"
+  ],
+  [
+   "Монголыг мэдэх үү?",
+   "Do you know Mongolia?",
+   "你知道蒙古国吗？",
+   "nǐ zhīdào Měnggǔguó ma?",
+   "รู้จักมองโกเลียไหมครับ",
+   "rúu-jàk mawng-goo-lia mǎi khráp"
+  ],
+  [
+   "Монгол Хятадын хойд талд байдаг",
+   "Mongolia is north of China",
+   "蒙古国在中国北边",
+   "Měnggǔguó zài Zhōngguó běibian",
+   "มองโกเลียอยู่ทางเหนือของจีนครับ",
+   "mawng-goo-lia yùu thaang nʉ̌a khǎwng jiin khráp"
+  ],
+  [
+   "Монголд одоо маш хүйтэн байгаа",
+   "It's very cold in Mongolia now",
+   "蒙古国现在很冷",
+   "Měnggǔguó xiànzài hěn lěng",
+   "ตอนนี้ที่มองโกเลียหนาวมากครับ",
+   "tawn-níi thîi mawng-goo-lia nǎao mâak khráp"
+  ],
+  [
+   "Монголд далай байхгүй",
+   "There is no sea in Mongolia",
+   "蒙古国没有海",
+   "Měnggǔguó méiyǒu hǎi",
+   "มองโกเลียไม่มีทะเลครับ",
+   "mawng-goo-lia mâi mii thá-lee khráp"
+  ],
+  [
+   "Бид далайг анх удаа харж байна",
+   "It's our first time seeing the sea",
+   "我们第一次看到大海",
+   "wǒmen dì yī cì kàndào dàhǎi",
+   "เราเห็นทะเลครั้งแรกครับ",
+   "rao hěn thá-lee khráng-rɛ̂ɛk khráp"
+  ],
+  [
+   "Шинэ жилийн мэнд!",
+   "Happy New Year!",
+   "新年快乐！",
+   "xīnnián kuàilè!",
+   "สวัสดีปีใหม่ครับ",
+   "sà-wàt-dii pii-mài khráp"
+  ],
+  [
+   "Би англиар бага зэрэг ярьдаг",
+   "I speak a little English",
+   "我会说一点英语",
+   "wǒ huì shuō yìdiǎn Yīngyǔ",
+   "ผมพูดภาษาอังกฤษได้นิดหน่อยครับ",
+   "phǒm phûut phaa-sǎa ang-grìt dâai nít-nòi khráp"
+  ],
+  [
+   "Бид маргааш явна",
+   "We're leaving tomorrow",
+   "我们明天走",
+   "wǒmen míngtiān zǒu",
+   "เราจะไปพรุ่งนี้ครับ",
+   "rao jà pai phrûng-níi khráp"
+  ],
+  [
+   "Танд хүүхэд бий юу?",
+   "Do you have children?",
+   "你有孩子吗？",
+   "nǐ yǒu háizi ma?",
+   "คุณมีลูกไหมครับ",
+   "khun mii lûuk mǎi khráp"
+  ],
+  [
+   "Хүүхэд чинь их хөөрхөн юм",
+   "Your child is so cute",
+   "你的孩子真可爱",
+   "nǐ de háizi zhēn kě'ài",
+   "ลูกน่ารักมากครับ",
+   "lûuk nâa-rák mâak khráp"
+  ],
+  [
+   "Бид дахиад ирнэ",
+   "We will come back again",
+   "我们还会再来的",
+   "wǒmen hái huì zài lái de",
+   "เราจะกลับมาอีกครับ",
+   "rao jà glàp maa ìik khráp"
+  ],
+  [
+   "Монголд зочлоорой",
+   "Come visit Mongolia!",
+   "欢迎来蒙古国玩！",
+   "huānyíng lái Měnggǔguó wán!",
+   "มาเที่ยวมองโกเลียนะครับ",
+   "maa thîao mawng-goo-lia ná khráp"
+  ],
+  [
+   "Чингис хааныг мэдэх үү?",
+   "Do you know Genghis Khan?",
+   "你知道成吉思汗吗？",
+   "nǐ zhīdào Chéngjísīhán ma?",
+   "รู้จักเจงกิสข่านไหมครับ",
+   "rúu-jàk jeng-gít khàan mǎi khráp"
+  ],
+  [
+   "Энэ Монголоос авчирсан бэлэг",
+   "This is a small gift from Mongolia",
+   "这是从蒙古国带来的小礼物",
+   "zhè shì cóng Měnggǔguó dài lái de xiǎo lǐwù",
+   "นี่ของฝากจากมองโกเลียครับ",
+   "nîi khǎwng-fàak jàak mawng-goo-lia khráp"
+  ],
+  [
+   "Тантай ярилцсандаа баяртай байлаа",
+   "It was nice talking to you",
+   "很高兴和你聊天",
+   "hěn gāoxìng hé nǐ liáotiān",
+   "ยินดีที่ได้คุยด้วยครับ",
+   "yin-dii thîi dâai khui dûai khráp"
+  ],
+  [
+   "WeChat эсвэл LINE байгаа юу?",
+   "Do you have WeChat or LINE?",
+   "你有微信吗？",
+   "nǐ yǒu Wēixìn ma?",
+   "มีไลน์ไหมครับ",
+   "mii lai mǎi khráp"
+  ]
+ ]
+}

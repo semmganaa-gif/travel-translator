@@ -1,0 +1,326 @@
+{
+ "id": "border",
+ "name": "Хил, гааль, онгоц",
+ "items": [
+  [
+   "Би аялахаар ирсэн",
+   "I'm here as a tourist",
+   "我是来旅游的",
+   "wǒ shì lái lǚyóu de",
+   "ผมมาเที่ยวครับ",
+   "phǒm maa thîao khráp"
+  ],
+  [
+   "Ямар зорилгоор ирсэн бэ?",
+   "What is the purpose of your visit?",
+   "来这里做什么？",
+   "lái zhèlǐ zuò shénme?",
+   "มาที่นี่เพื่ออะไรครับ",
+   "maa thîi-nîi phʉ̂a à-rai khráp"
+  ],
+  [
+   "Бид гэр бүлээрээ амрахаар ирсэн",
+   "We're on a family holiday",
+   "我们是全家来度假的",
+   "wǒmen shì quánjiā lái dùjià de",
+   "เรามาเที่ยวกับครอบครัวครับ",
+   "rao maa thîao kàp khrâwp-khrua khráp"
+  ],
+  [
+   "Би 5 хоног байна",
+   "I'm staying for five days",
+   "我待五天",
+   "wǒ dāi wǔ tiān",
+   "ผมจะอยู่ห้าวันครับ",
+   "phǒm jà yùu hâa wan khráp"
+  ],
+  [
+   "Хэдэн хоног байх вэ?",
+   "How many days will you stay?",
+   "你要待几天？",
+   "nǐ yào dāi jǐ tiān?",
+   "จะอยู่กี่วันครับ",
+   "jà yùu kìi wan khráp"
+  ],
+  [
+   "Аль зочид буудалд байрлах вэ?",
+   "Which hotel are you staying at?",
+   "你住哪个酒店？",
+   "nǐ zhù nǎge jiǔdiàn?",
+   "พักโรงแรมไหนครับ",
+   "phák roong-rɛɛm nǎi khráp"
+  ],
+  [
+   "Энэ манай зочид буудлын хаяг",
+   "This is my hotel address",
+   "这是我酒店的地址",
+   "zhè shì wǒ jiǔdiàn de dìzhǐ",
+   "นี่ที่อยู่โรงแรมครับ",
+   "nîi thîi-yùu roong-rɛɛm khráp"
+  ],
+  [
+   "Энэ миний буцах билет",
+   "Here is my return ticket",
+   "这是我的回程机票",
+   "zhè shì wǒ de huíchéng jīpiào",
+   "นี่ตั๋วขากลับของผมครับ",
+   "nîi tǔa khǎa-klàp khǎwng phǒm khráp"
+  ],
+  [
+   "Буцах билет байгаа юу?",
+   "Do you have a return ticket?",
+   "有回程机票吗？",
+   "yǒu huíchéng jīpiào ma?",
+   "มีตั๋วขากลับไหมครับ",
+   "mii tǔa khǎa-klàp mǎi khráp"
+  ],
+  [
+   "Энэ миний зочид буудлын захиалга",
+   "Here is my hotel booking",
+   "这是我的酒店预订",
+   "zhè shì wǒ de jiǔdiàn yùdìng",
+   "นี่การจองโรงแรมของผมครับ",
+   "nîi kaan-jawng roong-rɛɛm khǎwng phǒm khráp"
+  ],
+  [
+   "Надад мэдүүлэх зүйл байхгүй",
+   "I have nothing to declare",
+   "我没有要申报的东西",
+   "wǒ méiyǒu yào shēnbào de dōngxi",
+   "ผมไม่มีของต้องสำแดงครับ",
+   "phǒm mâi mii khǎwng tâwng sǎm-dɛɛng khráp"
+  ],
+  [
+   "Мэдүүлэх зүйл байна уу?",
+   "Anything to declare?",
+   "有需要申报的东西吗？",
+   "yǒu xūyào shēnbào de dōngxi ma?",
+   "มีของต้องสำแดงไหมครับ",
+   "mii khǎwng tâwng sǎm-dɛɛng mǎi khráp"
+  ],
+  [
+   "Эдгээр нь хувийн хэрэглээний зүйлс",
+   "These are personal items",
+   "这些是个人用品",
+   "zhèxiē shì gèrén yòngpǐn",
+   "เป็นของใช้ส่วนตัวครับ",
+   "pen khǎwng-chái sùan-tua khráp"
+  ],
+  [
+   "Цүнхээ нээх хэрэгтэй юу?",
+   "Do I need to open my bag?",
+   "要打开箱子吗？",
+   "yào dǎkāi xiāngzi ma?",
+   "ต้องเปิดกระเป๋าไหมครับ",
+   "tâwng pə̀ət krà-pǎo mǎi khráp"
+  ],
+  [
+   "Маягт бөглөх хэрэгтэй юу?",
+   "Do I need to fill out a form?",
+   "需要填表吗？",
+   "xūyào tián biǎo ma?",
+   "ต้องกรอกแบบฟอร์มไหมครับ",
+   "tâwng kràwk bɛ̀ɛp-fawm mǎi khráp"
+  ],
+  [
+   "Би ирэх картаа онлайнаар бөглөсөн",
+   "I filled in the arrival card online",
+   "我已经在网上填了入境卡",
+   "wǒ yǐjīng zài wǎngshàng tián le rùjìngkǎ",
+   "ผมกรอกบัตรขาเข้าออนไลน์แล้วครับ",
+   "phǒm kràwk bàt khǎa-khâo awn-lai lɛ́ɛo khráp"
+  ],
+  [
+   "Ирэх карт нэгийг өгөх үү?",
+   "Could I have an arrival card?",
+   "可以给我一张入境卡吗？",
+   "kěyǐ gěi wǒ yì zhāng rùjìngkǎ ma?",
+   "ขอบัตรขาเข้าใบหนึ่งได้ไหมครับ",
+   "khǎw bàt khǎa-khâo bai nʉ̀ng dâai mǎi khráp"
+  ],
+  [
+   "Паспорт шалгах газар хаана байна?",
+   "Where is passport control?",
+   "边检在哪里？",
+   "biānjiǎn zài nǎlǐ?",
+   "ด่านตรวจคนเข้าเมืองอยู่ที่ไหนครับ",
+   "dàan trùat khon khâo mʉang yùu thîi-nǎi khráp"
+  ],
+  [
+   "Би аль дараалалд зогсох вэ?",
+   "Which line should I stand in?",
+   "我应该排哪个队？",
+   "wǒ yīnggāi pái nǎge duì?",
+   "ผมต้องต่อแถวไหนครับ",
+   "phǒm tâwng tàw thɛ̌ɛo nǎi khráp"
+  ],
+  [
+   "Надад виз хэрэгтэй юу?",
+   "Do I need a visa?",
+   "我需要签证吗？",
+   "wǒ xūyào qiānzhèng ma?",
+   "ผมต้องใช้วีซ่าไหมครับ",
+   "phǒm tâwng chái wii-sâa mǎi khráp"
+  ],
+  [
+   "Хуруугаа энд тавина уу",
+   "Please put your finger here",
+   "请把手指放在这里",
+   "qǐng bǎ shǒuzhǐ fàng zài zhèlǐ",
+   "วางนิ้วตรงนี้ครับ",
+   "waang níu trong níi khráp"
+  ],
+  [
+   "Аль гараа?",
+   "Which hand?",
+   "哪只手？",
+   "nǎ zhī shǒu?",
+   "มือไหนครับ",
+   "mʉʉ nǎi khráp"
+  ],
+  [
+   "Камер луу харна уу",
+   "Please look at the camera",
+   "请看摄像头",
+   "qǐng kàn shèxiàngtóu",
+   "มองกล้องครับ",
+   "mawng klâwng khráp"
+  ],
+  [
+   "Малгайгаа авна уу",
+   "Please take off your hat",
+   "请把帽子摘下来",
+   "qǐng bǎ màozi zhāi xiàlái",
+   "ถอดหมวกครับ",
+   "thàwt mùak khráp"
+  ],
+  [
+   "Охин маань надтай хамт",
+   "My daughter is with me",
+   "我女儿跟我一起",
+   "wǒ nǚ'ér gēn wǒ yìqǐ",
+   "ลูกสาวมากับผมครับ",
+   "lûuk-sǎao maa kàp phǒm khráp"
+  ],
+  [
+   "Бид нэг гэр бүл",
+   "We are one family",
+   "我们是一家人",
+   "wǒmen shì yì jiā rén",
+   "เราเป็นครอบครัวเดียวกันครับ",
+   "rao pen khrâwp-khrua diao-kan khráp"
+  ],
+  [
+   "Бид Монголоос ирсэн",
+   "We are from Mongolia",
+   "我们是从蒙古来的",
+   "wǒmen shì cóng Měnggǔ lái de",
+   "เรามาจากมองโกเลียครับ",
+   "rao maa jàak mawng-koo-lia khráp"
+  ],
+  [
+   "Уучлаарай, энэ миний суудал",
+   "Excuse me, this is my seat",
+   "不好意思，这是我的座位",
+   "bù hǎoyìsi, zhè shì wǒ de zuòwèi",
+   "ขอโทษครับ นี่ที่นั่งของผมครับ",
+   "khǎw-thôot khráp, nîi thîi-nâng khǎwng phǒm khráp"
+  ],
+  [
+   "Суудлаа сольж болох уу?",
+   "Can I change seats?",
+   "我可以换座位吗？",
+   "wǒ kěyǐ huàn zuòwèi ma?",
+   "ขอเปลี่ยนที่นั่งได้ไหมครับ",
+   "khǎw plìan thîi-nâng dâai mǎi khráp"
+  ],
+  [
+   "Хөнжил өгөх үү?",
+   "Can I have a blanket?",
+   "可以给我一条毯子吗？",
+   "kěyǐ gěi wǒ yì tiáo tǎnzi ma?",
+   "ขอผ้าห่มได้ไหมครับ",
+   "khǎw phâa-hòm dâai mǎi khráp"
+  ],
+  [
+   "Охиндоо дахиад нэг хөнжил авч болох уу?",
+   "Could I have another blanket for my daughter?",
+   "可以再给我女儿一条毯子吗？",
+   "kěyǐ zài gěi wǒ nǚ'ér yì tiáo tǎnzi ma?",
+   "ขอผ้าห่มให้ลูกสาวอีกผืนได้ไหมครับ",
+   "khǎw phâa-hòm hâi lûuk-sǎao ìik phʉ̌ʉn dâai mǎi khráp"
+  ],
+  [
+   "Нэг аяга ус өгөх үү?",
+   "Could I have a glass of water?",
+   "可以给我一杯水吗？",
+   "kěyǐ gěi wǒ yì bēi shuǐ ma?",
+   "ขอน้ำแก้วหนึ่งได้ไหมครับ",
+   "khǎw náam kɛ̂ɛo nʉ̀ng dâai mǎi khráp"
+  ],
+  [
+   "Би цагаан хоол захиалсан",
+   "I ordered a vegetarian meal",
+   "我订了素食餐",
+   "wǒ dìng le sùshí cān",
+   "ผมสั่งอาหารมังสวิรัติไว้ครับ",
+   "phǒm sàng aa-hǎan mang-sà-wí-rát wái khráp"
+  ],
+  [
+   "Тахиа юу, үхрийн мах уу?",
+   "Chicken or beef?",
+   "鸡肉还是牛肉？",
+   "jīròu háishi niúròu?",
+   "ไก่หรือเนื้อครับ",
+   "kài rʉ̌ʉ nʉ́a khráp"
+  ],
+  [
+   "Тахианы махтайг авъя",
+   "Chicken, please",
+   "我要鸡肉",
+   "wǒ yào jīròu",
+   "เอาไก่ครับ",
+   "ao kài khráp"
+  ],
+  [
+   "Толгойны өвчний эм байна уу?",
+   "Do you have medicine for a headache?",
+   "有治头疼的药吗？",
+   "yǒu zhì tóuténg de yào ma?",
+   "มียาแก้ปวดหัวไหมครับ",
+   "mii yaa kɛ̂ɛ pùat hǔa mǎi khráp"
+  ],
+  [
+   "Миний чих өвдөж байна",
+   "My ears hurt",
+   "我耳朵疼",
+   "wǒ ěrduo téng",
+   "ผมปวดหูครับ",
+   "phǒm pùat hǔu khráp"
+  ],
+  [
+   "Бөөлжих уут өгөх үү?",
+   "Can I have a sick bag?",
+   "可以给我一个呕吐袋吗？",
+   "kěyǐ gěi wǒ yí gè ǒutùdài ma?",
+   "ขอถุงอาเจียนได้ไหมครับ",
+   "khǎw thǔng aa-jian dâai mǎi khráp"
+  ],
+  [
+   "Цүнхээ дээр тавихад туслах уу?",
+   "Could you help me put my bag up?",
+   "能帮我放一下行李吗？",
+   "néng bāng wǒ fàng yíxià xíngli ma?",
+   "ช่วยยกกระเป๋าขึ้นข้างบนหน่อยได้ไหมครับ",
+   "chûai yók krà-pǎo khʉ̂n khâang-bon nàwy dâai mǎi khráp"
+  ],
+  [
+   "Хэдэн цагт газардах вэ?",
+   "What time do we land?",
+   "几点降落？",
+   "jǐ diǎn jiàngluò?",
+   "จะลงจอดกี่โมงครับ",
+   "jà long-jàwt kìi moong khráp"
+  ]
+ ]
+}

@@ -1,0 +1,486 @@
+{
+ "id": "airport",
+ "name": "Нисэх буудал",
+ "items": [
+  [
+   "Бүртгэлийн лангуу хаана байна?",
+   "Where is the check-in counter?",
+   "值机柜台在哪里？",
+   "zhíjī guìtái zài nǎlǐ?",
+   "เคาน์เตอร์เช็คอินอยู่ที่ไหนครับ",
+   "khao-tə̂ə chék-in yùu thîi-nǎi khráp"
+  ],
+  [
+   "Би нислэгтээ бүртгүүлэх гэсэн юм",
+   "I'd like to check in for my flight",
+   "我要办理登机手续",
+   "wǒ yào bànlǐ dēngjī shǒuxù",
+   "ผมมาเช็คอินครับ",
+   "phǒm maa chék-in khráp"
+  ],
+  [
+   "Энэ миний паспорт",
+   "Here is my passport",
+   "这是我的护照",
+   "zhè shì wǒ de hùzhào",
+   "นี่พาสปอร์ตของผมครับ",
+   "nîi pháat-sà-pàwt khǎwng phǒm khráp"
+  ],
+  [
+   "Бид гурвуулаа",
+   "There are three of us",
+   "我们一共三个人",
+   "wǒmen yígòng sān gè rén",
+   "เรามากันสามคนครับ",
+   "rao maa kan sǎam khon khráp"
+  ],
+  [
+   "Охин маань миний хажууд сууж болох уу?",
+   "Can my daughter sit next to me?",
+   "我女儿可以坐我旁边吗？",
+   "wǒ nǚ'ér kěyǐ zuò wǒ pángbiān ma?",
+   "ลูกสาวผมนั่งข้างผมได้ไหมครับ",
+   "lûuk-sǎao phǒm nâng khâang phǒm dâai mǎi khráp"
+  ],
+  [
+   "Нислэг дүүрсэн үү?",
+   "Is the flight full?",
+   "航班满了吗？",
+   "hángbān mǎn le ma?",
+   "เที่ยวบินเต็มไหมครับ",
+   "thîao-bin tem mǎi khráp"
+  ],
+  [
+   "Хонгилын талын суудал өгнө үү",
+   "An aisle seat, please",
+   "我要靠过道的座位",
+   "wǒ yào kào guòdào de zuòwèi",
+   "ขอที่นั่งริมทางเดินครับ",
+   "khǎw thîi-nâng rim thaang-dəən khráp"
+  ],
+  [
+   "Хэдэн ачаа тушааж болох вэ?",
+   "How many bags can I check in?",
+   "可以托运几件行李？",
+   "kěyǐ tuōyùn jǐ jiàn xíngli?",
+   "โหลดกระเป๋าได้กี่ใบครับ",
+   "lòot krà-pǎo dâai kìi bai khráp"
+  ],
+  [
+   "Ачаа хэдэн кг хүртэл байж болох вэ?",
+   "What is the baggage weight limit?",
+   "行李限重多少公斤？",
+   "xíngli xiànzhòng duōshǎo gōngjīn?",
+   "น้ำหนักกระเป๋าได้กี่กิโลครับ",
+   "nám-nàk krà-pǎo dâai kìi kì-loo khráp"
+  ],
+  [
+   "Миний ачаа жин хэтэрсэн үү?",
+   "Is my bag overweight?",
+   "我的行李超重了吗？",
+   "wǒ de xíngli chāozhòng le ma?",
+   "กระเป๋าของผมน้ำหนักเกินไหมครับ",
+   "krà-pǎo khǎwng phǒm nám-nàk kəən mǎi khráp"
+  ],
+  [
+   "Энэ цүнхийг гар тээшээр авна",
+   "I'll carry this bag on board",
+   "这个包我随身带",
+   "zhège bāo wǒ suíshēn dài",
+   "ใบนี้ผมถือขึ้นเครื่องครับ",
+   "bai níi phǒm thʉ̌ʉ khʉ̂n khrʉ̂ang khráp"
+  ],
+  [
+   "Энэ гарц хаана байна?",
+   "Where is this gate?",
+   "这个登机口在哪里？",
+   "zhège dēngjīkǒu zài nǎlǐ?",
+   "เกตนี้อยู่ที่ไหนครับ",
+   "kèet níi yùu thîi-nǎi khráp"
+  ],
+  [
+   "Онгоцонд хэдэн цагт сууж эхлэх вэ?",
+   "What time does boarding start?",
+   "几点开始登机？",
+   "jǐ diǎn kāishǐ dēngjī?",
+   "ขึ้นเครื่องกี่โมงครับ",
+   "khʉ̂n khrʉ̂ang kìi moong khráp"
+  ],
+  [
+   "Нислэг хойшилсон уу?",
+   "Is the flight delayed?",
+   "航班延误了吗？",
+   "hángbān yánwù le ma?",
+   "เที่ยวบินล่าช้าไหมครับ",
+   "thîao-bin lâa-cháa mǎi khráp"
+  ],
+  [
+   "Хэр удаан хүлээх вэ?",
+   "How long is the delay?",
+   "要延误多久？",
+   "yào yánwù duōjiǔ?",
+   "ต้องรอนานเท่าไหร่ครับ",
+   "tâwng raw naan thâo-rài khráp"
+  ],
+  [
+   "Миний нислэг цуцлагдсан",
+   "My flight was cancelled",
+   "我的航班取消了",
+   "wǒ de hángbān qǔxiāo le",
+   "เที่ยวบินของผมถูกยกเลิกครับ",
+   "thîao-bin khǎwng phǒm thùuk yók-lə̂ək khráp"
+  ],
+  [
+   "Би онгоцноосоо хоцорчихлоо",
+   "I missed my flight",
+   "我没赶上飞机",
+   "wǒ méi gǎnshàng fēijī",
+   "ผมตกเครื่องครับ",
+   "phǒm tòk khrʉ̂ang khráp"
+  ],
+  [
+   "Би дамжин нисэх ёстой",
+   "I have a connecting flight",
+   "我要转机",
+   "wǒ yào zhuǎnjī",
+   "ผมต้องต่อเครื่องครับ",
+   "phǒm tâwng tàw khrʉ̂ang khráp"
+  ],
+  [
+   "Дамжин нислэгийн лангуу хаана байна?",
+   "Where is the transfer desk?",
+   "中转柜台在哪里？",
+   "zhōngzhuǎn guìtái zài nǎlǐ?",
+   "เคาน์เตอร์ต่อเครื่องอยู่ที่ไหนครับ",
+   "khao-tə̂ə tàw khrʉ̂ang yùu thîi-nǎi khráp"
+  ],
+  [
+   "Ачаагаа авах шаардлагатай юу?",
+   "Do I need to collect my bag?",
+   "我需要取行李吗？",
+   "wǒ xūyào qǔ xíngli ma?",
+   "ผมต้องรับกระเป๋าไหมครับ",
+   "phǒm tâwng ráp krà-pǎo mǎi khráp"
+  ],
+  [
+   "Ачаа шууд Бангкок хүртэл явах уу?",
+   "Is my bag checked through to Bangkok?",
+   "行李直接到曼谷吗？",
+   "xíngli zhíjiē dào Màngǔ ma?",
+   "กระเป๋าไปถึงกรุงเทพเลยไหมครับ",
+   "krà-pǎo pai thʉ̌ng krung-thêep ləəi mǎi khráp"
+  ],
+  [
+   "Суух тасалбарыг хэвлэж өгөх үү?",
+   "Can you print my boarding pass?",
+   "可以帮我打印登机牌吗？",
+   "kěyǐ bāng wǒ dǎyìn dēngjīpái ma?",
+   "ช่วยพิมพ์บัตรขึ้นเครื่องให้หน่อยได้ไหมครับ",
+   "chûai phim bàt khʉ̂n khrʉ̂ang hâi nàwy dâai mǎi khráp"
+  ],
+  [
+   "Би суух тасалбараа гээчихлээ",
+   "I lost my boarding pass",
+   "我的登机牌丢了",
+   "wǒ de dēngjīpái diū le",
+   "บัตรขึ้นเครื่องของผมหายครับ",
+   "bàt khʉ̂n khrʉ̂ang khǎwng phǒm hǎai khráp"
+  ],
+  [
+   "Ачаа авах газар хаана байна?",
+   "Where is baggage claim?",
+   "行李提取处在哪里？",
+   "xíngli tíqǔchù zài nǎlǐ?",
+   "ที่รับกระเป๋าอยู่ที่ไหนครับ",
+   "thîi ráp krà-pǎo yùu thîi-nǎi khráp"
+  ],
+  [
+   "Миний чемодан гараагүй байна",
+   "My suitcase hasn't come out",
+   "我的行李箱还没出来",
+   "wǒ de xínglixiāng hái méi chūlái",
+   "กระเป๋าของผมยังไม่ออกมาครับ",
+   "krà-pǎo khǎwng phǒm yang mâi àwk maa khráp"
+  ],
+  [
+   "Миний ачаа алга болсон",
+   "My luggage is lost",
+   "我的行李丢了",
+   "wǒ de xíngli diū le",
+   "กระเป๋าของผมหายครับ",
+   "krà-pǎo khǎwng phǒm hǎai khráp"
+  ],
+  [
+   "Алга болсон ачааг хаана мэдэгдэх вэ?",
+   "Where do I report lost baggage?",
+   "行李丢失在哪里登记？",
+   "xíngli diūshī zài nǎlǐ dēngjì?",
+   "แจ้งกระเป๋าหายได้ที่ไหนครับ",
+   "jɛ̂ɛng krà-pǎo hǎai dâai thîi-nǎi khráp"
+  ],
+  [
+   "Миний чемодан эвдэрсэн байна",
+   "My suitcase is damaged",
+   "我的行李箱坏了",
+   "wǒ de xínglixiāng huài le",
+   "กระเป๋าของผมเสียหายครับ",
+   "krà-pǎo khǎwng phǒm sǐa-hǎai khráp"
+  ],
+  [
+   "Хар өнгийн чемодан",
+   "It's a black suitcase",
+   "是黑色的行李箱",
+   "shì hēisè de xínglixiāng",
+   "เป็นกระเป๋าเดินทางสีดำครับ",
+   "pen krà-pǎo dəən-thaang sǐi-dam khráp"
+  ],
+  [
+   "Миний зочид буудал руу хүргэж өгнө үү",
+   "Please deliver it to my hotel",
+   "请送到我的酒店",
+   "qǐng sòng dào wǒ de jiǔdiàn",
+   "ช่วยส่งไปที่โรงแรมของผมด้วยครับ",
+   "chûai sòng pai thîi roong-rɛɛm khǎwng phǒm dûai khráp"
+  ],
+  [
+   "Үүнийг онгоцонд авч орж болох уу?",
+   "Can I take this on the plane?",
+   "这个可以带上飞机吗？",
+   "zhège kěyǐ dài shàng fēijī ma?",
+   "อันนี้เอาขึ้นเครื่องได้ไหมครับ",
+   "an-níi ao khʉ̂n khrʉ̂ang dâai mǎi khráp"
+  ],
+  [
+   "Энэ бол эм",
+   "This is medicine",
+   "这是药",
+   "zhè shì yào",
+   "นี่เป็นยาครับ",
+   "nîi pen yaa khráp"
+  ],
+  [
+   "Зөөврийн компьютерээ гаргах уу?",
+   "Do I need to take out my laptop?",
+   "电脑要拿出来吗？",
+   "diànnǎo yào ná chūlái ma?",
+   "ต้องเอาโน้ตบุ๊กออกมาไหมครับ",
+   "tâwng ao nóot-búk àwk maa mǎi khráp"
+  ],
+  [
+   "Бүсээ тайлах уу?",
+   "Do I need to take off my belt?",
+   "要解皮带吗？",
+   "yào jiě pídài ma?",
+   "ต้องถอดเข็มขัดไหมครับ",
+   "tâwng thàwt khěm-khàt mǎi khráp"
+  ],
+  [
+   "Энэ 100 мл-ээс бага",
+   "This is under 100 ml",
+   "这个不到一百毫升",
+   "zhège bú dào yìbǎi háoshēng",
+   "อันนี้ไม่ถึงร้อยมิลครับ",
+   "an-níi mâi thʉ̌ng ráwy min khráp"
+  ],
+  [
+   "Пауэр банк гар тээшинд байгаа",
+   "The power bank is in my carry-on",
+   "充电宝在随身行李里",
+   "chōngdiànbǎo zài suíshēn xíngli lǐ",
+   "พาวเวอร์แบงก์อยู่ในกระเป๋าถือครับ",
+   "phaao-wə̂ə-bɛ́ng yùu nai krà-pǎo thʉ̌ʉ khráp"
+  ],
+  [
+   "Нисэх буудлын экспресс галт тэрэг хаана байна?",
+   "Where is the airport express train?",
+   "机场快线在哪里？",
+   "jīchǎng kuàixiàn zài nǎlǐ?",
+   "แอร์พอร์ตเรลลิงก์อยู่ที่ไหนครับ",
+   "ɛɛ-pàwt reen-líng yùu thîi-nǎi khráp"
+  ],
+  [
+   "Хот руу явах билет хэд вэ?",
+   "How much is a ticket to the city?",
+   "到市区的票多少钱？",
+   "dào shìqū de piào duōshǎo qián?",
+   "ตั๋วเข้าเมืองเท่าไหร่ครับ",
+   "tǔa khâo mʉang thâo-rài khráp"
+  ],
+  [
+   "Таксины зогсоол хаана байна?",
+   "Where is the taxi stand?",
+   "出租车在哪里坐？",
+   "chūzūchē zài nǎlǐ zuò?",
+   "ที่ขึ้นแท็กซี่อยู่ที่ไหนครับ",
+   "thîi khʉ̂n thɛ́k-sîi yùu thîi-nǎi khráp"
+  ],
+  [
+   "Дуудлагын такси хаанаас суух вэ?",
+   "Where is the pickup point for app taxis?",
+   "网约车上车点在哪里？",
+   "wǎngyuēchē shàngchē diǎn zài nǎlǐ?",
+   "จุดรับรถแกร็บอยู่ที่ไหนครับ",
+   "jùt ráp rót krɛ́p yùu thîi-nǎi khráp"
+  ],
+  [
+   "Хот руу такси хэд вэ?",
+   "How much is a taxi to the city?",
+   "打车去市区多少钱？",
+   "dǎchē qù shìqū duōshǎo qián?",
+   "แท็กซี่เข้าเมืองเท่าไหร่ครับ",
+   "thɛ́k-sîi khâo mʉang thâo-rài khráp"
+  ],
+  [
+   "Жуулчдад аль СИМ карт тохиромжтой вэ?",
+   "Which SIM card is best for tourists?",
+   "游客用哪种电话卡好？",
+   "yóukè yòng nǎ zhǒng diànhuàkǎ hǎo?",
+   "นักท่องเที่ยวใช้ซิมไหนดีครับ",
+   "nák-thâwng-thîao chái sim nǎi dii khráp"
+  ],
+  [
+   "8 хоногийн СИМ карт авмаар байна",
+   "I'd like a SIM card for 8 days",
+   "我要一张八天的电话卡",
+   "wǒ yào yì zhāng bā tiān de diànhuàkǎ",
+   "ผมอยากได้ซิมแปดวันครับ",
+   "phǒm yàak dâai sim pɛ̀ɛt wan khráp"
+  ],
+  [
+   "eSIM зардаг уу?",
+   "Do you sell eSIMs?",
+   "有eSIM卡吗？",
+   "yǒu eSIM kǎ ma?",
+   "มี eSIM ขายไหมครับ",
+   "mii ii-sim khǎai mǎi khráp"
+  ],
+  [
+   "Ирэх танхимд мөнгө солих газар байна уу?",
+   "Is there a currency exchange in arrivals?",
+   "到达大厅有换钱的地方吗？",
+   "dàodá dàtīng yǒu huànqián de dìfang ma?",
+   "ที่ขาเข้ามีที่แลกเงินไหมครับ",
+   "thîi khǎa-khâo mii thîi lɛ̂ɛk ngən mǎi khráp"
+  ],
+  [
+   "Хотод ханш илүү сайн уу?",
+   "Is the rate better in the city?",
+   "市区的汇率更好吗？",
+   "shìqū de huìlǜ gèng hǎo ma?",
+   "ในเมืองเรทดีกว่าไหมครับ",
+   "nai mʉang rêet dii kwàa mǎi khráp"
+  ],
+  [
+   "Амралтын танхим хаана байна?",
+   "Where is the lounge?",
+   "贵宾休息室在哪里？",
+   "guìbīn xiūxishì zài nǎlǐ?",
+   "เลานจ์อยู่ที่ไหนครับ",
+   "laao yùu thîi-nǎi khráp"
+  ],
+  [
+   "Гарцын ойролцоо бие засах газар байна уу?",
+   "Is there a restroom near the gate?",
+   "登机口附近有洗手间吗？",
+   "dēngjīkǒu fùjìn yǒu xǐshǒujiān ma?",
+   "แถวเกตมีห้องน้ำไหมครับ",
+   "thɛ̌ɛo kèet mii hâwng-náam mǎi khráp"
+  ],
+  [
+   "Энд үнэгүй Wi-Fi байна уу?",
+   "Is there free Wi-Fi here?",
+   "这里有免费Wi-Fi吗？",
+   "zhèlǐ yǒu miǎnfèi Wi-Fi ma?",
+   "ที่นี่มีไวไฟฟรีไหมครับ",
+   "thîi-nîi mii wai-fai frii mǎi khráp"
+  ],
+  [
+   "Ирэх зорчигчдын гарц хаана байна?",
+   "Where is the arrivals exit?",
+   "到达出口在哪里？",
+   "dàodá chūkǒu zài nǎlǐ?",
+   "ทางออกขาเข้าอยู่ที่ไหนครับ",
+   "thaang-àwk khǎa-khâo yùu thîi-nǎi khráp"
+  ],
+  [
+   "Гарах танхим аль зүгт вэ?",
+   "Which way to departures?",
+   "出发层怎么走？",
+   "chūfā céng zěnme zǒu?",
+   "ขาออกไปทางไหนครับ",
+   "khǎa-àwk pai thaang nǎi khráp"
+  ],
+  [
+   "Ачааны тэрэг хаана байна?",
+   "Where are the luggage trolleys?",
+   "行李推车在哪里？",
+   "xíngli tuīchē zài nǎlǐ?",
+   "รถเข็นกระเป๋าอยู่ที่ไหนครับ",
+   "rót-khěn krà-pǎo yùu thîi-nǎi khráp"
+  ],
+  [
+   "Нислэг маань удахгүй, түрүүлж орж болох уу?",
+   "My flight leaves soon, can I go first?",
+   "我的航班快起飞了，可以先办吗？",
+   "wǒ de hángbān kuài qǐfēi le, kěyǐ xiān bàn ma?",
+   "เครื่องของผมจะออกแล้ว ขอไปก่อนได้ไหมครับ",
+   "khrʉ̂ang khǎwng phǒm jà àwk lɛ́ɛo, khǎw pai kàwn dâai mǎi khráp"
+  ],
+  [
+   "Энэ Бангкок руу нисэх гарц мөн үү?",
+   "Is this the gate for Bangkok?",
+   "这是去曼谷的登机口吗？",
+   "zhè shì qù Màngǔ de dēngjīkǒu ma?",
+   "เกตนี้ไปกรุงเทพใช่ไหมครับ",
+   "kèet níi pai krung-thêep châi mǎi khráp"
+  ],
+  [
+   "Гарц солигдсон уу?",
+   "Has the gate changed?",
+   "登机口换了吗？",
+   "dēngjīkǒu huàn le ma?",
+   "เปลี่ยนเกตหรือเปล่าครับ",
+   "plìan kèet rʉ̌ʉ plàao khráp"
+  ],
+  [
+   "Татварын буцаалтыг хаана авах вэ?",
+   "Where can I get a tax refund?",
+   "在哪里办退税？",
+   "zài nǎlǐ bàn tuìshuì?",
+   "ขอคืนภาษีได้ที่ไหนครับ",
+   "khǎw khʉʉn phaa-sǐi dâai thîi-nǎi khráp"
+  ],
+  [
+   "Дотоодын нислэгийн терминал хаана байна?",
+   "Where is the domestic terminal?",
+   "国内航站楼在哪里？",
+   "guónèi hángzhànlóu zài nǎlǐ?",
+   "อาคารผู้โดยสารในประเทศอยู่ที่ไหนครับ",
+   "aa-khaan phûu-dooi-sǎan nai prà-thêet yùu thîi-nǎi khráp"
+  ],
+  [
+   "Ус авах цэг хаана байна?",
+   "Where can I refill my water?",
+   "哪里有饮水机？",
+   "nǎlǐ yǒu yǐnshuǐjī?",
+   "ที่กดน้ำดื่มอยู่ที่ไหนครับ",
+   "thîi kòt náam-dʉ̀ʉm yùu thîi-nǎi khráp"
+  ],
+  [
+   "Ачаа хадгалах газар байна уу?",
+   "Is there a left-luggage office?",
+   "有行李寄存处吗？",
+   "yǒu xíngli jìcúnchù ma?",
+   "มีที่ฝากกระเป๋าไหมครับ",
+   "mii thîi fàak krà-pǎo mǎi khráp"
+  ],
+  [
+   "Аюулгүй байдлын шалгалт хаана байна?",
+   "Where is security?",
+   "安检在哪里？",
+   "ānjiǎn zài nǎlǐ?",
+   "จุดตรวจค้นอยู่ที่ไหนครับ",
+   "jùt trùat-khón yùu thîi-nǎi khráp"
+  ]
+ ]
+}

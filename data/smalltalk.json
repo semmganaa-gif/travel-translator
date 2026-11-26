@@ -1,0 +1,326 @@
+{
+ "id": "smalltalk",
+ "name": "Цаг агаар, яриа",
+ "items": [
+  [
+   "Өнөөдөр их халуун байна",
+   "It's very hot today",
+   "今天好热",
+   "jīntiān hǎo rè",
+   "วันนี้ร้อนมากครับ",
+   "wan-níi ráwn mâak khráp"
+  ],
+  [
+   "Өнөөдөр хүйтэн байна",
+   "It's cold today",
+   "今天很冷",
+   "jīntiān hěn lěng",
+   "วันนี้หนาวครับ",
+   "wan-níi nǎao khráp"
+  ],
+  [
+   "Өнөөдөр цаг агаар сайхан байна",
+   "The weather is nice today",
+   "今天天气真好",
+   "jīntiān tiānqì zhēn hǎo",
+   "วันนี้อากาศดีครับ",
+   "wan-níi aa-gàat dii khráp"
+  ],
+  [
+   "Бороо орж байна",
+   "It's raining",
+   "下雨了",
+   "xià yǔ le",
+   "ฝนตกครับ",
+   "fǒn tòk khráp"
+  ],
+  [
+   "Маргааш бороо орох уу?",
+   "Will it rain tomorrow?",
+   "明天会下雨吗？",
+   "míngtiān huì xià yǔ ma?",
+   "พรุ่งนี้ฝนจะตกไหมครับ",
+   "phrûng-níi fǒn jà tòk mǎi khráp"
+  ],
+  [
+   "Маргааш цаг агаар ямар байх вэ?",
+   "What's the weather like tomorrow?",
+   "明天天气怎么样？",
+   "míngtiān tiānqì zěnmeyàng?",
+   "พรุ่งนี้อากาศเป็นยังไงครับ",
+   "phrûng-níi aa-gàat pen yang-ngai khráp"
+  ],
+  [
+   "Нар их хурц байна",
+   "The sun is very strong",
+   "太阳好大",
+   "tàiyáng hǎo dà",
+   "แดดแรงมากครับ",
+   "dɛ̀ɛt rɛɛng mâak khráp"
+  ],
+  [
+   "Их бүгчим байна",
+   "It's very humid",
+   "好闷热",
+   "hǎo mēnrè",
+   "อากาศร้อนชื้นมากครับ",
+   "aa-gàat ráwn chʉ́ʉn mâak khráp"
+  ],
+  [
+   "Энд үргэлж ийм халуун байдаг уу?",
+   "Is it always this hot here?",
+   "这里一直这么热吗？",
+   "zhèlǐ yìzhí zhème rè ma?",
+   "ที่นี่ร้อนแบบนี้ตลอดเลยเหรอครับ",
+   "thîi-nîi ráwn bɛ̀ɛp níi tà-làwt ləəi rə̌ə khráp"
+  ],
+  [
+   "Би жаахан даарч байна",
+   "I'm a bit cold",
+   "我有点冷",
+   "wǒ yǒudiǎn lěng",
+   "ผมหนาวนิดหน่อยครับ",
+   "phǒm nǎao nít-nòi khráp"
+  ],
+  [
+   "Таны хамгийн дуртай газар хаана вэ?",
+   "What's your favorite place here?",
+   "你最喜欢哪里？",
+   "nǐ zuì xǐhuan nǎlǐ?",
+   "คุณชอบที่ไหนที่สุดครับ",
+   "khun châwp thîi-nǎi thîi-sùt khráp"
+  ],
+  [
+   "Ойролцоо үзэх сайхан газар байна уу?",
+   "Any good places to visit nearby?",
+   "附近有什么好玩的地方吗？",
+   "fùjìn yǒu shénme hǎowán de dìfang ma?",
+   "แถวนี้มีที่เที่ยวสวยๆ ไหมครับ",
+   "thɛ̌ɛo níi mii thîi-thîao sǔai sǔai mǎi khráp"
+  ],
+  [
+   "Ойрхон сайн ресторан байна уу?",
+   "Is there a good restaurant nearby?",
+   "附近有好吃的餐厅吗？",
+   "fùjìn yǒu hǎochī de cāntīng ma?",
+   "แถวนี้มีร้านอร่อยๆ ไหมครับ",
+   "thɛ̌ɛo níi mii ráan à-ròi à-ròi mǎi khráp"
+  ],
+  [
+   "Энд юугаараа алдартай вэ?",
+   "What is this place famous for?",
+   "这里什么最有名？",
+   "zhèlǐ shénme zuì yǒumíng?",
+   "ที่นี่มีอะไรขึ้นชื่อครับ",
+   "thîi-nîi mii à-rai khʉ̂n-chʉ̂ʉ khráp"
+  ],
+  [
+   "Ямар хоол заавал амсах вэ?",
+   "What local food should we try?",
+   "有什么当地特色菜推荐吗？",
+   "yǒu shénme dāngdì tèsè cài tuījiàn ma?",
+   "ควรลองอาหารอะไรดีครับ",
+   "khuan lawng aa-hǎan à-rai dii khráp"
+  ],
+  [
+   "Аль нь дээр вэ?",
+   "Which one is better?",
+   "哪个更好？",
+   "nǎge gèng hǎo?",
+   "อันไหนดีกว่าครับ",
+   "an nǎi dii gwàa khráp"
+  ],
+  [
+   "Хол уу?",
+   "Is it far?",
+   "远吗？",
+   "yuǎn ma?",
+   "ไกลไหมครับ",
+   "glai mǎi khráp"
+  ],
+  [
+   "Ойрхон",
+   "It's close",
+   "很近",
+   "hěn jìn",
+   "ใกล้ครับ",
+   "glâi khráp"
+  ],
+  [
+   "Тэнд очих нь зүйтэй юу?",
+   "Is it worth going?",
+   "值得去吗？",
+   "zhídé qù ma?",
+   "น่าไปไหมครับ",
+   "nâa pai mǎi khráp"
+  ],
+  [
+   "Тэнд юу хийж болох вэ?",
+   "What can we do there?",
+   "那里有什么好玩的？",
+   "nàlǐ yǒu shénme hǎowán de?",
+   "ที่นั่นมีอะไรให้ทำบ้างครับ",
+   "thîi-nân mii à-rai hâi tham bâang khráp"
+  ],
+  [
+   "Шөнө аюулгүй юу?",
+   "Is it safe at night?",
+   "晚上安全吗？",
+   "wǎnshang ānquán ma?",
+   "ตอนกลางคืนปลอดภัยไหมครับ",
+   "tawn glaang-khʉʉn plàwt-phai mǎi khráp"
+  ],
+  [
+   "Одоо хэдэн цаг болж байна?",
+   "What time is it now?",
+   "现在几点？",
+   "xiànzài jǐ diǎn?",
+   "ตอนนี้กี่โมงครับ",
+   "tawn-níi gìi moong khráp"
+  ],
+  [
+   "Нар хэдэн цагт жаргах вэ?",
+   "What time is sunset?",
+   "几点日落？",
+   "jǐ diǎn rìluò?",
+   "พระอาทิตย์ตกกี่โมงครับ",
+   "phrá-aa-thít tòk gìi moong khráp"
+  ],
+  [
+   "Далайн ус дулаан уу?",
+   "Is the sea water warm?",
+   "海水暖和吗？",
+   "hǎishuǐ nuǎnhuo ma?",
+   "น้ำทะเลอุ่นไหมครับ",
+   "náam thá-lee ùn mǎi khráp"
+  ],
+  [
+   "Би ядарч байна",
+   "I'm tired",
+   "我累了",
+   "wǒ lèi le",
+   "ผมเหนื่อยครับ",
+   "phǒm nʉ̀ai khráp"
+  ],
+  [
+   "Би өлсөж байна",
+   "I'm hungry",
+   "我饿了",
+   "wǒ è le",
+   "ผมหิวครับ",
+   "phǒm hǐu khráp"
+  ],
+  [
+   "Би цангаж байна",
+   "I'm thirsty",
+   "我渴了",
+   "wǒ kě le",
+   "ผมหิวน้ำครับ",
+   "phǒm hǐu náam khráp"
+  ],
+  [
+   "Би их баяртай байна",
+   "I'm very happy",
+   "我很开心",
+   "wǒ hěn kāixīn",
+   "ผมมีความสุขมากครับ",
+   "phǒm mii khwaam-sùk mâak khráp"
+  ],
+  [
+   "Надад их таалагдлаа",
+   "I really like it",
+   "我很喜欢",
+   "wǒ hěn xǐhuan",
+   "ผมชอบมากครับ",
+   "phǒm châwp mâak khráp"
+  ],
+  [
+   "Их сонирхолтой юм",
+   "That's very interesting",
+   "很有意思",
+   "hěn yǒu yìsi",
+   "น่าสนใจมากครับ",
+   "nâa sǒn-jai mâak khráp"
+  ],
+  [
+   "Энд үнэхээр гоё юм",
+   "It's really beautiful here",
+   "这里真漂亮",
+   "zhèlǐ zhēn piàoliang",
+   "ที่นี่สวยมากครับ",
+   "thîi-nîi sǔai mâak khráp"
+  ],
+  [
+   "Ямар сайхан үзэмж вэ!",
+   "What a beautiful view!",
+   "风景真美！",
+   "fēngjǐng zhēn měi!",
+   "วิวสวยมากครับ",
+   "wiu sǔai mâak khráp"
+  ],
+  [
+   "Таны дуртай хоол юу вэ?",
+   "What's your favorite food?",
+   "你最喜欢吃什么？",
+   "nǐ zuì xǐhuan chī shénme?",
+   "คุณชอบกินอะไรที่สุดครับ",
+   "khun châwp gin à-rai thîi-sùt khráp"
+  ],
+  [
+   "Гайхалтай!",
+   "Amazing!",
+   "太棒了！",
+   "tài bàng le!",
+   "สุดยอดเลยครับ",
+   "sùt-yâwt ləəi khráp"
+  ],
+  [
+   "Хүн их байна",
+   "It's very crowded",
+   "人好多",
+   "rén hǎo duō",
+   "คนเยอะมากครับ",
+   "khon yə́ mâak khráp"
+  ],
+  [
+   "Явцгаая",
+   "Let's go",
+   "我们走吧",
+   "wǒmen zǒu ba",
+   "ไปกันเถอะครับ",
+   "pai gan thə̀ khráp"
+  ],
+  [
+   "Хамт явцгаая",
+   "Let's go together",
+   "一起去吧",
+   "yìqǐ qù ba",
+   "ไปด้วยกันครับ",
+   "pai dûai gan khráp"
+  ],
+  [
+   "Ийшээ",
+   "This way",
+   "这边",
+   "zhèbiān",
+   "ทางนี้ครับ",
+   "thaang níi khráp"
+  ],
+  [
+   "Би тэнд очмоор байна",
+   "I want to go there",
+   "我想去那里",
+   "wǒ xiǎng qù nàlǐ",
+   "ผมอยากไปที่นั่นครับ",
+   "phǒm yàak pai thîi-nân khráp"
+  ],
+  [
+   "Жаахан амарцгаая",
+   "Let's take a short break",
+   "我们休息一下吧",
+   "wǒmen xiūxi yíxià ba",
+   "พักกันหน่อยนะครับ",
+   "phák gan nòi ná khráp"
+  ]
+ ]
+}

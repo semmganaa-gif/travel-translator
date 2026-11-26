@@ -1,0 +1,486 @@
+{
+ "id": "shop",
+ "name": "Дэлгүүр, наймаа",
+ "items": [
+  [
+   "Энэ хэд вэ?",
+   "How much is this?",
+   "这个多少钱？",
+   "zhège duōshao qián?",
+   "อันนี้ราคาเท่าไหร่ครับ",
+   "an-níi raa-khaa thâo-rài khráp"
+  ],
+  [
+   "Нэгийг нь хэд вэ?",
+   "How much for one?",
+   "一个多少钱？",
+   "yí gè duōshao qián?",
+   "ชิ้นละเท่าไหร่ครับ",
+   "chín lá thâo-rài khráp"
+  ],
+  [
+   "Бүгдээрээ хэд вэ?",
+   "How much altogether?",
+   "一共多少钱？",
+   "yígòng duōshao qián?",
+   "ทั้งหมดเท่าไหร่ครับ",
+   "tháng-mòt thâo-rài khráp"
+  ],
+  [
+   "Үнийг нь бичиж өгөх үү?",
+   "Can you write down the price?",
+   "能把价格写下来吗？",
+   "néng bǎ jiàgé xiě xiàlái ma?",
+   "ช่วยเขียนราคาให้หน่อยได้ไหมครับ",
+   "chûai khǐan raa-khaa hâi nàwy dâai mǎi khráp"
+  ],
+  [
+   "Хямдрал байна уу?",
+   "Any discount?",
+   "有折扣吗？",
+   "yǒu zhékòu ma?",
+   "มีส่วนลดไหมครับ",
+   "mii sùan-lót mǎi khráp"
+  ],
+  [
+   "Бусад дэлгүүрт хямд байна",
+   "It's cheaper at other shops",
+   "别家更便宜",
+   "bié jiā gèng piányi",
+   "ร้านอื่นถูกกว่านะครับ",
+   "ráan ʉ̀ʉn thùuk kwàa ná khráp"
+  ],
+  [
+   "Үнэ тохирч болох уу?",
+   "Can I bargain?",
+   "可以讲价吗？",
+   "kěyǐ jiǎngjià ma?",
+   "ต่อราคาได้ไหมครับ",
+   "tàw raa-khaa dâai mǎi khráp"
+  ],
+  [
+   "Хамгийн сүүлийн үнэ хэд вэ?",
+   "What's your last price?",
+   "最低多少钱？",
+   "zuìdī duōshao qián?",
+   "ราคาสุดท้ายเท่าไหร่ครับ",
+   "raa-khaa sùt-tháai thâo-rài khráp"
+  ],
+  [
+   "Хоёрыг авбал хямдруулах уу?",
+   "Cheaper if I buy two?",
+   "买两个便宜点吗？",
+   "mǎi liǎng gè piányi diǎn ma?",
+   "ซื้อสองชิ้นลดได้ไหมครับ",
+   "sʉ́ʉ sǎwng chín lót dâai mǎi khráp"
+  ],
+  [
+   "Энэ үнээр болох уу?",
+   "Would you take this price?",
+   "这个价可以吗？",
+   "zhège jià kěyǐ ma?",
+   "ราคานี้ได้ไหมครับ",
+   "raa-khaa níi dâai mǎi khráp"
+  ],
+  [
+   "За, авъя",
+   "OK, I'll take it",
+   "好，我要了",
+   "hǎo, wǒ yào le",
+   "ตกลง เอาอันนี้ครับ",
+   "tòk-long ao an-níi khráp"
+  ],
+  [
+   "Үүнийг худалдаж авъя",
+   "I'll buy this",
+   "我买这个",
+   "wǒ mǎi zhège",
+   "ซื้ออันนี้ครับ",
+   "sʉ́ʉ an-níi khráp"
+  ],
+  [
+   "Хоёр ширхэгийг авъя",
+   "I'll take two",
+   "我要两个",
+   "wǒ yào liǎng gè",
+   "เอาสองอันครับ",
+   "ao sǎwng an khráp"
+  ],
+  [
+   "Бодож байгаад ирье",
+   "Let me think about it",
+   "我再考虑一下",
+   "wǒ zài kǎolǜ yíxià",
+   "ขอคิดดูก่อนนะครับ",
+   "khǎw khít duu kàwn ná khráp"
+  ],
+  [
+   "Дараа дахиад ирье",
+   "I'll come back later",
+   "我等会儿再来",
+   "wǒ děng huìr zài lái",
+   "เดี๋ยวกลับมาใหม่ครับ",
+   "dǐao klàp maa mài khráp"
+  ],
+  [
+   "Зүгээр үзэж байна",
+   "I'm just looking",
+   "我只是看看",
+   "wǒ zhǐshì kànkan",
+   "ดูเฉยๆ ครับ",
+   "duu chə̌əi-chə̌əi khráp"
+  ],
+  [
+   "Энэ юугаар хийсэн бэ?",
+   "What is this made of?",
+   "这是什么材料的？",
+   "zhè shì shénme cáiliào de?",
+   "อันนี้ทำจากอะไรครับ",
+   "an-níi tham jàak à-rai khráp"
+  ],
+  [
+   "Өөр өнгөтэй байна уу?",
+   "Do you have it in another colour?",
+   "这个有别的颜色吗？",
+   "zhège yǒu bié de yánsè ma?",
+   "อันนี้มีสีอื่นไหมครับ",
+   "an-níi mii sǐi ʉ̀ʉn mǎi khráp"
+  ],
+  [
+   "Хар өнгөтэй байна уу?",
+   "Do you have it in black?",
+   "有黑色的吗？",
+   "yǒu hēisè de ma?",
+   "มีสีดำไหมครับ",
+   "mii sǐi dam mǎi khráp"
+  ],
+  [
+   "Арай томыг байна уу?",
+   "Do you have a bigger size?",
+   "有大一号的吗？",
+   "yǒu dà yí hào de ma?",
+   "มีไซซ์ใหญ่กว่านี้ไหมครับ",
+   "mii sai yài kwàa níi mǎi khráp"
+  ],
+  [
+   "Арай жижгийг байна уу?",
+   "Do you have a smaller size?",
+   "有小一号的吗？",
+   "yǒu xiǎo yí hào de ma?",
+   "มีไซซ์เล็กกว่านี้ไหมครับ",
+   "mii sai lék kwàa níi mǎi khráp"
+  ],
+  [
+   "M размер байна уу?",
+   "Do you have size M?",
+   "有M号吗？",
+   "yǒu M hào ma?",
+   "มีไซซ์เอ็มไหมครับ",
+   "mii sai em mǎi khráp"
+  ],
+  [
+   "Өмсөж үзэж болох уу?",
+   "Can I try it on?",
+   "可以试穿吗？",
+   "kěyǐ shìchuān ma?",
+   "ลองได้ไหมครับ",
+   "lawng dâai mǎi khráp"
+  ],
+  [
+   "Хувцас өмсөж үзэх өрөө хаана байна?",
+   "Where's the fitting room?",
+   "试衣间在哪里？",
+   "shìyījiān zài nǎlǐ?",
+   "ห้องลองเสื้ออยู่ที่ไหนครับ",
+   "hâwng lawng sʉ̂a yùu thîi-nǎi khráp"
+  ],
+  [
+   "Яг таарч байна",
+   "It fits well",
+   "很合适",
+   "hěn héshì",
+   "พอดีครับ",
+   "phaw-dii khráp"
+  ],
+  [
+   "Хэтэрхий том байна",
+   "It's too big",
+   "太大了",
+   "tài dà le",
+   "ใหญ่ไปครับ",
+   "yài pai khráp"
+  ],
+  [
+   "Хэтэрхий жижиг байна",
+   "It's too small",
+   "太小了",
+   "tài xiǎo le",
+   "เล็กไปครับ",
+   "lék pai khráp"
+  ],
+  [
+   "Охиндоо авч байгаа юм",
+   "It's for my daughter",
+   "是给我女儿买的",
+   "shì gěi wǒ nǚ'ér mǎi de",
+   "ซื้อให้ลูกสาวครับ",
+   "sʉ́ʉ hâi lûuk-sǎao khráp"
+  ],
+  [
+   "Нэг багцад хэдэн ширхэг байдаг вэ?",
+   "How many are in a pack?",
+   "一包有几个？",
+   "yì bāo yǒu jǐ gè?",
+   "ห่อหนึ่งมีกี่ชิ้นครับ",
+   "hàw nʉ̀ng mii kìi chín khráp"
+  ],
+  [
+   "Энэ жинхэнэ юу?",
+   "Is this genuine?",
+   "这是正品吗？",
+   "zhè shì zhèngpǐn ma?",
+   "ของแท้ไหมครับ",
+   "khǎwng tháe mǎi khráp"
+  ],
+  [
+   "Энэ гар хийцийн үү?",
+   "Is this handmade?",
+   "这是手工做的吗？",
+   "zhè shì shǒugōng zuò de ma?",
+   "อันนี้ทำมือหรือเปล่าครับ",
+   "an-níi tham-mʉʉ rʉ̌ʉ-plàao khráp"
+  ],
+  [
+   "Тус тусад нь хийж өгнө үү",
+   "Please bag them separately",
+   "请分开装",
+   "qǐng fēnkāi zhuāng",
+   "ช่วยแยกถุงให้หน่อยครับ",
+   "chûai yâek thǔng hâi nàwy khráp"
+  ],
+  [
+   "Татвараа буцааж авч болох уу?",
+   "Can I get a VAT refund?",
+   "可以退税吗？",
+   "kěyǐ tuìshuì ma?",
+   "ขอคืนภาษีได้ไหมครับ",
+   "khǎw khʉʉn phaa-sǐi dâai mǎi khráp"
+  ],
+  [
+   "Татвар буцаалтын маягт өгнө үү",
+   "The tax refund form, please",
+   "请给我退税单",
+   "qǐng gěi wǒ tuìshuì dān",
+   "ขอแบบฟอร์มคืนภาษีครับ",
+   "khǎw bàep-fawm khʉʉn phaa-sǐi khráp"
+  ],
+  [
+   "Уут өгнө үү",
+   "A bag, please",
+   "请给我一个袋子",
+   "qǐng gěi wǒ yí gè dàizi",
+   "ขอถุงครับ",
+   "khǎw thǔng khráp"
+  ],
+  [
+   "Уут хэрэггүй",
+   "I don't need a bag",
+   "不要袋子",
+   "bú yào dàizi",
+   "ไม่เอาถุงครับ",
+   "mâi ao thǔng khráp"
+  ],
+  [
+   "Бэлэгний боодолд хийж өгөх үү?",
+   "Can you gift-wrap it?",
+   "可以包装成礼物吗？",
+   "kěyǐ bāozhuāng chéng lǐwù ma?",
+   "ช่วยห่อของขวัญได้ไหมครับ",
+   "chûai hàw khǎwng-khwǎn dâai mǎi khráp"
+  ],
+  [
+   "Миний төлбөрийн кодыг уншуулна уу",
+   "Please scan my payment code",
+   "你扫我吧",
+   "nǐ sǎo wǒ ba",
+   "สแกนคิวอาร์ของผมได้เลยครับ",
+   "sà-kaen khiu-aa khǎwng phǒm dâai ləəi khráp"
+  ],
+  [
+   "Виза карт авдаг уу?",
+   "Do you take Visa?",
+   "可以刷Visa卡吗？",
+   "kěyǐ shuā Visa kǎ ma?",
+   "รับบัตรวีซ่าไหมครับ",
+   "ráp bàt wii-sâa mǎi khráp"
+  ],
+  [
+   "Картаар төлөхөд доод хэмжээ бий юу?",
+   "Is there a minimum for card payment?",
+   "刷卡有最低消费吗？",
+   "shuākǎ yǒu zuìdī xiāofèi ma?",
+   "ใช้บัตรมีขั้นต่ำไหมครับ",
+   "chái bàt mii khân-tàm mǎi khráp"
+  ],
+  [
+   "Хариулт буруу байх шиг байна",
+   "I think the change is wrong",
+   "好像找错钱了",
+   "hǎoxiàng zhǎo cuò qián le",
+   "เงินทอนไม่ถูกครับ",
+   "ngən-thawn mâi thùuk khráp"
+  ],
+  [
+   "Үүнийг сольж болох уу?",
+   "Can I exchange this?",
+   "可以换吗？",
+   "kěyǐ huàn ma?",
+   "เปลี่ยนได้ไหมครับ",
+   "plìan dâai mǎi khráp"
+  ],
+  [
+   "Үүнийг буцааж болох уу?",
+   "Can I return this?",
+   "可以退货吗？",
+   "kěyǐ tuìhuò ma?",
+   "คืนของได้ไหมครับ",
+   "khʉʉn khǎwng dâai mǎi khráp"
+  ],
+  [
+   "Энэ эвдэрхий байна",
+   "This one is broken",
+   "这个坏了",
+   "zhège huài le",
+   "อันนี้เสียครับ",
+   "an-níi sǐa khráp"
+  ],
+  [
+   "Шинийг нь өгнө үү",
+   "A new one, please",
+   "给我一个新的",
+   "gěi wǒ yí gè xīn de",
+   "ขออันใหม่ครับ",
+   "khǎw an mài khráp"
+  ],
+  [
+   "Зах хаана байна?",
+   "Where is the market?",
+   "市场在哪里？",
+   "shìchǎng zài nǎlǐ?",
+   "ตลาดอยู่ที่ไหนครับ",
+   "tà-làat yùu thîi-nǎi khráp"
+  ],
+  [
+   "Шөнийн зах хэдэн цагт эхэлдэг вэ?",
+   "What time does the night market start?",
+   "夜市几点开始？",
+   "yèshì jǐ diǎn kāishǐ?",
+   "ตลาดกลางคืนเปิดกี่โมงครับ",
+   "tà-làat klaang-khʉʉn pə̀ət kìi moong khráp"
+  ],
+  [
+   "Энд юу авах нь зүйтэй вэ?",
+   "What's good to buy here?",
+   "这里有什么值得买的？",
+   "zhèlǐ yǒu shénme zhídé mǎi de?",
+   "ที่นี่มีอะไรน่าซื้อบ้างครับ",
+   "thîi-nîi mii à-rai nâa sʉ́ʉ bâang khráp"
+  ],
+  [
+   "Бэлэг дурсгалын зүйл хаанаас авах вэ?",
+   "Where can I buy souvenirs?",
+   "哪里可以买纪念品？",
+   "nǎlǐ kěyǐ mǎi jìniànpǐn?",
+   "ซื้อของที่ระลึกได้ที่ไหนครับ",
+   "sʉ́ʉ khǎwng-thîi-rá-lʉ́k dâai thîi-nǎi khráp"
+  ],
+  [
+   "Хамгийн ойрын 7-Eleven хаана байна?",
+   "Where's the nearest 7-Eleven?",
+   "最近的便利店在哪里？",
+   "zuìjìn de biànlìdiàn zài nǎlǐ?",
+   "เซเว่นที่ใกล้ที่สุดอยู่ที่ไหนครับ",
+   "see-wên thîi klâi thîi-sùt yùu thîi-nǎi khráp"
+  ],
+  [
+   "Халааж өгнө үү",
+   "Heat it up, please",
+   "请帮我加热",
+   "qǐng bāng wǒ jiārè",
+   "อุ่นด้วยครับ",
+   "ùn dûai khráp"
+  ],
+  [
+   "Watsons хаана байна?",
+   "Where is Watsons?",
+   "屈臣氏在哪里？",
+   "Qūchénshì zài nǎlǐ?",
+   "วัตสันอยู่ที่ไหนครับ",
+   "wát-sǎn yùu thîi-nǎi khráp"
+  ],
+  [
+   "Туршиж үзэж болох уу?",
+   "Can I try the tester?",
+   "可以试用吗？",
+   "kěyǐ shìyòng ma?",
+   "ลองเทสเตอร์ได้ไหมครับ",
+   "lawng thét-sə̂ə dâai mǎi khráp"
+  ],
+  [
+   "Барын тос байна уу?",
+   "Do you have Tiger Balm?",
+   "有虎标万金油吗？",
+   "yǒu Hǔbiāo wànjīnyóu ma?",
+   "มียาหม่องตราเสือไหมครับ",
+   "mii yaa-màwng traa sʉ̌a mǎi khráp"
+  ],
+  [
+   "Чийгшүүлэх тос байна уу?",
+   "Do you have moisturizer?",
+   "有保湿霜吗？",
+   "yǒu bǎoshīshuāng ma?",
+   "มีครีมบำรุงผิวไหมครับ",
+   "mii khriim bam-rung phǐu mǎi khráp"
+  ],
+  [
+   "Уруулын тос байна уу?",
+   "Do you have lip balm?",
+   "有润唇膏吗？",
+   "yǒu rùnchúngāo ma?",
+   "มีลิปมันไหมครับ",
+   "mii líp-man mǎi khráp"
+  ],
+  [
+   "Шүдний оо байна уу?",
+   "Do you have toothpaste?",
+   "有牙膏吗？",
+   "yǒu yágāo ma?",
+   "มียาสีฟันไหมครับ",
+   "mii yaa-sǐi-fan mǎi khráp"
+  ],
+  [
+   "Энэ хаана байдаг вэ?",
+   "Where can I find this?",
+   "这个在哪里？",
+   "zhège zài nǎlǐ?",
+   "อันนี้อยู่ตรงไหนครับ",
+   "an-níi yùu trong-nǎi khráp"
+  ],
+  [
+   "Маргааш ажиллах уу?",
+   "Are you open tomorrow?",
+   "明天开门吗？",
+   "míngtiān kāimén ma?",
+   "พรุ่งนี้เปิดไหมครับ",
+   "phrûng-níi pə̀ət mǎi khráp"
+  ],
+  [
+   "Өнөөдөр ажиллах уу?",
+   "Are you open today?",
+   "今天开门吗？",
+   "jīntiān kāimén ma?",
+   "วันนี้เปิดไหมครับ",
+   "wan-níi pə̀ət mǎi khráp"
+  ]
+ ]
+}

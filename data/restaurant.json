@@ -1,0 +1,486 @@
+{
+ "id": "restaurant",
+ "name": "Ресторан",
+ "items": [
+  [
+   "Гурван хүний ширээ байна уу?",
+   "Do you have a table for three?",
+   "有三个人的位子吗？",
+   "yǒu sān gè rén de wèizi ma?",
+   "มีโต๊ะสำหรับสามคนไหมครับ",
+   "mii tó sǎm-ràp sǎam khon mǎi khráp"
+  ],
+  [
+   "Тамхи татдаггүй хэсэг байна уу?",
+   "Is there a non-smoking area?",
+   "有无烟区吗？",
+   "yǒu wúyānqū ma?",
+   "มีโซนปลอดบุหรี่ไหมครับ",
+   "mii soon plàwt bù-rìi mǎi khráp"
+  ],
+  [
+   "Хаана ч сууж болно",
+   "Sit anywhere you like",
+   "随便坐",
+   "suíbiàn zuò",
+   "นั่งตรงไหนก็ได้ครับ",
+   "nâng trong-nǎi kâw dâai khráp"
+  ],
+  [
+   "Хүлээх дараалалд бичүүлье",
+   "Please put us on the waiting list",
+   "请帮我们排个号",
+   "qǐng bāng wǒmen pái gè hào",
+   "ช่วยลงชื่อรอคิวให้หน่อยครับ",
+   "chûai long chʉ̂ʉ raw khiu hâi nàwy khráp"
+  ],
+  [
+   "Цэс өгнө үү",
+   "The menu, please",
+   "请给我菜单",
+   "qǐng gěi wǒ càidān",
+   "ขอเมนูหน่อยครับ",
+   "khǎw mee-nuu nàwy khráp"
+  ],
+  [
+   "Англи хэлээр цэс байна уу?",
+   "Do you have an English menu?",
+   "有英文菜单吗？",
+   "yǒu Yīngwén càidān ma?",
+   "มีเมนูภาษาอังกฤษไหมครับ",
+   "mii mee-nuu phaa-sǎa ang-krìt mǎi khráp"
+  ],
+  [
+   "Зурагтай цэс байна уу?",
+   "Do you have a menu with pictures?",
+   "有带图片的菜单吗？",
+   "yǒu dài túpiàn de càidān ma?",
+   "มีเมนูที่มีรูปไหมครับ",
+   "mii mee-nuu thîi mii rûup mǎi khráp"
+  ],
+  [
+   "Бид захиалга өгье",
+   "We'd like to order",
+   "我们要点菜",
+   "wǒmen yào diǎncài",
+   "ขอสั่งอาหารครับ",
+   "khǎw sàng aa-hǎan khráp"
+  ],
+  [
+   "Түр бодоод захиалъя",
+   "We need a few more minutes",
+   "我们再看一下",
+   "wǒmen zài kàn yíxià",
+   "ขอดูก่อนนะครับ",
+   "khǎw duu kàwn ná khráp"
+  ],
+  [
+   "Үүнийг авъя",
+   "I'll have this",
+   "我要这个",
+   "wǒ yào zhège",
+   "เอาอันนี้ครับ",
+   "ao an-níi khráp"
+  ],
+  [
+   "Үүнээс хоёрыг авъя",
+   "Two of this, please",
+   "这个要两份",
+   "zhège yào liǎng fèn",
+   "เอาอันนี้สองที่ครับ",
+   "ao an-níi sǎwng thîi khráp"
+  ],
+  [
+   "Үүнд будаа дагалдах уу?",
+   "Does this come with rice?",
+   "这个配米饭吗？",
+   "zhège pèi mǐfàn ma?",
+   "อันนี้มีข้าวด้วยไหมครับ",
+   "an-níi mii khâao dûai mǎi khráp"
+  ],
+  [
+   "Хамгийн их захиалдаг хоол аль нь вэ?",
+   "What's your most popular dish?",
+   "你们的招牌菜是什么？",
+   "nǐmen de zhāopáicài shì shénme?",
+   "เมนูขายดีคืออะไรครับ",
+   "mee-nuu khǎai-dii khʉʉ à-rai khráp"
+  ],
+  [
+   "Хоолны хэмжээ том уу?",
+   "Are the portions big?",
+   "份量大吗？",
+   "fènliàng dà ma?",
+   "จานใหญ่ไหมครับ",
+   "jaan yài mǎi khráp"
+  ],
+  [
+   "Энэ хэдэн хүнд хүрэлцэх вэ?",
+   "How many people does this serve?",
+   "这个够几个人吃？",
+   "zhège gòu jǐ gè rén chī?",
+   "อันนี้พอกินกี่คนครับ",
+   "an-níi phaw kin kìi khon khráp"
+  ],
+  [
+   "Хүүхдэд тохирох хоол байна уу?",
+   "Do you have food for kids?",
+   "有适合小孩吃的菜吗？",
+   "yǒu shìhé xiǎohái chī de cài ma?",
+   "มีอาหารสำหรับเด็กไหมครับ",
+   "mii aa-hǎan sǎm-ràp dèk mǎi khráp"
+  ],
+  [
+   "Тэр ширээнийхтэй адилхныг авъя",
+   "I'll have the same as that table",
+   "我要和那桌一样的",
+   "wǒ yào hé nà zhuō yíyàng de",
+   "ขอเหมือนโต๊ะนั้นครับ",
+   "khǎw mʉ̌an tó nán khráp"
+  ],
+  [
+   "Авч явна",
+   "To go, please",
+   "打包带走",
+   "dǎbāo dàizǒu",
+   "เอากลับบ้านครับ",
+   "ao klàp bâan khráp"
+  ],
+  [
+   "Энд идэнэ",
+   "For here, please",
+   "在这儿吃",
+   "zài zhèr chī",
+   "ทานที่นี่ครับ",
+   "thaan thîi-nîi khráp"
+  ],
+  [
+   "Үүнийг баглаж өгнө үү",
+   "Please wrap this up for me",
+   "剩下的帮我打包",
+   "shèngxià de bāng wǒ dǎbāo",
+   "ช่วยห่ออันนี้ให้หน่อยครับ",
+   "chûai hàw an-níi hâi nàwy khráp"
+  ],
+  [
+   "Тооцоогоо өгнө үү",
+   "The bill, please",
+   "买单",
+   "mǎidān",
+   "เช็คบิลครับ",
+   "chék bin khráp"
+  ],
+  [
+   "Тус тусдаа төлье",
+   "Separate bills, please",
+   "我们分开付",
+   "wǒmen fēnkāi fù",
+   "แยกบิลครับ",
+   "yâek bin khráp"
+  ],
+  [
+   "Нэг тооцоогоор төлье",
+   "One bill, please",
+   "一起付",
+   "yìqǐ fù",
+   "รวมบิลเดียวครับ",
+   "ruam bin diao khráp"
+  ],
+  [
+   "Энд төлөх үү, касс дээр үү?",
+   "Do I pay here or at the counter?",
+   "在这儿付还是去前台付？",
+   "zài zhèr fù háishì qù qiántái fù?",
+   "จ่ายที่โต๊ะหรือที่เคาน์เตอร์ครับ",
+   "jàai thîi tó rʉ̌ʉ thîi khao-tə̂ə khráp"
+  ],
+  [
+   "QR уншуулж төлж болох уу?",
+   "Can I pay by scanning a QR code?",
+   "可以扫码付款吗？",
+   "kěyǐ sǎomǎ fùkuǎn ma?",
+   "สแกนจ่ายได้ไหมครับ",
+   "sà-kaen jàai dâai mǎi khráp"
+  ],
+  [
+   "Урьдчилж төлөх үү?",
+   "Do I pay first?",
+   "要先付钱吗？",
+   "yào xiān fù qián ma?",
+   "ต้องจ่ายก่อนไหมครับ",
+   "tâwng jàai kàwn mǎi khráp"
+  ],
+  [
+   "Хүүхдэд бага хэмжээгээр хийж болох уу?",
+   "Can you make a small portion for a child?",
+   "能给孩子做个小份吗？",
+   "néng gěi háizi zuò gè xiǎo fèn ma?",
+   "ทำจานเล็กสำหรับเด็กได้ไหมครับ",
+   "tham jaan lék sǎm-ràp dèk dâai mǎi khráp"
+  ],
+  [
+   "Энэ танд, цайны мөнгө",
+   "This tip is for you",
+   "这是给你的小费",
+   "zhè shì gěi nǐ de xiǎofèi",
+   "นี่ทิปสำหรับคุณครับ",
+   "nîi thíp sǎm-ràp khun khráp"
+  ],
+  [
+   "Тооцооны задаргааг харж болох уу?",
+   "Can I see the itemized bill?",
+   "能给我看一下明细吗？",
+   "néng gěi wǒ kàn yíxià míngxì ma?",
+   "ขอดูรายการในบิลหน่อยครับ",
+   "khǎw duu raai-kaan nai bin nàwy khráp"
+  ],
+  [
+   "Тооцоо буруу юм шиг байна",
+   "I think the bill is wrong",
+   "账单好像不对",
+   "zhàngdān hǎoxiàng bú duì",
+   "บิลน่าจะผิดครับ",
+   "bin nâa-jà phìt khráp"
+  ],
+  [
+   "Би үүнийг захиалаагүй",
+   "I didn't order this",
+   "我没点这个",
+   "wǒ méi diǎn zhège",
+   "ผมไม่ได้สั่งอันนี้ครับ",
+   "phǒm mâi dâai sàng an-níi khráp"
+  ],
+  [
+   "Энэ манай хоол биш",
+   "This isn't our dish",
+   "这不是我们的菜",
+   "zhè bú shì wǒmen de cài",
+   "อันนี้ไม่ใช่ของเราครับ",
+   "an-níi mâi châi khǎwng rao khráp"
+  ],
+  [
+   "Манай хоол хэр удах вэ?",
+   "How much longer for our food?",
+   "我们的菜还要多久？",
+   "wǒmen de cài hái yào duōjiǔ?",
+   "อาหารของเราอีกนานไหมครับ",
+   "aa-hǎan khǎwng rao ìik naan mǎi khráp"
+  ],
+  [
+   "Манай хоол ирээгүй байна",
+   "Our food hasn't come yet",
+   "我们的菜还没上",
+   "wǒmen de cài hái méi shàng",
+   "อาหารของเรายังไม่มาครับ",
+   "aa-hǎan khǎwng rao yang mâi maa khráp"
+  ],
+  [
+   "Жаахан түргэлж болох уу?",
+   "Could you hurry a little?",
+   "能快一点吗？",
+   "néng kuài yìdiǎn ma?",
+   "ช่วยเร็วหน่อยได้ไหมครับ",
+   "chûai reo nàwy dâai mǎi khráp"
+  ],
+  [
+   "Нэг аяга будаа нэмж өгнө үү",
+   "One more bowl of rice, please",
+   "再来一碗米饭",
+   "zài lái yì wǎn mǐfàn",
+   "ขอข้าวสวยเพิ่มอีกจานครับ",
+   "khǎw khâao-sǔai phə̂əm ìik jaan khráp"
+  ],
+  [
+   "Савх өгнө үү",
+   "Chopsticks, please",
+   "请给我筷子",
+   "qǐng gěi wǒ kuàizi",
+   "ขอตะเกียบครับ",
+   "khǎw tà-kìap khráp"
+  ],
+  [
+   "Халбага, сэрээ өгнө үү",
+   "A spoon and fork, please",
+   "请给我勺子和叉子",
+   "qǐng gěi wǒ sháozi hé chāzi",
+   "ขอช้อนส้อมครับ",
+   "khǎw cháwn-sâwm khráp"
+  ],
+  [
+   "Салфетка өгнө үү",
+   "Napkins, please",
+   "请给我餐巾纸",
+   "qǐng gěi wǒ cānjīnzhǐ",
+   "ขอทิชชู่ครับ",
+   "khǎw thít-chûu khráp"
+  ],
+  [
+   "Нэг таваг нэмж өгнө үү",
+   "An extra plate, please",
+   "再给我一个盘子",
+   "zài gěi wǒ yí gè pánzi",
+   "ขอจานเพิ่มอีกใบครับ",
+   "khǎw jaan phə̂əm ìik bai khráp"
+  ],
+  [
+   "Жижиг аяга өгнө үү",
+   "A small bowl, please",
+   "请给我一个小碗",
+   "qǐng gěi wǒ yí gè xiǎo wǎn",
+   "ขอถ้วยเล็กหนึ่งใบครับ",
+   "khǎw thûai lék nʉ̀ng bai khráp"
+  ],
+  [
+   "Ширээг арчиж өгөх үү?",
+   "Could you wipe the table?",
+   "能擦一下桌子吗？",
+   "néng cā yíxià zhuōzi ma?",
+   "ช่วยเช็ดโต๊ะหน่อยได้ไหมครับ",
+   "chûai chét tó nàwy dâai mǎi khráp"
+  ],
+  [
+   "Ширээ захиалж болох уу?",
+   "Can I book a table?",
+   "可以订位吗？",
+   "kěyǐ dìngwèi ma?",
+   "จองโต๊ะได้ไหมครับ",
+   "jawng tó dâai mǎi khráp"
+  ],
+  [
+   "Өнөө орой 7 цагт, гурван хүн",
+   "Tonight at 7, three people",
+   "今晚七点，三个人",
+   "jīnwǎn qī diǎn, sān gè rén",
+   "คืนนี้หนึ่งทุ่ม สามคนครับ",
+   "khʉʉn-níi nʉ̀ng thûm sǎam khon khráp"
+  ],
+  [
+   "Би ширээ захиалсан",
+   "I've booked a table",
+   "我有预订",
+   "wǒ yǒu yùdìng",
+   "ผมจองโต๊ะไว้ครับ",
+   "phǒm jawng tó wái khráp"
+  ],
+  [
+   "Цонхны дэргэд сууж болох уу?",
+   "Can we sit by the window?",
+   "可以坐窗边吗？",
+   "kěyǐ zuò chuāngbiān ma?",
+   "นั่งริมหน้าต่างได้ไหมครับ",
+   "nâng rim nâa-tàang dâai mǎi khráp"
+  ],
+  [
+   "Гадаа сууж болох уу?",
+   "Can we sit outside?",
+   "可以坐外面吗？",
+   "kěyǐ zuò wàimiàn ma?",
+   "นั่งข้างนอกได้ไหมครับ",
+   "nâng khâang-nâwk dâai mǎi khráp"
+  ],
+  [
+   "Дотор агааржуулагчтай юу?",
+   "Is there air-con inside?",
+   "里面有空调吗？",
+   "lǐmiàn yǒu kōngtiáo ma?",
+   "ข้างในมีแอร์ไหมครับ",
+   "khâang-nai mii ae mǎi khráp"
+  ],
+  [
+   "Энэ ширээ сул уу?",
+   "Is this table free?",
+   "这张桌子有人吗？",
+   "zhè zhāng zhuōzi yǒu rén ma?",
+   "โต๊ะนี้ว่างไหมครับ",
+   "tó níi wâang mǎi khráp"
+  ],
+  [
+   "Энд сууж болох уу?",
+   "Can we sit here?",
+   "可以坐这儿吗？",
+   "kěyǐ zuò zhèr ma?",
+   "นั่งตรงนี้ได้ไหมครับ",
+   "nâng trong-níi dâai mǎi khráp"
+  ],
+  [
+   "Одоо ажиллаж байгаа юу?",
+   "Are you still open?",
+   "还营业吗？",
+   "hái yíngyè ma?",
+   "ยังเปิดอยู่ไหมครับ",
+   "yang pə̀ət yùu mǎi khráp"
+  ],
+  [
+   "Сүүлийн захиалга хэдэн цаг хүртэл вэ?",
+   "What time is last order?",
+   "最后点单是几点？",
+   "zuìhòu diǎndān shì jǐ diǎn?",
+   "สั่งอาหารได้ถึงกี่โมงครับ",
+   "sàng aa-hǎan dâai thʉ̌ng kìi moong khráp"
+  ],
+  [
+   "Одоохондоо ингээд болоо",
+   "That's all for now",
+   "先点这些",
+   "xiān diǎn zhèxiē",
+   "แค่นี้ก่อนครับ",
+   "khâe-níi kàwn khráp"
+  ],
+  [
+   "Хоолыг зэрэг гаргаж өгнө үү",
+   "Please bring the dishes together",
+   "菜一起上吧",
+   "cài yìqǐ shàng ba",
+   "ช่วยเสิร์ฟพร้อมกันครับ",
+   "chûai sə̀əp phráwm-kan khráp"
+  ],
+  [
+   "Ус үнэгүй юү?",
+   "Is the water free?",
+   "水是免费的吗？",
+   "shuǐ shì miǎnfèi de ma?",
+   "น้ำเปล่าฟรีไหมครับ",
+   "náam-plàao frii mǎi khráp"
+  ],
+  [
+   "Уучлаарай, үйлчлэгч ээ!",
+   "Excuse me, waiter!",
+   "服务员！",
+   "fúwùyuán!",
+   "น้องครับ",
+   "náwng khráp"
+  ],
+  [
+   "Үүнийг хоёр тавагт хувааж өгөх үү?",
+   "Could you split this into two plates?",
+   "能分成两盘吗？",
+   "néng fēn chéng liǎng pán ma?",
+   "ช่วยแบ่งเป็นสองจานได้ไหมครับ",
+   "chûai bàeng pen sǎwng jaan dâai mǎi khráp"
+  ],
+  [
+   "Үүнийг халааж өгөх үү?",
+   "Could you heat this up?",
+   "能热一下吗？",
+   "néng rè yíxià ma?",
+   "ช่วยอุ่นให้หน่อยได้ไหมครับ",
+   "chûai ùn hâi nàwy dâai mǎi khráp"
+  ],
+  [
+   "Энэ хоолыг цуцалъя",
+   "Please cancel this dish",
+   "这个菜不要了",
+   "zhège cài bú yào le",
+   "ยกเลิกอันนี้ครับ",
+   "yók-lə̂ək an-níi khráp"
+  ],
+  [
+   "Баярлалаа, бүх зүйл сайхан байлаа",
+   "Thank you, everything was great",
+   "谢谢，都很好",
+   "xièxie, dōu hěn hǎo",
+   "ขอบคุณมากครับ ทุกอย่างดีมาก",
+   "khàwp-khun mâak khráp thúk-yàang dii mâak"
+  ]
+ ]
+}

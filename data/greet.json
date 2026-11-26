@@ -1,0 +1,406 @@
+{
+ "id": "greet",
+ "name": "Мэндчилгээ, эелдэг үг",
+ "items": [
+  [
+   "Сайн байна уу",
+   "Hello",
+   "你好",
+   "nǐ hǎo",
+   "สวัสดีครับ",
+   "sà-wàt-dii khráp"
+  ],
+  [
+   "Өглөөний мэнд",
+   "Good morning",
+   "早上好",
+   "zǎoshang hǎo",
+   "อรุณสวัสดิ์ครับ",
+   "à-run sà-wàt khráp"
+  ],
+  [
+   "Баяртай",
+   "Goodbye",
+   "再见",
+   "zàijiàn",
+   "ลาก่อนครับ",
+   "laa-gàwn khráp"
+  ],
+  [
+   "Баярлалаа",
+   "Thank you",
+   "谢谢",
+   "xièxie",
+   "ขอบคุณครับ",
+   "khàwp-khun khráp"
+  ],
+  [
+   "Маш их баярлалаа",
+   "Thank you very much",
+   "非常感谢",
+   "fēicháng gǎnxiè",
+   "ขอบคุณมากครับ",
+   "khàwp-khun mâak khráp"
+  ],
+  [
+   "Зүгээр ээ",
+   "You're welcome",
+   "不客气",
+   "bú kèqi",
+   "ยินดีครับ",
+   "yin-dii khráp"
+  ],
+  [
+   "Асуудалгүй",
+   "No problem",
+   "没问题",
+   "méi wèntí",
+   "ไม่มีปัญหาครับ",
+   "mâi mii pan-hǎa khráp"
+  ],
+  [
+   "Уучлаарай",
+   "Sorry",
+   "对不起",
+   "duìbuqǐ",
+   "ขอโทษครับ",
+   "khǎw-thôot khráp"
+  ],
+  [
+   "Өршөөгөөрэй",
+   "Excuse me",
+   "不好意思",
+   "bù hǎoyìsi",
+   "ขอโทษนะครับ",
+   "khǎw-thôot ná khráp"
+  ],
+  [
+   "Тийм",
+   "Yes",
+   "是的",
+   "shì de",
+   "ใช่ครับ",
+   "châi khráp"
+  ],
+  [
+   "Үгүй",
+   "No",
+   "不是",
+   "bú shì",
+   "ไม่ใช่ครับ",
+   "mâi châi khráp"
+  ],
+  [
+   "За",
+   "Okay",
+   "好的",
+   "hǎo de",
+   "โอเคครับ",
+   "oo-khee khráp"
+  ],
+  [
+   "Болно",
+   "Sure, that's fine",
+   "可以",
+   "kěyǐ",
+   "ได้ครับ",
+   "dâai khráp"
+  ],
+  [
+   "Болохгүй",
+   "That's not possible",
+   "不行",
+   "bù xíng",
+   "ไม่ได้ครับ",
+   "mâi dâai khráp"
+  ],
+  [
+   "Үгүй ээ, баярлалаа",
+   "No, thank you",
+   "不用了，谢谢",
+   "bú yòng le, xièxie",
+   "ไม่เอาครับ ขอบคุณครับ",
+   "mâi ao khráp khàwp-khun khráp"
+  ],
+  [
+   "Би ойлгохгүй байна",
+   "I don't understand",
+   "我听不懂",
+   "wǒ tīng bù dǒng",
+   "ผมไม่เข้าใจครับ",
+   "phǒm mâi khâo-jai khráp"
+  ],
+  [
+   "Ойлголоо",
+   "I understand",
+   "我明白了",
+   "wǒ míngbai le",
+   "เข้าใจแล้วครับ",
+   "khâo-jai láew khráp"
+  ],
+  [
+   "Удаан ярина уу",
+   "Please speak slowly",
+   "请说慢一点",
+   "qǐng shuō màn yìdiǎn",
+   "พูดช้าๆ หน่อยครับ",
+   "phûut cháa cháa nòi khráp"
+  ],
+  [
+   "Дахин хэлнэ үү",
+   "Please say it again",
+   "请再说一遍",
+   "qǐng zài shuō yí biàn",
+   "ช่วยพูดอีกครั้งครับ",
+   "chûai phûut ìik khráng khráp"
+  ],
+  [
+   "Бичээд өгнө үү",
+   "Please write it down",
+   "请写下来",
+   "qǐng xiě xiàlái",
+   "ช่วยเขียนให้หน่อยครับ",
+   "chûai khǐan hâi nòi khráp"
+  ],
+  [
+   "Энд бичнэ үү",
+   "Please type it here",
+   "请在这里打字",
+   "qǐng zài zhèlǐ dǎzì",
+   "ช่วยพิมพ์ตรงนี้หน่อยครับ",
+   "chûai phim trong-níi nòi khráp"
+  ],
+  [
+   "Утсан дээрээ харуулж болох уу?",
+   "Can you show me on your phone?",
+   "能在手机上给我看一下吗？",
+   "néng zài shǒujī shàng gěi wǒ kàn yíxià ma?",
+   "ขอดูในมือถือได้ไหมครับ",
+   "khǎw duu nai mʉʉ-thʉ̌ʉ dâai mǎi khráp"
+  ],
+  [
+   "Надад харуулна уу",
+   "Please show me",
+   "给我看一下",
+   "gěi wǒ kàn yíxià",
+   "ขอดูหน่อยครับ",
+   "khǎw duu nòi khráp"
+  ],
+  [
+   "Англиар ярьдаг уу?",
+   "Do you speak English?",
+   "你会说英语吗？",
+   "nǐ huì shuō Yīngyǔ ma?",
+   "พูดภาษาอังกฤษได้ไหมครับ",
+   "phûut phaa-sǎa ang-grìt dâai mǎi khráp"
+  ],
+  [
+   "Англиар хэлж өгнө үү",
+   "Please say it in English",
+   "请用英语说",
+   "qǐng yòng Yīngyǔ shuō",
+   "ช่วยพูดเป็นภาษาอังกฤษหน่อยครับ",
+   "chûai phûut pen phaa-sǎa ang-grìt nòi khráp"
+  ],
+  [
+   "Би танай хэлийг мэдэхгүй",
+   "I don't speak your language",
+   "我不会说中文",
+   "wǒ bú huì shuō Zhōngwén",
+   "ผมพูดภาษาไทยไม่ได้ครับ",
+   "phǒm phûut phaa-sǎa thai mâi dâai khráp"
+  ],
+  [
+   "Би орчуулгын апп ашиглая",
+   "Let me use a translation app",
+   "我用一下翻译软件",
+   "wǒ yòng yíxià fānyì ruǎnjiàn",
+   "ผมขอใช้แอปแปลภาษานะครับ",
+   "phǒm khǎw chái ɛ̀p plɛɛ phaa-sǎa ná khráp"
+  ],
+  [
+   "Тусалж чадах уу?",
+   "Can you help me?",
+   "你能帮我吗？",
+   "nǐ néng bāng wǒ ma?",
+   "ช่วยผมหน่อยได้ไหมครับ",
+   "chûai phǒm nòi dâai mǎi khráp"
+  ],
+  [
+   "Нэг юм асууж болох уу?",
+   "Can I ask you something?",
+   "我可以问一下吗？",
+   "wǒ kěyǐ wèn yíxià ma?",
+   "ขอถามหน่อยได้ไหมครับ",
+   "khǎw thǎam nòi dâai mǎi khráp"
+  ],
+  [
+   "Түр хүлээнэ үү",
+   "Just a moment, please",
+   "请稍等",
+   "qǐng shāo děng",
+   "รอสักครู่นะครับ",
+   "raw sàk-khrûu ná khráp"
+  ],
+  [
+   "Хүлээгээрэй!",
+   "Wait!",
+   "等一下！",
+   "děng yíxià!",
+   "เดี๋ยวก่อนครับ",
+   "dǐao gàwn khráp"
+  ],
+  [
+   "Би мэдэхгүй",
+   "I don't know",
+   "我不知道",
+   "wǒ bù zhīdào",
+   "ผมไม่รู้ครับ",
+   "phǒm mâi rúu khráp"
+  ],
+  [
+   "Мэдээж",
+   "Of course",
+   "当然",
+   "dāngrán",
+   "แน่นอนครับ",
+   "nɛ̂ɛ-nawn khráp"
+  ],
+  [
+   "Маш сайн",
+   "Great",
+   "太好了",
+   "tài hǎo le",
+   "ดีมากครับ",
+   "dii mâak khráp"
+  ],
+  [
+   "Юу гэж хэлсэн бэ?",
+   "Sorry, what did you say?",
+   "不好意思，你说什么？",
+   "bù hǎoyìsi, nǐ shuō shénme?",
+   "ขอโทษครับ ว่าอะไรนะครับ",
+   "khǎw-thôot khráp wâa à-rai ná khráp"
+  ],
+  [
+   "Хүлээлгэсэнд уучлаарай",
+   "Sorry to keep you waiting",
+   "不好意思，让你久等了",
+   "bù hǎoyìsi, ràng nǐ jiǔ děng le",
+   "ขอโทษที่ให้รอนะครับ",
+   "khǎw-thôot thîi hâi raw ná khráp"
+  ],
+  [
+   "Энэ юу гэсэн үг вэ?",
+   "What does this mean?",
+   "这是什么意思？",
+   "zhè shì shénme yìsi?",
+   "อันนี้แปลว่าอะไรครับ",
+   "an-níi plɛɛ wâa à-rai khráp"
+  ],
+  [
+   "Бие сайн уу?",
+   "How are you?",
+   "你好吗？",
+   "nǐ hǎo ma?",
+   "สบายดีไหมครับ",
+   "sà-baai dii mǎi khráp"
+  ],
+  [
+   "Сайн, баярлалаа",
+   "I'm good, thanks",
+   "很好，谢谢",
+   "hěn hǎo, xièxie",
+   "สบายดีครับ ขอบคุณครับ",
+   "sà-baai dii khráp khàwp-khun khráp"
+  ],
+  [
+   "Уучлаарай, би буруу ойлгосон",
+   "Sorry, my mistake",
+   "不好意思，我搞错了",
+   "bù hǎoyìsi, wǒ gǎo cuò le",
+   "ขอโทษครับ ผมผิดเองครับ",
+   "khǎw-thôot khráp phǒm phìt eeng khráp"
+  ],
+  [
+   "Сайхан өдрийг өнгөрүүлээрэй",
+   "Have a nice day",
+   "祝你今天愉快",
+   "zhù nǐ jīntiān yúkuài",
+   "ขอให้มีความสุขนะครับ",
+   "khǎw hâi mii khwaam-sùk ná khráp"
+  ],
+  [
+   "Та их эелдэг хүн юм",
+   "You're very kind",
+   "你人真好",
+   "nǐ rén zhēn hǎo",
+   "ใจดีมากครับ",
+   "jai-dii mâak khráp"
+  ],
+  [
+   "Тусалсанд баярлалаа",
+   "Thanks for your help",
+   "谢谢你的帮助",
+   "xièxie nǐ de bāngzhù",
+   "ขอบคุณที่ช่วยครับ",
+   "khàwp-khun thîi chûai khráp"
+  ],
+  [
+   "Санаа зоволтгүй",
+   "Don't worry",
+   "别担心",
+   "bié dānxīn",
+   "ไม่ต้องห่วงครับ",
+   "mâi tâwng hùang khráp"
+  ],
+  [
+   "Зүгээр дээ, хамаагүй",
+   "Never mind",
+   "没关系",
+   "méi guānxi",
+   "ไม่เป็นไรครับ",
+   "mâi pen rai khráp"
+  ],
+  [
+   "Хэрэггүй",
+   "I don't need it",
+   "我不需要",
+   "wǒ bù xūyào",
+   "ไม่ต้องครับ",
+   "mâi tâwng khráp"
+  ],
+  [
+   "Энэ зөв үү?",
+   "Is this right?",
+   "这样对吗？",
+   "zhèyàng duì ma?",
+   "แบบนี้ถูกไหมครับ",
+   "bɛ̀ɛp níi thùuk mǎi khráp"
+  ],
+  [
+   "Тийм, зөв",
+   "That's right",
+   "对",
+   "duì",
+   "ถูกต้องครับ",
+   "thùuk-tâwng khráp"
+  ],
+  [
+   "Буруу байна",
+   "That's wrong",
+   "不对",
+   "bú duì",
+   "ไม่ถูกครับ",
+   "mâi thùuk khráp"
+  ],
+  [
+   "Саад болсонд уучлаарай",
+   "Sorry to bother you",
+   "不好意思，打扰了",
+   "bù hǎoyìsi, dǎrǎo le",
+   "ขอโทษที่รบกวนครับ",
+   "khǎw-thôot thîi róp-guan khráp"
+  ]
+ ]
+}

@@ -1,0 +1,406 @@
+{
+ "id": "transit",
+ "name": "Метро, галт тэрэг, автобус",
+ "items": [
+  [
+   "Нэг тасалбар өгнө үү",
+   "One ticket, please",
+   "一张票",
+   "yì zhāng piào",
+   "ขอตั๋วหนึ่งใบครับ",
+   "khǎw tǔa nʉ̀ng bai khráp"
+  ],
+  [
+   "Хоёр том хүн, нэг хүүхэд",
+   "Two adults and one child",
+   "两个大人，一个小孩",
+   "liǎng gè dàrén, yí gè xiǎohái",
+   "ผู้ใหญ่สองคน เด็กหนึ่งคนครับ",
+   "phûu-yài sǎwng khon dèk nʉ̀ng khon khráp"
+  ],
+  [
+   "Тасалбар хэд вэ?",
+   "How much is a ticket?",
+   "票多少钱？",
+   "piào duōshao qián?",
+   "ตั๋วราคาเท่าไหร่ครับ",
+   "tǔa raa-khaa thâo-rài khráp"
+  ],
+  [
+   "Тийшээ аль шугамаар явах вэ?",
+   "Which line goes there?",
+   "去那里坐几号线？",
+   "qù nàlǐ zuò jǐ hào xiàn?",
+   "ไปที่นั่นต้องนั่งสายไหนครับ",
+   "pai thîi-nân tâwng nâng sǎai nǎi khráp"
+  ],
+  [
+   "Аль тавцан вэ?",
+   "Which platform?",
+   "在几号站台？",
+   "zài jǐ hào zhàntái?",
+   "ขึ้นชานชาลาไหนครับ",
+   "khʉ̂n chaan-chaa-laa nǎi khráp"
+  ],
+  [
+   "Аль гарцаар гарах вэ?",
+   "Which exit should I take?",
+   "从几号口出？",
+   "cóng jǐ hào kǒu chū?",
+   "ออกทางออกไหนครับ",
+   "àwk thaang-àwk nǎi khráp"
+  ],
+  [
+   "Хаана шилжиж суух вэ?",
+   "Where do I transfer?",
+   "在哪里换乘？",
+   "zài nǎlǐ huànchéng?",
+   "ต้องเปลี่ยนสายที่ไหนครับ",
+   "tâwng plìan sǎai thîi-nǎi khráp"
+  ],
+  [
+   "Шилжиж суух шаардлагатай юу?",
+   "Do I need to change trains?",
+   "需要换乘吗？",
+   "xūyào huànchéng ma?",
+   "ต้องเปลี่ยนรถไหมครับ",
+   "tâwng plìan rót mǎi khráp"
+  ],
+  [
+   "Энэ шугам нисэх буудал руу явах уу?",
+   "Does this line go to the airport?",
+   "这条线到机场吗？",
+   "zhè tiáo xiàn dào jīchǎng ma?",
+   "สายนี้ไปสนามบินไหมครับ",
+   "sǎai níi pai sà-nǎam-bin mǎi khráp"
+  ],
+  [
+   "Энэ автобус хотын төв рүү явах уу?",
+   "Does this bus go to the city center?",
+   "这辆公交车去市中心吗？",
+   "zhè liàng gōngjiāochē qù shì zhōngxīn ma?",
+   "รถเมล์คันนี้ไปในเมืองไหมครับ",
+   "rót-mee khan níi pai nai mʉang mǎi khráp"
+  ],
+  [
+   "Хэдэн буудал үлдсэн бэ?",
+   "How many more stops?",
+   "还有几站？",
+   "hái yǒu jǐ zhàn?",
+   "อีกกี่สถานีครับ",
+   "ìik kìi sà-thǎa-nii khráp"
+  ],
+  [
+   "Буух үед хэлээрэй",
+   "Please tell me when to get off",
+   "到了请告诉我",
+   "dào le qǐng gàosu wǒ",
+   "ถึงแล้วช่วยบอกผมด้วยครับ",
+   "thʉ̌ng lɛ́ɛo chûai bàwk phǒm dûai khráp"
+  ],
+  [
+   "Эндээс суух нь зөв үү?",
+   "Is this the right platform?",
+   "是在这里坐吗？",
+   "shì zài zhèlǐ zuò ma?",
+   "ขึ้นตรงนี้ใช่ไหมครับ",
+   "khʉ̂n trong-níi châi mǎi khráp"
+  ],
+  [
+   "Нэг өдрийн тасалбар байгаа юу?",
+   "Do you have a day pass?",
+   "有一日票吗？",
+   "yǒu yírì piào ma?",
+   "มีตั๋วรายวันไหมครับ",
+   "mii tǔa raai-wan mǎi khráp"
+  ],
+  [
+   "Картаа цэнэглэмээр байна",
+   "I'd like to top up my card",
+   "我要充值",
+   "wǒ yào chōngzhí",
+   "ผมจะเติมเงินในบัตรครับ",
+   "phǒm jà təəm ngən nai bàt khráp"
+  ],
+  [
+   "Тасалбарын машин хаана байна?",
+   "Where is the ticket machine?",
+   "售票机在哪里？",
+   "shòupiàojī zài nǎlǐ?",
+   "ตู้ขายตั๋วอยู่ที่ไหนครับ",
+   "tûu khǎai tǔa yùu thîi-nǎi khráp"
+  ],
+  [
+   "Тасалбар хаана зардаг вэ?",
+   "Where is the ticket office?",
+   "售票处在哪里？",
+   "shòupiàochù zài nǎlǐ?",
+   "ที่ขายตั๋วอยู่ที่ไหนครับ",
+   "thîi khǎai tǔa yùu thîi-nǎi khráp"
+  ],
+  [
+   "Энэ машин эвдэрсэн байна",
+   "This machine isn't working",
+   "这台机器坏了",
+   "zhè tái jīqì huài le",
+   "เครื่องนี้เสียครับ",
+   "khrʉ̂ang níi sǐa khráp"
+  ],
+  [
+   "Миний карт ажиллахгүй байна",
+   "My card doesn't work",
+   "我的卡刷不了",
+   "wǒ de kǎ shuā bù liǎo",
+   "บัตรผมใช้ไม่ได้ครับ",
+   "bàt phǒm chái mâi dâai khráp"
+  ],
+  [
+   "Утсаар төлж болох уу?",
+   "Can I pay with my phone?",
+   "可以用手机付吗？",
+   "kěyǐ yòng shǒujī fù ma?",
+   "จ่ายด้วยมือถือได้ไหมครับ",
+   "jàai dûai mʉʉ-thʉ̌ʉ dâai mǎi khráp"
+  ],
+  [
+   "Дараагийн галт тэрэг хэдэн цагт ирэх вэ?",
+   "When is the next train?",
+   "下一班车几点？",
+   "xià yì bān chē jǐ diǎn?",
+   "รถไฟขบวนต่อไปมากี่โมงครับ",
+   "rót-fai khà-buan tàw pai maa kìi moong khráp"
+  ],
+  [
+   "Сүүлийн галт тэрэг хэдэн цагт вэ?",
+   "What time is the last train?",
+   "末班车几点？",
+   "mòbānchē jǐ diǎn?",
+   "รถไฟเที่ยวสุดท้ายกี่โมงครับ",
+   "rót-fai thîao sùt-tháai kìi moong khráp"
+  ],
+  [
+   "Галт тэрэг хоцорч байна уу?",
+   "Is the train delayed?",
+   "车晚点了吗？",
+   "chē wǎndiǎn le ma?",
+   "รถไฟล่าช้าไหมครับ",
+   "rót-fai lâa-cháa mǎi khráp"
+  ],
+  [
+   "Тасалбар захиалмаар байна",
+   "I'd like to book a ticket",
+   "我要订票",
+   "wǒ yào dìng piào",
+   "ผมอยากจองตั๋วครับ",
+   "phǒm yàak jawng tǔa khráp"
+  ],
+  [
+   "Бид хамт сууж болох уу?",
+   "Can we sit together?",
+   "我们可以坐在一起吗？",
+   "wǒmen kěyǐ zuò zài yìqǐ ma?",
+   "ขอที่นั่งติดกันได้ไหมครับ",
+   "khǎw thîi-nâng tìt kan dâai mǎi khráp"
+  ],
+  [
+   "Цонхны дэргэдэх суудал өгнө үү",
+   "A window seat, please",
+   "我要靠窗的座位",
+   "wǒ yào kào chuāng de zuòwèi",
+   "ขอที่นั่งริมหน้าต่างครับ",
+   "khǎw thîi-nâng rim nâa-tàang khráp"
+  ],
+  [
+   "Энд хүн суусан уу?",
+   "Is this seat taken?",
+   "这里有人坐吗？",
+   "zhèlǐ yǒu rén zuò ma?",
+   "ที่นี่มีคนนั่งไหมครับ",
+   "thîi-nîi mii khon nâng mǎi khráp"
+  ],
+  [
+   "Энэ миний суудал",
+   "This is my seat",
+   "这是我的座位",
+   "zhè shì wǒ de zuòwèi",
+   "นี่ที่นั่งของผมครับ",
+   "nîi thîi-nâng khǎwng phǒm khráp"
+  ],
+  [
+   "Автобусны төв буудал хаана байна?",
+   "Where is the bus station?",
+   "汽车站在哪里？",
+   "qìchēzhàn zài nǎlǐ?",
+   "สถานีขนส่งอยู่ที่ไหนครับ",
+   "sà-thǎa-nii khǒn-sòng yùu thîi-nǎi khráp"
+  ],
+  [
+   "Автобусны зогсоол хаана байна?",
+   "Where is the bus stop?",
+   "公交车站在哪里？",
+   "gōngjiāo chēzhàn zài nǎlǐ?",
+   "ป้ายรถเมล์อยู่ที่ไหนครับ",
+   "pâai rót-mee yùu thîi-nǎi khráp"
+  ],
+  [
+   "Галт тэрэгний буудал хаана байна?",
+   "Where is the train station?",
+   "火车站在哪里？",
+   "huǒchēzhàn zài nǎlǐ?",
+   "สถานีรถไฟอยู่ที่ไหนครับ",
+   "sà-thǎa-nii rót-fai yùu thîi-nǎi khráp"
+  ],
+  [
+   "Арал руу явах завь хаанаас суух вэ?",
+   "Where is the boat to the island?",
+   "去岛上的船在哪里坐？",
+   "qù dǎo shàng de chuán zài nǎlǐ zuò?",
+   "เรือไปเกาะขึ้นที่ไหนครับ",
+   "rʉa pai kàw khʉ̂n thîi-nǎi khráp"
+  ],
+  [
+   "Ачаа хадгалах газар хаана байна?",
+   "Where is the left luggage?",
+   "行李寄存在哪里？",
+   "xíngli jìcún zài nǎlǐ?",
+   "ที่ฝากกระเป๋าอยู่ที่ไหนครับ",
+   "thîi fàak krà-pǎo yùu thîi-nǎi khráp"
+  ],
+  [
+   "Буцах сүүлийн завь хэдэн цагт вэ?",
+   "What time is the last boat back?",
+   "最后一班回来的船是几点？",
+   "zuìhòu yì bān huílai de chuán shì jǐ diǎn?",
+   "เรือกลับเที่ยวสุดท้ายกี่โมงครับ",
+   "rʉa klàp thîao sùt-tháai kìi moong khráp"
+  ],
+  [
+   "Хоёр талын тасалбар өгнө үү",
+   "A return ticket, please",
+   "我要往返票",
+   "wǒ yào wǎngfǎn piào",
+   "ขอตั๋วไปกลับครับ",
+   "khǎw tǔa pai-klàp khráp"
+  ],
+  [
+   "Нэг талын тасалбар өгнө үү",
+   "A one-way ticket, please",
+   "我要单程票",
+   "wǒ yào dānchéng piào",
+   "ขอตั๋วเที่ยวเดียวครับ",
+   "khǎw tǔa thîao diao khráp"
+  ],
+  [
+   "Хүүхэд тасалбар авах ёстой юу?",
+   "Do children need a ticket?",
+   "小孩要买票吗？",
+   "xiǎohái yào mǎi piào ma?",
+   "เด็กต้องซื้อตั๋วไหมครับ",
+   "dèk tâwng sʉ́ʉ tǔa mǎi khráp"
+  ],
+  [
+   "Би аль буудал дээр буух ёстой вэ?",
+   "Which station do I get off at?",
+   "我应该在哪站下车？",
+   "wǒ yīnggāi zài nǎ zhàn xià chē?",
+   "ผมต้องลงสถานีไหนครับ",
+   "phǒm tâwng long sà-thǎa-nii nǎi khráp"
+  ],
+  [
+   "Би энд бууна",
+   "I'm getting off here",
+   "我要在这里下车",
+   "wǒ yào zài zhèlǐ xià chē",
+   "ผมจะลงตรงนี้ครับ",
+   "phǒm jà long trong-níi khráp"
+  ],
+  [
+   "Уучлаарай, зам тавьж өгөөч",
+   "Excuse me, coming through",
+   "不好意思，借过一下",
+   "bù hǎoyìsi, jièguò yíxià",
+   "ขอทางหน่อยครับ",
+   "khǎw thaang nàwy khráp"
+  ],
+  [
+   "Автобус дээр төлөх үү?",
+   "Do I pay on the bus?",
+   "上车买票吗？",
+   "shàng chē mǎi piào ma?",
+   "จ่ายเงินบนรถไหมครับ",
+   "jàai ngən bon rót mǎi khráp"
+  ],
+  [
+   "Эндээс BTS-ээс MRT рүү шилжих боломжтой юу?",
+   "Can I change from BTS to MRT here?",
+   "这里可以从BTS换乘MRT吗？",
+   "zhèlǐ kěyǐ cóng BTS huànchéng MRT ma?",
+   "ที่นี่เปลี่ยนจากบีทีเอสไปเอ็มอาร์ทีได้ไหมครับ",
+   "thîi-nîi plìan jàak bii-thii-ee-es pai em-aa-thii dâai mǎi khráp"
+  ],
+  [
+   "Шинэ тасалбар авах хэрэгтэй юу?",
+   "Do I need a new ticket?",
+   "需要重新买票吗？",
+   "xūyào chóngxīn mǎi piào ma?",
+   "ต้องซื้อตั๋วใหม่ไหมครับ",
+   "tâwng sʉ́ʉ tǔa mài mǎi khráp"
+  ],
+  [
+   "Лифт хаана байна?",
+   "Where is the elevator?",
+   "电梯在哪里？",
+   "diàntī zài nǎlǐ?",
+   "ลิฟต์อยู่ที่ไหนครับ",
+   "líp yùu thîi-nǎi khráp"
+  ],
+  [
+   "Автобус хэдэн минут тутам ирдэг вэ?",
+   "How often does the bus come?",
+   "公交车多久一班？",
+   "gōngjiāochē duō jiǔ yì bān?",
+   "รถเมล์มาทุกกี่นาทีครับ",
+   "rót-mee maa thúk kìi naa-thii khráp"
+  ],
+  [
+   "Завины зогсоол хаана байна?",
+   "Where is the pier?",
+   "码头在哪里？",
+   "mǎtóu zài nǎlǐ?",
+   "ท่าเรืออยู่ที่ไหนครับ",
+   "thâa-rʉa yùu thîi-nǎi khráp"
+  ],
+  [
+   "Нисэх буудлын автобус энд зогсдог уу?",
+   "Does the airport bus stop here?",
+   "机场大巴在这里停吗？",
+   "jīchǎng dàbā zài zhèlǐ tíng ma?",
+   "รถบัสสนามบินจอดที่นี่ไหมครับ",
+   "rót-bát sà-nǎam-bin jàwt thîi-nîi mǎi khráp"
+  ],
+  [
+   "Би галт тэрэгнээсээ хоцорчихлоо",
+   "I missed my train",
+   "我错过了火车",
+   "wǒ cuòguò le huǒchē",
+   "ผมตกรถไฟครับ",
+   "phǒm tòk rót-fai khráp"
+  ],
+  [
+   "Тасалбараа сольж болох уу?",
+   "Can I change my ticket?",
+   "可以改签吗？",
+   "kěyǐ gǎiqiān ma?",
+   "เปลี่ยนตั๋วได้ไหมครับ",
+   "plìan tǔa dâai mǎi khráp"
+  ],
+  [
+   "Метроны газрын зураг байна уу?",
+   "Do you have a metro map?",
+   "有地铁线路图吗？",
+   "yǒu dìtiě xiànlùtú ma?",
+   "มีแผนที่รถไฟฟ้าไหมครับ",
+   "mii phɛ̌ɛn-thîi rót-fai-fáa mǎi khráp"
+  ]
+ ]
+}

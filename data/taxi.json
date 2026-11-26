@@ -1,0 +1,406 @@
+{
+ "id": "taxi",
+ "name": "Такси, Grab, Didi",
+ "items": [
+  [
+   "Энэ хаяг руу хүргэж өгнө үү",
+   "Please take me to this address",
+   "请去这个地址",
+   "qǐng qù zhège dìzhǐ",
+   "ไปตามที่อยู่นี้ครับ",
+   "pai taam thîi-yùu níi khráp"
+  ],
+  [
+   "Энэ зочид буудал руу явъя",
+   "To this hotel, please",
+   "去这家酒店",
+   "qù zhè jiā jiǔdiàn",
+   "ไปโรงแรมนี้ครับ",
+   "pai roong-rɛɛm níi khráp"
+  ],
+  [
+   "Нисэх онгоцны буудал руу явъя",
+   "To the airport, please",
+   "去机场",
+   "qù jīchǎng",
+   "ไปสนามบินครับ",
+   "pai sà-nǎam-bin khráp"
+  ],
+  [
+   "Нисэх буудал хүртэл хэд вэ?",
+   "How much to the airport?",
+   "到机场多少钱？",
+   "dào jīchǎng duōshao qián?",
+   "ไปสนามบินเท่าไหร่ครับ",
+   "pai sà-nǎam-bin thâo-rài khráp"
+  ],
+  [
+   "Энд очиход хэд вэ?",
+   "How much to go here?",
+   "去这里多少钱？",
+   "qù zhèlǐ duōshao qián?",
+   "ไปที่นี่เท่าไหร่ครับ",
+   "pai thîi-nîi thâo-rài khráp"
+  ],
+  [
+   "Хэтэрхий үнэтэй байна",
+   "Too expensive",
+   "太贵了",
+   "tài guì le",
+   "แพงไปครับ",
+   "phɛɛng pai khráp"
+  ],
+  [
+   "Жаахан хямдруулж болох уу?",
+   "Can you make it a bit cheaper?",
+   "能便宜一点吗？",
+   "néng piányi yìdiǎn ma?",
+   "ลดหน่อยได้ไหมครับ",
+   "lót nàwy dâai mǎi khráp"
+  ],
+  [
+   "Тоолуураар явна уу",
+   "Please use the meter",
+   "请打表",
+   "qǐng dǎbiǎo",
+   "เปิดมิเตอร์ด้วยครับ",
+   "pə̀ət mí-tə̂ə dûai khráp"
+  ],
+  [
+   "Энд зогсоорой",
+   "Stop here, please",
+   "请在这里停车",
+   "qǐng zài zhèlǐ tíngchē",
+   "จอดตรงนี้ครับ",
+   "jàwt trong-níi khráp"
+  ],
+  [
+   "Намайг энд хүлээж байгаарай",
+   "Please wait for me here",
+   "请在这里等我",
+   "qǐng zài zhèlǐ děng wǒ",
+   "รอผมตรงนี้หน่อยนะครับ",
+   "raw phǒm trong-níi nàwy ná khráp"
+  ],
+  [
+   "Зүүн тийш эргээрэй",
+   "Turn left",
+   "左转",
+   "zuǒ zhuǎn",
+   "เลี้ยวซ้ายครับ",
+   "líao sáai khráp"
+  ],
+  [
+   "Баруун тийш эргээрэй",
+   "Turn right",
+   "右转",
+   "yòu zhuǎn",
+   "เลี้ยวขวาครับ",
+   "líao khwǎa khráp"
+  ],
+  [
+   "Чигээрээ яваарай",
+   "Go straight",
+   "直走",
+   "zhí zǒu",
+   "ตรงไปครับ",
+   "trong pai khráp"
+  ],
+  [
+   "Эргэж буцаарай",
+   "Make a U-turn, please",
+   "掉头",
+   "diàotóu",
+   "กลับรถครับ",
+   "klàp rót khráp"
+  ],
+  [
+   "Арай удаан яваарай",
+   "Please drive slower",
+   "请开慢一点",
+   "qǐng kāi màn yìdiǎn",
+   "ขับช้าๆ หน่อยครับ",
+   "khàp cháa-cháa nàwy khráp"
+  ],
+  [
+   "Арай хурдан яваарай",
+   "A bit faster, please",
+   "请开快一点",
+   "qǐng kāi kuài yìdiǎn",
+   "ขับเร็วหน่อยครับ",
+   "khàp reo nàwy khráp"
+  ],
+  [
+   "Арын тээшийг онгойлгоно уу",
+   "Please open the trunk",
+   "请开一下后备箱",
+   "qǐng kāi yíxià hòubèixiāng",
+   "เปิดท้ายรถหน่อยครับ",
+   "pə̀ət tháai rót nàwy khráp"
+  ],
+  [
+   "Ачаа өргөлцөж өгөх үү?",
+   "Can you help with the luggage?",
+   "能帮我拿一下行李吗？",
+   "néng bāng wǒ ná yíxià xíngli ma?",
+   "ช่วยยกกระเป๋าหน่อยได้ไหมครับ",
+   "chûai yók krà-pǎo nàwy dâai mǎi khráp"
+  ],
+  [
+   "Бид гурван хүн, хоёр чемодантай",
+   "We are three people with two suitcases",
+   "我们三个人，两个箱子",
+   "wǒmen sān gè rén, liǎng gè xiāngzi",
+   "เรามีสามคน กระเป๋าสองใบครับ",
+   "rao mii sǎam khon krà-pǎo sǎwng bai khráp"
+  ],
+  [
+   "Би апп-аар машин дуудсан",
+   "I booked a car on the app",
+   "我在App上叫了车",
+   "wǒ zài App shàng jiào le chē",
+   "ผมเรียกรถผ่านแอปไว้ครับ",
+   "phǒm rîak rót phàan ɛ́p wái khráp"
+  ],
+  [
+   "Энэ миний дуудсан машин мөн үү?",
+   "Is this the car I booked?",
+   "这是我叫的车吗？",
+   "zhè shì wǒ jiào de chē ma?",
+   "ใช่รถที่ผมเรียกไว้ไหมครับ",
+   "châi rót thîi phǒm rîak wái mǎi khráp"
+  ],
+  [
+   "Та одоо хаана байна?",
+   "Where are you now?",
+   "你现在在哪里？",
+   "nǐ xiànzài zài nǎlǐ?",
+   "ตอนนี้อยู่ที่ไหนครับ",
+   "tawn-níi yùu thîi-nǎi khráp"
+  ],
+  [
+   "Би үүдэнд хүлээж байна",
+   "I'm waiting at the entrance",
+   "我在门口等你",
+   "wǒ zài ménkǒu děng nǐ",
+   "ผมรออยู่หน้าประตูครับ",
+   "phǒm raw yùu nâa prà-tuu khráp"
+  ],
+  [
+   "Таны машины дугаар хэд вэ?",
+   "What's your plate number?",
+   "你的车牌号是多少？",
+   "nǐ de chēpái hào shì duōshao?",
+   "ทะเบียนรถเลขอะไรครับ",
+   "thá-biian rót lêek à-rai khráp"
+  ],
+  [
+   "Таны машин аль нь вэ?",
+   "Which car is yours?",
+   "哪辆是你的车？",
+   "nǎ liàng shì nǐ de chē?",
+   "รถคันไหนครับ",
+   "rót khan nǎi khráp"
+  ],
+  [
+   "Над руу залгаарай",
+   "Please call me",
+   "请给我打电话",
+   "qǐng gěi wǒ dǎ diànhuà",
+   "โทรหาผมหน่อยครับ",
+   "thoo hǎa phǒm nàwy khráp"
+  ],
+  [
+   "Тук-тук хэд вэ?",
+   "How much for the tuk-tuk?",
+   "嘟嘟车多少钱？",
+   "dūdū chē duōshao qián?",
+   "ตุ๊กตุ๊กเท่าไหร่ครับ",
+   "túk-túk thâo-rài khráp"
+  ],
+  [
+   "Энэ үнэ бүгдийнх үү?",
+   "Is that the price for all of us?",
+   "这是我们所有人的价钱吗？",
+   "zhè shì wǒmen suǒyǒu rén de jiàqián ma?",
+   "ราคานี้รวมทุกคนไหมครับ",
+   "raa-khaa níi ruam thúk khon mǎi khráp"
+  ],
+  [
+   "Дэлгүүрт битгий оруулаарай",
+   "No shopping stops, please",
+   "不要去购物店",
+   "bú yào qù gòuwù diàn",
+   "ไม่ต้องแวะร้านค้านะครับ",
+   "mâi tâwng wɛ́ ráan-kháa ná khráp"
+  ],
+  [
+   "Баримт өгнө үү",
+   "A receipt, please",
+   "请给我发票",
+   "qǐng gěi wǒ fāpiào",
+   "ขอใบเสร็จด้วยครับ",
+   "khǎw bai-sèt dûai khráp"
+  ],
+  [
+   "Хүүхдийн суудал байгаа юу?",
+   "Is there a child seat?",
+   "有儿童座椅吗？",
+   "yǒu értóng zuòyǐ ma?",
+   "มีคาร์ซีทเด็กไหมครับ",
+   "mii khaa-síit dèk mǎi khráp"
+  ],
+  [
+   "Бэлнээр төлж болох уу?",
+   "Can I pay in cash?",
+   "可以付现金吗？",
+   "kěyǐ fù xiànjīn ma?",
+   "จ่ายเงินสดได้ไหมครับ",
+   "jàai ngən-sòt dâai mǎi khráp"
+  ],
+  [
+   "Замын төлбөрийг би төлнө",
+   "I'll pay the toll",
+   "过路费我来付",
+   "guòlùfèi wǒ lái fù",
+   "ผมจ่ายค่าทางด่วนเองครับ",
+   "phǒm jàai khâa thaang-dùan eeng khráp"
+  ],
+  [
+   "Энэ газрын зургийн дагуу яваарай",
+   "Please follow this map",
+   "请按导航走",
+   "qǐng àn dǎoháng zǒu",
+   "ไปตามแผนที่นี้ครับ",
+   "pai taam phɛ̌ɛn-thîi níi khráp"
+  ],
+  [
+   "Би арван минутын дараа буцаж ирнэ",
+   "I'll be back in ten minutes",
+   "我十分钟后回来",
+   "wǒ shí fēnzhōng hòu huílai",
+   "ผมจะกลับมาในสิบนาทีครับ",
+   "phǒm jà klàp maa nai sìp naa-thii khráp"
+  ],
+  [
+   "Замын түгжрэл байна уу?",
+   "Is there traffic?",
+   "堵车吗？",
+   "dǔchē ma?",
+   "รถติดไหมครับ",
+   "rót tìt mǎi khráp"
+  ],
+  [
+   "Агааржуулагчаа асаагаач",
+   "Please turn on the air conditioning",
+   "请开一下空调",
+   "qǐng kāi yíxià kōngtiáo",
+   "เปิดแอร์หน่อยครับ",
+   "pə̀ət ɛɛ nàwy khráp"
+  ],
+  [
+   "Охин маань машинд дотор муухайрч байна",
+   "My daughter is carsick",
+   "我女儿晕车",
+   "wǒ nǚ'ér yùnchē",
+   "ลูกสาวผมเมารถครับ",
+   "lûuk-sǎao phǒm mao rót khráp"
+  ],
+  [
+   "Та энэ газрыг мэдэх үү?",
+   "Do you know this place?",
+   "你知道这个地方吗？",
+   "nǐ zhīdào zhège dìfang ma?",
+   "รู้จักที่นี่ไหมครับ",
+   "rúu-jàk thîi-nîi mǎi khráp"
+  ],
+  [
+   "Хаяг нь энэ",
+   "Here is the address",
+   "这是地址",
+   "zhè shì dìzhǐ",
+   "นี่คือที่อยู่ครับ",
+   "nîi khʉʉ thîi-yùu khráp"
+  ],
+  [
+   "Хүрч ирсэн үү?",
+   "Are we there yet?",
+   "到了吗？",
+   "dào le ma?",
+   "ถึงแล้วหรือยังครับ",
+   "thʉ̌ng lɛ́ɛo rʉ̌ʉ yang khráp"
+  ],
+  [
+   "Гол хаалган дээр буулгаарай",
+   "Drop us at the main entrance",
+   "在正门停",
+   "zài zhèngmén tíng",
+   "จอดที่ทางเข้าหลักครับ",
+   "jàwt thîi thaang-khâo làk khráp"
+  ],
+  [
+   "Хурдны замаар явж болох уу?",
+   "Can you take the expressway?",
+   "可以走高速吗？",
+   "kěyǐ zǒu gāosù ma?",
+   "ขึ้นทางด่วนได้ไหมครับ",
+   "khʉ̂n thaang-dùan dâai mǎi khráp"
+  ],
+  [
+   "Надад такси дуудаж өгөөч",
+   "Please call a taxi for me",
+   "请帮我叫一辆出租车",
+   "qǐng bāng wǒ jiào yí liàng chūzūchē",
+   "ช่วยเรียกแท็กซี่ให้หน่อยครับ",
+   "chûai rîak thɛ́k-sîi hâi nàwy khráp"
+  ],
+  [
+   "Такси хаанаас барих вэ?",
+   "Where can I get a taxi?",
+   "在哪里打车？",
+   "zài nǎlǐ dǎchē?",
+   "เรียกแท็กซี่ได้ที่ไหนครับ",
+   "rîak thɛ́k-sîi dâai thîi-nǎi khráp"
+  ],
+  [
+   "Үнэ нь апп дээрхээс өөр байна",
+   "The price is different from the app",
+   "价格和App上的不一样",
+   "jiàgé hé App shàng de bù yíyàng",
+   "ราคาไม่ตรงกับในแอปครับ",
+   "raa-khaa mâi trong kàp nai ɛ́p khráp"
+  ],
+  [
+   "Би машинд юмаа мартчихсан",
+   "I left something in the car",
+   "我有东西落在车上了",
+   "wǒ yǒu dōngxi là zài chē shàng le",
+   "ผมลืมของไว้ในรถครับ",
+   "phǒm lʉʉm khǎwng wái nai rót khráp"
+  ],
+  [
+   "Орой зургаан цагт ирж аваарай",
+   "Pick us up at 6 p.m.",
+   "晚上六点来接我们",
+   "wǎnshang liù diǎn lái jiē wǒmen",
+   "มารับตอนหกโมงเย็นครับ",
+   "maa ráp tawn hòk moong yen khráp"
+  ],
+  [
+   "Очоод буцах нь хэд вэ?",
+   "How much for a round trip?",
+   "来回多少钱？",
+   "láihuí duōshao qián?",
+   "ไปกลับเท่าไหร่ครับ",
+   "pai-klàp thâo-rài khráp"
+  ],
+  [
+   "Бүтэн өдөр хөлслөхөд хэд вэ?",
+   "How much for the whole day?",
+   "包车一天多少钱？",
+   "bāochē yì tiān duōshao qián?",
+   "เหมาทั้งวันเท่าไหร่ครับ",
+   "mǎo tháng wan thâo-rài khráp"
+  ]
+ ]
+}
