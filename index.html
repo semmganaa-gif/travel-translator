@@ -176,6 +176,11 @@ textarea{width:100%;min-height:120px;font:16px/1.5 Onest,"Noto Sans SC","Noto Sa
     </div>
     <p class="note">Тай хэлэнд эрэгтэй, эмэгтэй хүн өгүүлбэрээ өөрөөр төгсгөдөг. Хэллэг болон орчуулга аль аль нь үүнийг дагана.</p>
 
+    <h3>Дуу хоолой</h3>
+    <div id="voiceList" class="note"></div>
+    <div class="acts"><button class="btn" id="testVoice">Турших</button></div>
+    <p class="note">✗ гарсан хэлийг чанга уншуулахын тулд: утасны Тохиргоо → «Текстийг яриа болгох» (Text-to-speech) → «Google Ярианы үйлчилгээ»-г сонгоод → ⚙ → «Дуу хоолойн өгөгдөл суулгах» хэсгээс тэр хэлийг татаж авна.</p>
+
     <h3>Claude API түлхүүр</h3>
     <p class="note" id="keyInfo">Чөлөөт орчуулга, «Яриа» горим ажиллахад хэрэгтэй. Түлхүүр зөвхөн энэ утсан дээр хадгалагдана. console.anthropic.com сайтаас авна (Claude-ийн сарын захиалгаас тусдаа төлбөртэй, нэг өгүүлбэр ойролцоогоор 1 төгрөгөөс бага).</p>
     <input type="password" id="key" autocomplete="off" spellcheck="false" placeholder="sk-ant-…">
@@ -253,32 +258,52 @@ const SPK='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-wid
 const EYE='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 15h10M7 11h6"/></svg>';
 
 /* ---------- speech out ---------- */
-function speak(text,lg){
-  const code=L[lg]?L[lg].v:'mn-MN';
-  const ss=window.speechSynthesis;
-  const vs=ss&&ss.getVoices?ss.getVoices():[];
-  const voice=vs.find(v=>v.lang&&v.lang.replace('_','-').toLowerCase().startsWith(code.slice(0,2).toLowerCase()));
-  if(ss&&voice){try{ss.cancel();const u=new SpeechSynthesisUtterance(text);u.lang=code;u.voice=voice;u.rate=.85;ss.speak(u);return}catch(e){}}
-  if(tts){tts.speak(text,{language:code}).catch(()=>{});return}
-  if(ss){try{ss.cancel();const u=new SpeechSynthesisUtterance(text);u.lang=code;u.rate=.85;ss.speak(u);return}catch(e){}}
-  flash('Энэ төхөөрөмж дээр дуу хоолой олдсонгүй. «Харуулах» товчоор дэлгэцээ үзүүлээрэй.');
+let voices=[];
+const loadVoices=()=>{try{voices=speechSynthesis.getVoices()||[]}catch(e){}};
+if(window.speechSynthesis){loadVoices();try{speechSynthesis.addEventListener('voiceschanged',loadVoices)}catch(e){}}
+const vcode=lg=>L[lg]?L[lg].v:'mn-MN';
+function findVoice(lg){
+  if(!voices.length)loadVoices();
+  const p=vcode(lg).slice(0,2).toLowerCase();
+  const m=voices.filter(v=>v.lang&&v.lang.replace('_','-').toLowerCase().startsWith(p));
+  return m.find(v=>v.lang.replace('_','-').toLowerCase()===vcode(lg).toLowerCase())||m[0]||null;
 }
-if(window.speechSynthesis)try{speechSynthesis.getVoices();speechSynthesis.onvoiceschanged=()=>{}}catch(e){}
+const VN={zh:'Хятад',th:'Тай',en:'Англи',ru:'Орос',mn:'Монгол'};
+const NOVOICE=lg=>`${VN[lg]||''} хэлний дуу хоолой утсанд суугаагүй байна. Утасны Тохиргоо → «Текстийг яриа болгох» (Text-to-speech) → Google хөдөлгүүр сонгоод ${VN[lg]||''} хэлийг татаж авна уу. Түр зуур «Харуулах» товчоор дэлгэцээ үзүүлээрэй.`;
+function speak(text,lg,quiet){
+  const ss=window.speechSynthesis,code=vcode(lg),voice=findVoice(lg);
+  if(tts&&!voice){tts.speak(text,{language:code}).catch(()=>{});return}
+  if(!ss){if(!quiet)flash('Энэ төхөөрөмж чанга унших боломжгүй. «Харуулах» товчоор дэлгэцээ үзүүлээрэй.');return}
+  if(!voice){if(!quiet)flash(NOVOICE(lg));if(quiet)return}
+  try{
+    ss.cancel();if(ss.paused)ss.resume();
+    const u=new SpeechSynthesisUtterance(text);u.lang=code;if(voice)u.voice=voice;u.rate=.9;u.volume=1;
+    u.onerror=e=>{if(e.error!=='interrupted'&&e.error!=='canceled'&&!quiet)flash(e.error==='not-allowed'?'Дэлгэцэн дээр нэг дарсны дараа чанга уншина.':NOVOICE(lg))};
+    setTimeout(()=>ss.speak(u),60); // Android Chrome drops speak() called right after cancel()
+  }catch(e){if(!quiet)flash(NOVOICE(lg))}
+}
 
 /* ---------- speech in (Chrome / Android) ---------- */
 const SR=window.SpeechRecognition||window.webkitSpeechRecognition;
 let rec=null;
-function listen(code,{partial,final,end}){
-  if(rec){try{rec.abort()}catch(e){}rec=null}
+let stopCur=null;
+function listen(code,{ready,partial,final,end}){
+  if(stopCur)stopCur(true);
   const r=new SR();r.lang=code;r.interimResults=true;r.continuous=false;r.maxAlternatives=1;
-  let got='';
-  r.onresult=e=>{let t='',fin=false;for(const res of e.results){t+=res[0].transcript;if(res.isFinal)fin=true}got=t;(fin?final:partial)(t)};
-  r.onerror=e=>{if(e.error==='not-allowed'||e.error==='service-not-allowed')flash('Микрофоны зөвшөөрөл өгөөгүй байна. Chrome-ын тохиргооноос зөвшөөрнө үү.');else if(e.error==='language-not-supported')flash('Энэ хэлний дуу таних боломжгүй байна. Gboard гарын 🎤-ыг ашиглаарай.');else if(e.error==='network')flash('Дуу таних интернэт шаарддаг.')};
-  r.onend=()=>{if(rec===r)rec=null;end(got)};
-  try{r.start();rec=r}catch(e){end('')}
+  let got='',done=false,safety=0;
+  // Android Chrome sometimes never fires onend, so finish on the final result, on error, or after a timeout
+  const finish=(silent)=>{if(done)return;done=true;clearTimeout(safety);if(rec===r)rec=null;if(stopCur===stop)stopCur=null;try{r.abort()}catch(e){}end(silent?'':got)};
+  const stop=(silent)=>{if(silent){finish(true);return}try{r.stop()}catch(e){}setTimeout(()=>finish(false),1200)};
+  r.onstart=()=>{try{navigator.vibrate&&navigator.vibrate(60)}catch(e){}ready&&ready()};
+  r.onresult=e=>{let t='',fin=false;for(const res of e.results){t+=res[0].transcript;if(res.isFinal)fin=true}got=t;if(fin){final(t);finish(false)}else partial(t)};
+  r.onerror=e=>{if(e.error==='not-allowed'||e.error==='service-not-allowed')flash('Микрофоны зөвшөөрөл өгөөгүй байна. Chrome-ын тохиргооноос зөвшөөрнө үү.');else if(e.error==='language-not-supported')flash('Энэ хэлний дуу таних боломжгүй байна. Gboard гарын 🎤-ыг ашиглаарай.');else if(e.error==='network')flash('Дуу таних интернэт шаарддаг.');else if(e.error==='no-speech')flash('Дуу сонсогдсонгүй. 🎤 дараад чичрэхийг хүлээгээд яриарай.');finish(false)};
+  r.onend=()=>finish(false);
+  safety=setTimeout(()=>finish(false),20000);
+  rec=r;stopCur=stop;
+  try{r.start()}catch(e){finish(true)}
   return r;
 }
-function stopListen(){if(rec)try{rec.stop()}catch(e){}}
+function stopListen(){if(stopCur)stopCur(false)}
 
 function flash(m){const el=$('err');el.textContent=m;el.hidden=false;const cv=$('cvNote');if(!$('p-cv').hidden){cv.dataset.o=cv.dataset.o||cv.textContent;cv.textContent=m;setTimeout(()=>{cv.textContent=cv.dataset.o},5000)}setTimeout(()=>{el.hidden=true},4000)}
 
@@ -396,25 +421,26 @@ async function cvSend(side){
   try{
     const r=await translate(text,from,to,true);
     outOther.innerHTML=`<span class="src">${esc(text)}</span><span lang="${to}">${esc(r.t)}</span>${r.r?`<span class="rom">${esc(r.r)}</span>`:''}`;
-    if($('autoSpk').checked)speak(r.t,to);
+    if($('autoSpk').checked)speak(r.t,to,to==='mn');
     hist.unshift({src:text,t:r.t,r:r.r,lg:to});hist=hist.slice(0,60);store.set('hist',hist);
   }catch(e){outOther.innerHTML=`<span class="hint">${esc(errText(e))}</span>`}
   finally{busy=false}
 }
-document.querySelectorAll('[data-send]').forEach(b=>b.onclick=()=>{stopListen();cvSend(b.dataset.send)});
+document.querySelectorAll('[data-send]').forEach(b=>b.onclick=()=>{if(stopCur)stopCur(true);cvSend(b.dataset.send)});
 ['meIn','themIn'].forEach(id=>$(id).addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();cvSend(id==='meIn'?'me':'them')}}));
 document.querySelectorAll('.mic2').forEach(b=>{
   if(!SR){b.hidden=true;return}
   b.onclick=()=>{
-    if(b.dataset.on==='1'){stopListen();return}
-    const side=b.dataset.side,inp=$(side==='me'?'meIn':'themIn');
+    if(b.dataset.on==='1'){stopListen();b.dataset.on='';return}
+    const side=b.dataset.side,inp=$(side==='me'?'meIn':'themIn'),ph=inp.placeholder;
     document.querySelectorAll('.mic2').forEach(x=>x.dataset.on='');
-    b.dataset.on='1';inp.value='';
+    b.dataset.on='1';inp.value='';inp.placeholder='…';
     try{speechSynthesis.cancel()}catch(e){}
     listen(side==='me'?'mn-MN':L[lang].v,{
+      ready:()=>{inp.placeholder=side==='me'?'🎙 Одоо ярина уу…':'🎙 '+HINT[lang]},
       partial:t=>{inp.value=t},
       final:t=>{inp.value=t},
-      end:t=>{b.dataset.on='';if(t.trim()){inp.value=t;cvSend(side)}}
+      end:t=>{b.dataset.on='';inp.placeholder=ph;if(t.trim()){inp.value=t;cvSend(side)}}
     });
   };
 });
@@ -424,7 +450,7 @@ $('flip').onclick=()=>{flipped=!flipped;store.set('flip',flipped);applyFlip()};
 applyFlip();
 
 const tabs=[['t-cv','p-cv'],['t-phr','p-phr'],['t-tr','p-tr'],['t-his','p-his']];
-tabs.forEach(([t,p])=>$(t).onclick=()=>{tabs.forEach(([a,b])=>{$(a).setAttribute('aria-selected',a===t);$(b).hidden=b!==p});if(p==='p-his')renderHis();if(p!=='p-cv')stopListen()});
+tabs.forEach(([t,p])=>$(t).onclick=()=>{tabs.forEach(([a,b])=>{$(a).setAttribute('aria-selected',a===t);$(b).hidden=b!==p});if(p==='p-his')renderHis();if(p!=='p-cv'&&stopCur)stopCur(true)});
 $('swap').onclick=()=>{rev=!rev;setDir();$('out').innerHTML=''};
 
 /* ---------- free translation ---------- */
@@ -456,8 +482,10 @@ $('mic').onclick=()=>{
 
 /* ---------- settings ---------- */
 function renderGender(){document.querySelectorAll('#gender .btn').forEach(b=>b.setAttribute('aria-pressed',(b.dataset.g==='f')===fem))}
-function openSet(){$('key').value=apiKey;$('keyMsg').textContent=apiKey?'Түлхүүр хадгалагдсан байна.':'';renderGender();$('set').classList.add('on')}
+function renderVoices(){loadVoices();$('voiceList').innerHTML=ORDER.map(k=>`${VN[k]}: ${findVoice(k)?'✓ байна':'✗ суугаагүй'}`).join(' · ')}
+function openSet(){renderVoices();$('key').value=apiKey;$('keyMsg').textContent=apiKey?'Түлхүүр хадгалагдсан байна.':'';renderGender();$('set').classList.add('on')}
 $('openSet').onclick=openSet;
+$('testVoice').onclick=()=>{renderVoices();const lg=lang;speak(phr(P['Мэндчилгээ'][0],lg).t,lg)};
 $('closeSet').onclick=()=>$('set').classList.remove('on');
 $('saveKey').onclick=()=>{const k=$('key').value.trim();if(k&&!k.startsWith('sk-ant-')){$('keyMsg').textContent='Түлхүүр «sk-ant-»-аар эхэлдэг байх ёстой.';return}apiKey=k;store.set('key',k);aiStatus();$('keyMsg').textContent=k?'Хадгаллаа ✓':'Устгалаа.'};
 $('delKey').onclick=()=>{apiKey='';store.set('key','');$('key').value='';aiStatus();$('keyMsg').textContent='Устгалаа.'};
