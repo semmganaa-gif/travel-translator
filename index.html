@@ -8,6 +8,9 @@
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Орчуулагч">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;700&family=Noto+Sans+SC:wght@500;700&family=Noto+Sans+Thai:wght@500;700&display=swap">
 <style>
@@ -15,6 +18,10 @@
    IDEA: a passport visa page: each phrase is a stamped card you hand across a counter
    COLOUR and TYPE: white paper, ink, visa-stamp vermilion; Onest + Noto Sans SC/Thai */
 :root{color-scheme:light dark;--bg:light-dark(#fbfaf7,#141312);--paper:light-dark(#ffffff,#1e1c1a);--ink:light-dark(#1b1a18,#f2efe9);--mute:light-dark(#6b6660,#a59f97);--line:light-dark(#e7e2da,#34302c);--red:light-dark(#c8341f,#ff6a4d);--redbg:light-dark(#fbe9e5,#3a1d17);--on:#fff}
+@supports not (color:light-dark(#000,#fff)){
+  :root{--bg:#fbfaf7;--paper:#fff;--ink:#1b1a18;--mute:#6b6660;--line:#e7e2da;--red:#c8341f;--redbg:#fbe9e5}
+  @media(prefers-color-scheme:dark){:root{--bg:#141312;--paper:#1e1c1a;--ink:#f2efe9;--mute:#a59f97;--line:#34302c;--red:#ff6a4d;--redbg:#3a1d17}}
+}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Onest,"Noto Sans SC","Noto Sans Thai",system-ui,sans-serif;overflow-x:clip}
 .wrap{max-width:720px;margin:0 auto;padding:16px max(4vw,14px) 60px}
@@ -83,6 +90,8 @@ textarea{width:100%;min-height:120px;font:16px/1.5 Onest,"Noto Sans SC","Noto Sa
 .seg .btn[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 #set input[type=password],#set input[type=text]{width:100%;min-height:48px;font:15px ui-monospace,monospace;border:1px solid var(--line);border-radius:12px;padding:0 12px;background:var(--bg);color:var(--ink)}
 #toast{position:fixed;left:12px;right:12px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:30;background:var(--ink);color:var(--bg);border-radius:14px;padding:12px 14px;font-size:15px;line-height:1.4;box-shadow:0 6px 24px rgba(0,0,0,.3)}
+.credit{text-align:center;color:var(--mute);font-size:13px;margin:28px 0 0;line-height:1.6}
+.credit b{color:var(--red);letter-spacing:.06em}
 @media(prefers-reduced-motion:no-preference){.card{animation:in .25s ease both}@keyframes in{from{opacity:0;transform:translateY(6px)}}}
 </style>
 </head>
@@ -155,6 +164,8 @@ textarea{width:100%;min-height:120px;font:16px/1.5 Onest,"Noto Sans SC","Noto Sa
   <section id="p-his" hidden>
     <div id="his"></div>
   </section>
+
+  <p class="credit"><b>NODERA</b> хөгжүүлэв · Claude-тай хамтран<br><button class="btn" id="share" style="margin-top:8px">Апп хуваалцах</button></p>
 </div>
 
 <div id="toast" role="status" aria-live="polite" hidden></div>
@@ -197,6 +208,9 @@ textarea{width:100%;min-height:120px;font:16px/1.5 Onest,"Noto Sans SC","Noto Sa
     <h3>Утсанд суулгах</h3>
     <p class="note" id="instInfo">Chrome-ын ⋮ цэс → «Нүүр дэлгэцэнд нэмэх» / «Апп суулгах». Суулгасны дараа хэллэгүүд интернэтгүй ч нээгдэнэ.</p>
     <button class="btn" id="install" hidden>Апп суулгах</button>
+
+    <h3>Тухай</h3>
+    <p class="note">Аялалын орчуулагч · <b style="color:var(--red)">NODERA</b> хөгжүүлэв, Claude-тай хамтран. 2026</p>
   </div>
 </div>
 
@@ -271,8 +285,11 @@ function findVoice(lg){
   const m=voices.filter(v=>v.lang&&v.lang.replace('_','-').toLowerCase().startsWith(p));
   return m.find(v=>v.lang.replace('_','-').toLowerCase()===vcode(lg).toLowerCase())||m[0]||null;
 }
+const IOS=/iPad|iPhone|iPod/.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
+let unlocked=false;
+document.addEventListener('pointerdown',()=>{if(unlocked||!window.speechSynthesis)return;unlocked=true;try{const u=new SpeechSynthesisUtterance(' ');u.volume=0;speechSynthesis.speak(u)}catch(e){}},{capture:true});
 const VN={zh:'Хятад',th:'Тай',en:'Англи',ru:'Орос',mn:'Монгол'};
-const NOVOICE=lg=>`${VN[lg]||''} хэлний дуу хоолой утсанд суугаагүй байна. Утасны Тохиргоо → «Текстийг яриа болгох» (Text-to-speech) → Google хөдөлгүүр сонгоод ${VN[lg]||''} хэлийг татаж авна уу. Түр зуур «Харуулах» товчоор дэлгэцээ үзүүлээрэй.`;
+const NOVOICE=lg=>IOS?`${VN[lg]||''} хэлний дуу хоолой олдсонгүй. iPhone-ы Тохиргоо → Хүртээмж (Accessibility) → Ярианы агуулга (Spoken Content) → Дуу хоолой (Voices) хэсгээс ${VN[lg]||''} хэлийг татаж авна уу.`:`${VN[lg]||''} хэлний дуу хоолой утсанд суугаагүй байна. Утасны Тохиргоо → «Текстийг яриа болгох» (Text-to-speech) → Google хөдөлгүүр сонгоод ${VN[lg]||''} хэлийг татаж авна уу. Түр зуур «Харуулах» товчоор дэлгэцээ үзүүлээрэй.`;
 function speak(text,lg,quiet){
   const ss=window.speechSynthesis,code=vcode(lg),voice=findVoice(lg);
   if(tts&&!voice){tts.speak(text,{language:code}).catch(()=>{});return}
@@ -290,7 +307,7 @@ function speak(text,lg,quiet){
 const SR=window.SpeechRecognition||window.webkitSpeechRecognition;
 let rec=null;
 let stopCur=null;
-const RERR={'not-allowed':'Микрофоны зөвшөөрөл алга. Аппын дүрсийг удаан дарж → App info → Permissions → Microphone → Allow.','service-not-allowed':'Утасны дуу таних үйлчилгээ хаалттай байна. Google апп идэвхтэй, шинэчлэгдсэн эсэхийг шалгана уу.','language-not-supported':'Энэ утас энэ хэлний яриаг таньж чадахгүй байна.','network':'Дуу таних Google-ийн сервер рүү холбогдож чадсангүй. Хятадад Wi-Fi-аа унтраагаад eSIM датагаар оролдоно уу.','audio-capture':'Микрофон олдсонгүй, эсвэл өөр апп ашиглаж байна.'};
+const RERR={'not-allowed':IOS?'Микрофоны зөвшөөрөл алга. iPhone-ы Тохиргоо → Safari → Микрофон → Зөвшөөрөх (Allow).':'Микрофоны зөвшөөрөл алга. Аппын дүрсийг удаан дарж → App info → Permissions → Microphone → Allow.','service-not-allowed':'Утасны дуу таних үйлчилгээ хаалттай байна. Google апп идэвхтэй, шинэчлэгдсэн эсэхийг шалгана уу.','language-not-supported':'Энэ утас энэ хэлний яриаг таньж чадахгүй байна.','network':'Дуу таних Google-ийн сервер рүү холбогдож чадсангүй. Хятадад Wi-Fi-аа унтраагаад eSIM датагаар оролдоно уу.','audio-capture':'Микрофон олдсонгүй, эсвэл өөр апп ашиглаж байна.'};
 /* Keeps listening across pauses: Chrome ends a session at the first pause, so we restart it
    and join the pieces. Finishes only when the user taps the mic again (or after 3 minutes). */
 function listen(code,{ready,partial,end}){
@@ -519,10 +536,17 @@ $('testKey').onclick=async()=>{
   catch(e){apiKey=prev;$('keyMsg').textContent=errText(e)}
   finally{sample=prevS;aiStatus()}
 };
+const APP_URL='https://semmganaa-gif.github.io/travel-translator/';
+$('share').onclick=async()=>{
+  const data={title:'Аялалын орчуулагч',text:'Аялалын орчуулагч — Хятад, Тай, Англи. NODERA хөгжүүлэв.',url:APP_URL};
+  try{if(navigator.share){await navigator.share(data);return}}catch(e){if(e.name==='AbortError')return}
+  try{await navigator.clipboard.writeText(APP_URL);flash('Холбоосыг хууллаа: '+APP_URL)}catch(e){flash(APP_URL)}
+};
 let deferred=null;
 window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();deferred=e;$('install').hidden=false});
 $('install').onclick=async()=>{if(!deferred)return;deferred.prompt();await deferred.userChoice.catch(()=>{});deferred=null;$('install').hidden=true};
-if(matchMedia('(display-mode: standalone)').matches)$('instInfo').textContent='Апп суулгагдсан байна ✓ Хэллэгүүд интернэтгүй ч ажиллана.';
+if(IOS)$('instInfo').textContent='Safari-аар нээгээд доод талын Хуваалцах (□↑) товч → «Нүүр дэлгэцэнд нэмэх» (Add to Home Screen). Суулгасны дараа хэллэгүүд интернэтгүй ч нээгдэнэ.';
+if(matchMedia('(display-mode: standalone)').matches||navigator.standalone)$('instInfo').textContent='Апп суулгагдсан байна ✓ Хэллэгүүд интернэтгүй ч ажиллана.';
 
 renderLangs();renderCats();renderList();aiStatus();
 
