@@ -290,7 +290,7 @@ function speak(text,lg,quiet){
 const SR=window.SpeechRecognition||window.webkitSpeechRecognition;
 let rec=null;
 let stopCur=null;
-const RERR={'not-allowed':'Микрофоны зөвшөөрөл алга. Аппын дүрсийг удаан дарж → App info → Permissions → Microphone → Allow.','service-not-allowed':'Утасны дуу таних үйлчилгээ хаалттай байна. Google апп идэвхтэй, шинэчлэгдсэн эсэхийг шалгана уу.','language-not-supported':'Энэ утас энэ хэлний яриаг таньж чадахгүй байна.','network':'Дуу таних интернэт шаарддаг.','audio-capture':'Микрофон олдсонгүй, эсвэл өөр апп ашиглаж байна.'};
+const RERR={'not-allowed':'Микрофоны зөвшөөрөл алга. Аппын дүрсийг удаан дарж → App info → Permissions → Microphone → Allow.','service-not-allowed':'Утасны дуу таних үйлчилгээ хаалттай байна. Google апп идэвхтэй, шинэчлэгдсэн эсэхийг шалгана уу.','language-not-supported':'Энэ утас энэ хэлний яриаг таньж чадахгүй байна.','network':'Дуу таних Google-ийн сервер рүү холбогдож чадсангүй. Хятадад Wi-Fi-аа унтраагаад eSIM датагаар оролдоно уу.','audio-capture':'Микрофон олдсонгүй, эсвэл өөр апп ашиглаж байна.'};
 /* Keeps listening across pauses: Chrome ends a session at the first pause, so we restart it
    and join the pieces. Finishes only when the user taps the mic again (or after 3 minutes). */
 function listen(code,{ready,partial,end}){
@@ -390,7 +390,7 @@ const SCHEMA={type:'object',properties:{translation:{type:'string'},romanization
 let sdk=null,client=null,clientKey='';
 async function getClient(){
   if(!sdk)sdk=(await import('./sdk.js')).default;
-  if(!client||clientKey!==apiKey){client=new sdk({apiKey,dangerouslyAllowBrowser:true,maxRetries:1,timeout:45000});clientKey=apiKey}
+  if(!client||clientKey!==apiKey){client=new sdk({apiKey,dangerouslyAllowBrowser:true,maxRetries:1,timeout:25000});clientKey=apiKey}
   return client;
 }
 function engine(){return sample?'claude':apiKey?'api':''}
@@ -419,9 +419,11 @@ function errText(e){
   if(e?.code==='not_granted')return'Claude-д хандах зөвшөөрөл өгөөгүй байна.';
   if(e?.code==='refusal')return'Claude энэ текстийг орчуулахаас татгалзлаа.';
   if(e?.status===401)return'API түлхүүр буруу байна. ⚙ Тохиргоонд шалгана уу.';
+  if(e?.status===403)return'Энэ интернэтээс Claude ашиглах боломжгүй байна (IP хаяг нь Хятад эсвэл Хонконгийнх байж магадгүй). Wi-Fi-аа унтраагаад eSIM датагаар, эсвэл VPN асаагаад дахин оролдоно уу.';
   if(e?.status===429||e?.code==='rate_limited')return'Түр хүлээгээд дахин оролдоно уу.';
   if(e?.status===400&&/credit|billing/i.test(e?.message||''))return'API дансны үлдэгдэл хүрэлцэхгүй байна (console.anthropic.com → Billing).';
   if(!navigator.onLine)return'Интернэт алга. Хэллэгийн хэсэг интернэтгүй ажиллана.';
+  if(!e?.status)return'Claude-д холбогдож чадсангүй. Хятадад зочид буудал, кафены Wi-Fi Claude-ийг хаадаг — Wi-Fi-аа унтраагаад eSIM датагаар дахин оролдоно уу. Хэллэгийн хэсэг үргэлж ажиллана.';
   return'Орчуулж чадсангүй. Дахин оролдоно уу.';
 }
 function aiStatus(){
