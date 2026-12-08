@@ -428,7 +428,7 @@ const SCHEMA={type:'object',properties:{translation:{type:'string'},romanization
 let sdk=null,client=null,clientKey='';
 async function getClient(){
   if(!sdk)sdk=(await import('./sdk.js')).default;
-  if(!client||clientKey!==apiKey){client=new sdk({apiKey,dangerouslyAllowBrowser:true,maxRetries:1,timeout:25000});clientKey=apiKey}
+  if(!client||clientKey!==apiKey){client=new sdk({apiKey,defaultHeaders:{'x-api-key':apiKey,authorization:null},dangerouslyAllowBrowser:true,maxRetries:1,timeout:25000});clientKey=apiKey}
   return client;
 }
 function engine(){return sample?'claude':apiKey?'api':''}
